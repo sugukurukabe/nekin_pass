@@ -41,7 +41,7 @@ export function EnhancedInput({
   // バリデーションスキーマの構築
   let schema;
   if (validation) {
-    schema = z.object({ [name]: required ? validation.min(1) : validation });
+    schema = z.object({ [name]: required ? (validation as any).min ? (validation as any).min(1) : validation : validation });
   } else {
     schema = z.object({
       [name]: required

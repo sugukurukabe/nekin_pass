@@ -7,8 +7,8 @@ import { formatCurrency } from '@/lib/utils';
 interface AmountDisplayProps {
   amount: number;
   label?: string;
-  size?: 'sm' | 'md' | 'lg';
-  color?: 'default' | 'green' | 'orange';
+  size?: 'sm' | 'md' | 'lg' | 'xl';
+  color?: 'default' | 'nenkin' | 'green' | 'orange' | 'gray';
   showCurrency?: boolean;
   animate?: boolean;
   className?: string;
@@ -27,12 +27,15 @@ export function AmountDisplay({
     sm: 'text-lg',
     md: 'text-2xl',
     lg: 'text-3xl',
+    xl: 'text-4xl',
   };
 
   const colorStyles = {
     default: 'text-nenkin',
+    nenkin: 'text-nenkin',
     green: 'text-green-600',
     orange: 'text-orange-600',
+    gray: 'text-gray-600',
   };
 
   return (

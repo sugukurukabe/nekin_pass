@@ -130,6 +130,11 @@ export function DocumentsPage() {
     }
   };
 
+  // 郵送代行サービス
+  const handleMailingService = () => {
+    setShowMailingModal(true);
+  };
+
   // 進捗率の計算
   const progress = Math.round((completedDocs.length / totalDocs) * 100);
 
@@ -223,7 +228,7 @@ export function DocumentsPage() {
                     {/* ヘッダー部分 - タップで展開 */}
                     <div
                       className="p-4 flex items-start gap-3 cursor-pointer"
-                      onClick={() => handleShowDetail(doc.id)}
+                      onClick={() => setSelectedDoc(doc.id)}
                     >
                       {/* ステータスアイコン */}
                       <div

@@ -38,14 +38,20 @@ export function Card({
 }
 
 interface CardHeaderProps {
-  title: string;
+  title?: string;
   subtitle?: string;
   icon?: ReactNode;
   action?: ReactNode;
   className?: string;
+  children?: ReactNode;
 }
 
-export function CardHeader({ title, subtitle, icon, action, className }: CardHeaderProps) {
+export function CardHeader({ title, subtitle, icon, action, className, children }: CardHeaderProps) {
+  // If children are provided, just render them
+  if (children) {
+    return <div className={cn('mb-4', className)}>{children}</div>;
+  }
+
   return (
     <div className={cn('flex items-start justify-between mb-4', className)}>
       <div className="flex items-start gap-3">

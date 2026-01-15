@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils';
 export interface ButtonProps
   extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: 'nenkin' | 'orange' | 'outline' | 'ghost' | 'link';
-  size?: 'sm' | 'md' | 'lg';
+  size?: 'sm' | 'md' | 'lg' | 'xl';
   isLoading?: boolean;
 }
 
@@ -35,6 +35,7 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       sm: 'px-3 py-1.5 text-sm rounded-lg',
       md: 'px-4 py-2.5 text-sm rounded-lg',
       lg: 'px-6 py-3 text-base rounded-xl',
+      xl: 'px-8 py-4 text-lg rounded-xl',
     };
 
     return (

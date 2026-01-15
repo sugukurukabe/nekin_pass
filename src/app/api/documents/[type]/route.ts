@@ -15,7 +15,7 @@ export async function GET(
     // Generate PDF based on document type
     const pdfBuffer = await generatePDF(type, locale);
 
-    return new NextResponse(pdfBuffer, {
+    return new NextResponse(new Uint8Array(pdfBuffer), {
       status: 200,
       headers: {
         'Content-Type': 'application/pdf',
@@ -50,7 +50,7 @@ async function generatePDF(type: string, locale: string): Promise<Buffer> {
   // For now, return a simple text-based PDF as placeholder
   // This will be replaced with actual PDF generation in production
   const content = generatePDFContent(type, locale);
-  
+
   // Simple PDF header
   const pdfHeader = `%PDF-1.4
 1 0 obj

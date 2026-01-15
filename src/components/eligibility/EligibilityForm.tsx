@@ -216,8 +216,8 @@ export function EligibilityForm() {
     warnings?: string[];
   } | null>(null);
 
-  // 戻るボタン
-  const handleBack = () => {
+  // ホームに戻るボタン
+  const handleBackToHome = () => {
     if (typeof window !== 'undefined' && window.history.length > 1) {
       router.back();
     } else {
@@ -321,8 +321,10 @@ export function EligibilityForm() {
     }
 
     // 予想受取額を計算
-    const pensionType =
-      formValues.pensionType === 'both' ? 'kokumin' : formValues.pensionType;
+    const pensionType: 'kosei' | 'kokumin' | 'both' =
+      formValues.pensionType === 'both' ? 'kokumin' :
+        formValues.pensionType === 'kokumin' ? 'kokumin' :
+          'kosei'; // unknown or kyosai defaults to kosei
     const baseAmount =
       formValues.pensionType === 'both' ? 280000 : 200000;
     const estimatedAmount = calculatePension(
@@ -359,7 +361,7 @@ export function EligibilityForm() {
   };
 
   // 前のステップへ
-  const handleBack = () => {
+  const handlePreviousStep = () => {
     if (currentStep > 0) {
       setCurrentStep(currentStep - 1);
     }
@@ -916,7 +918,7 @@ export function EligibilityForm() {
       <header className="bg-nenkin text-white px-4 py-4 sticky top-0 z-40">
         <div className="max-w-lg mx-auto flex items-center gap-3">
           <button
-            onClick={handleBack}
+            onClick={handleBackToHome}
             className="p-3 -ml-3 hover:bg-white/10 rounded-xl transition-colors touch-manipulation"
             aria-label="ホームに戻る"
           >
@@ -953,8 +955,8 @@ export function EligibilityForm() {
                       index < currentStep
                         ? 'bg-nenkin text-white'
                         : index === currentStep
-                        ? 'bg-nenkin text-white ring-4 ring-nenkin/20'
-                        : 'bg-gray-100 text-gray-400'
+                          ? 'bg-nenkin text-white ring-4 ring-nenkin/20'
+                          : 'bg-gray-100 text-gray-400'
                     )}
                   >
                     {index < currentStep ? (
@@ -1124,7 +1126,7 @@ export function EligibilityForm() {
                         variant="outline"
                         size="xl"
                         className="w-full"
-                        onClick={handleBack}
+                        onClick={handleBackToHome}
                       >
                         {t('result.notEligible.retry')}
                       </Button>
@@ -1146,7 +1148,7 @@ export function EligibilityForm() {
                 <Button
                   variant="outline"
                   size="xl"
-                  onClick={handleBack}
+                  onClick={handlePreviousStep}
                   disabled={currentStep === 0}
                   className="flex-1 touch-manipulation"
                 >
