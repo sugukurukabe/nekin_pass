@@ -1,629 +1,601 @@
 {
   "common": {
     "appName": "NenkinBack",
-    "tagline": "脱退一時金サポート",
-    "continue": "続ける",
-    "back": "戻る",
-    "next": "次へ",
-    "submit": "送信",
-    "cancel": "キャンセル",
-    "close": "閉じる",
-    "download": "ダウンロード",
-    "loading": "読み込み中...",
-    "error": "エラーが発生しました",
-    "yes": "はい",
-    "no": "いいえ"
+    "tagline": "Lump-sum Withdrawal Support",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "close": "Close",
+    "download": "Download",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "yes": "Yes",
+    "no": "No"
   },
   "header": {
-    "official": "年金機構公式",
-    "requirements": "受給要件",
-    "documents": "必要書類",
-    "faq": "よくある質問"
+    "official": "JPS Official",
+    "requirements": "Requirements",
+    "documents": "Documents",
+    "faq": "FAQ"
   },
   "requirements": {
-    "title": "受給要件",
+    "title": "Eligibility Requirements",
     "eligible": {
-      "title": "脱退一時金を受給できる方",
+      "title": "Who Can Receive Lump-sum Withdrawal",
       "items": [
-        "日本国籍を持たない方",
-        "老齢）年金の加入期間が6ヶ月以上120ヶ月未満の方",
-        "障害年金を受けたことのない方",
-        "日本を出国後2年以内の方"
+        "Those who do not have Japanese nationality",
+        "Those with pension enrollment period of 6 months or more but less than 120 months",
+        "Those who have never received disability pension",
+        "Those who left Japan within 2 years"
       ]
     },
     "notEligible": {
-      "title": "受給できない方",
+      "title": "Who Cannot Receive",
       "items": [
-        "日本国籍をお持ちの方",
-        "老齢）年金の加入期間が6ヶ月未満の方",
-        "障害年金を受けたことのある方",
-        "日本を出国後2年を経過した方"
+        "Those with Japanese nationality",
+        "Those with pension enrollment period of less than 6 months",
+        "Those who have received disability pension",
+        "Those who left Japan more than 2 years ago"
       ]
     },
     "documents": {
-      "title": "必要書類",
+      "title": "Required Documents",
       "items": [
-        "脱退一時金裁定請求書",
-        "パスポートコピー",
-        "住民票除票",
-        "銀行口座情報",
-        "源泉徴収票（任意）"
+        "Lump-sum Withdrawal Application Form",
+        "Passport Copy",
+        "Certificate of Record Removal (Juminhyo Josho)",
+        "Bank Account Information",
+        "Withholding Slip (Optional)"
       ]
     },
-    "note": "※ 詳細については、日本年金機構にご相談ください"
+    "note": "* Please consult Japan Pension Service for details"
   },
   "faq": {
-    "title": "よくある質問",
-    "searchPlaceholder": "検索する",
+    "title": "Frequently Asked Questions",
+    "searchPlaceholder": "Search",
     "items": {
       "what": {
-        "question": "脱退一時金とは？",
-        "answer": "日本の年金制度に加入していた外国人が、日本を出国する際に加入期間に応じた一時金を受け取れる制度です。加入した年数に応じて払い込んだ年金保険料の一部が返還されます。"
+        "question": "What is Lump-sum Withdrawal Payment?",
+        "answer": "It's a program that allows foreign nationals who were enrolled in Japan's pension system to receive a lump-sum refund when leaving Japan, based on their enrollment period."
       },
       "deadline": {
-        "question": "申請期限は？",
-        "answer": "日本出国後2年以内です。出国から時間が経過すると申請できなくなりますので、お早めに申請ください。"
+        "question": "What is the application deadline?",
+        "answer": "Applications must be submitted within 2 years of leaving Japan. Please apply as soon as possible."
       },
       "amount": {
-        "question": "受給額はどのくらい？",
-        "answer": "加入期間と年金種類によって異なります。6ヶ月で約8万円、1年半で約30万円、5年で約80万円程度が目安です。"
+        "question": "How much can I receive?",
+        "answer": "The amount varies depending on enrollment period and pension type. Approximately 80,000 yen for 6 months, 300,000 yen for 1.5 years, and about 800,000 yen for 5 years."
       },
       "documents": {
-        "question": "必要な書類は？",
-        "answer": "脱退一時金裁定請求書、パスポート、在留カードまたは年金手帳などが必要です。詳細は必要書類ページでご確認ください。"
+        "question": "What documents are required?",
+        "answer": "The Lump-sum Withdrawal Application Form, passport, residence card or pension handbook are required. Please check the Documents page for details."
       },
       "where": {
-        "question": "どこに申請するの？",
-        "answer": "お住まいの地域を管轄する年金事務所または日本年金機構の本部・支部に郵送で申請します。"
+        "question": "Where do I apply?",
+        "answer": "Apply by mail to the pension office that has jurisdiction over your area or to the Japan Pension Service headquarters/branch."
       },
       "language": {
-        "question": "日本語が苦手ですが申請できる？",
-        "answer": "はい、可能です。14言語対応の申請書ダウンロードサービスも提供しています。当サービスも14言語対応でサポートします。"
+        "question": "Can I apply if I don't speak Japanese?",
+        "answer": "Yes, application forms are available in 14 languages. Our service also supports 14 languages."
       },
       "bank": {
-        "question": "日本の銀行口座がありません",
-        "answer": "外国の銀行口座への送金にも対応可能です。ただし、手数料がかかることがあります。また、ゆうちょ銀行の口座は国際送金に対応していない場合があります。"
+        "question": "I don't have a Japanese bank account",
+        "answer": "Transfers to foreign bank accounts are also possible. However, fees may apply. Japan Post Bank accounts may not support international transfers."
       },
       "twice": {
-        "question": "2回目は申請できる？",
-        "answer": "脱退一時金は一生に一度しか申請できません。日本に再来日して年金に加入した場合も対象外となります。"
+        "question": "Can I apply twice?",
+        "answer": "Lump-sum withdrawal can only be applied for once in a lifetime. Even if you return to Japan and enroll in the pension again, you are not eligible."
       },
       "status": {
-        "question": "申請状況を確認したい",
-        "answer": "日本年金機構に問い合わせることで審査状況を確認できます。マイページからも進捗状況を確認できます。"
+        "question": "I want to check my application status",
+        "answer": "You can check the status by contacting the Japan Pension Service. You can also check your progress from the My Page."
       },
       "timeline": {
-        "question": "入金までの期間は？",
-        "answer": "申請後、審査に約4ヶ月かかります。審査完了後、指定口座に振り込まれます。"
+        "question": "How long until I receive payment?",
+        "answer": "Review takes approximately 4 months after application. Payment will be made to your specified account after review completion."
       }
     }
   },
   "landing": {
     "hero": {
-      "title": "脱退一時金の申請をサポート",
-      "subtitle": "Lump-sum Withdrawal Payment Support",
-      "description": "日本で年金を払った外国人の方が帰国時に払ったお金の一部を取り戻せる公的制度です",
-      "cta": "無料で受給資格を確認する",
-      "ctaNote": "約2分・登録不要"
+      "title": "Lump-sum Withdrawal Payment Support",
+      "subtitle": "脱退一時金申請サポート",
+      "description": "Get back part of the pension you paid while working in Japan. This is an official government program.",
+      "cta": "Check Your Eligibility (Free)",
+      "ctaNote": "About 2 minutes, no registration required"
     },
     "warning": {
-      "title": "知っていますか？",
-      "description": "毎年多くの外国人が、申請しないまま帰国しています。あなたの権利を、そのままにしないでください。"
+      "title": "Did you know?",
+      "description": "Many foreign workers return home without claiming their pension refund. Don't leave your money behind."
     },
     "stats": {
-      "totalCases": "累計支給決定数",
-      "totalCasesPeriod": "過去10年",
-      "foreignResidents": "在留外国人数",
-      "foreignResidentsYear": "2024年",
-      "unclaimedRate": "推定未請求率"
+      "totalCases": "Total Approvals",
+      "totalCasesPeriod": "Past 10 years",
+      "foreignResidents": "Foreign Residents",
+      "foreignResidentsYear": "2024",
+      "unclaimedRate": "Est. Unclaimed Rate"
     },
     "performance": {
-      "title": "NenkinBack サポート実績",
-      "applications": "申請サポート",
-      "totalAmount": "累計受給サポート額",
-      "languages": "言語対応",
-      "approvalRate": "書類承認率",
-      "satisfaction": "満足度"
+      "title": "NenkinBack Track Record",
+      "applications": "Applications Supported",
+      "totalAmount": "Total Amount Recovered",
+      "languages": "Languages",
+      "approvalRate": "Approval Rate",
+      "satisfaction": "Satisfaction"
     },
     "journey": {
-      "title": "あなたの状況は？",
-      "subtitle": "該当するものをタップ",
+      "title": "What's your situation?",
+      "subtitle": "Tap to select",
       "intern": {
-        "title": "技能実習を終えて帰国予定",
-        "subtitle": "Technical Intern Training"
+        "title": "Finished Technical Intern Training",
+        "subtitle": "技能実習を終えて帰国予定"
       },
       "ssw": {
-        "title": "特定技能で働いている",
-        "subtitle": "Specified Skilled Worker"
+        "title": "Working as Specified Skilled Worker",
+        "subtitle": "特定技能で働いている"
       },
       "left": {
-        "title": "すでに日本を出国した",
-        "subtitle": "Already left Japan"
+        "title": "Already Left Japan",
+        "subtitle": "すでに日本を出国した"
       },
       "longterm": {
-        "title": "5年以上払って未請求",
-        "subtitle": "Paid 5+ years, not claimed"
+        "title": "Paid 5+ Years, Never Claimed",
+        "subtitle": "5年以上払って未請求"
       }
     },
     "thanks": {
-      "title": "日本で働いてくれて、ありがとうございます",
-      "description": "あなたの貢献が日本の社会を支えています。今度は私たちがお返しする番です。あなたの権利を、取り戻しましょう。"
+      "title": "Thank you for working in Japan",
+      "description": "Your contribution has supported Japanese society. Now it's our turn to give back. Let's reclaim your rights."
     },
     "testimonials": {
-      "title": "利用者の声"
+      "title": "User Testimonials"
     },
     "links": {
-      "title": "公式情報リンク",
-      "nenkin": "日本年金機構 - 脱退一時金の制度",
-      "forms": "請求書のダウンロード（14言語）",
-      "office": "年金事務所を探す"
+      "title": "Official Resources",
+      "nenkin": "Japan Pension Service - Lump-sum Withdrawal",
+      "forms": "Download Forms (14 languages)",
+      "office": "Find a Pension Office"
     }
   },
   "eligibility": {
-    "title": "受給資格の確認",
-    "stepIndicator": "{current}/{total}ステップ",
-    "back": "戻る",
-    "next": "次へ",
-    "checkResult": "結果を見る",
-    "pleaseSelect": "いずれかを選択してください",
+    "title": "Check Your Eligibility",
+    "stepIndicator": "Step {current} of {total}",
+    "back": "Back",
+    "next": "Next",
+    "checkResult": "See Result",
+    "pleaseSelect": "Please select an option",
     "options": {
-      "yes": "はい",
-      "no": "いいえ",
-      "unknown": "わからない",
-      "yesDesc": "はい",
-      "noDesc": "いいえ"
+      "yes": "Yes",
+      "no": "No",
+      "unknown": "I don't know",
+      "yesDesc": "Yes",
+      "noDesc": "No"
     },
     "steps": {
       "personal": {
-        "title": "基本情報",
-        "description": "あなたについての基本情報を教えてください"
+        "title": "Basic Information",
+        "description": "Please tell us about your basic information"
       },
       "residence": {
-        "title": "在留情報",
-        "description": "日本の在留資格と滞在期間について教えてください"
+        "title": "Residence Information",
+        "description": "Please tell us about your residence status and stay duration"
       },
       "employment": {
-        "title": "雇用・年金情報",
-        "description": "お仕事と年金加入状況について教えてください"
+        "title": "Employment & Pension",
+        "description": "Please tell us about your work and pension enrollment"
       },
       "departure": {
-        "title": "出国情報",
-        "description": "出国予定または出国済みについて教えてください"
+        "title": "Departure Information",
+        "description": "Please tell us about your departure from Japan"
       },
       "pensionHistory": {
-        "title": "年金 受給歴",
-        "description": "過去に年金を受けたことがありますか？"
+        "title": "Pension History",
+        "description": "Have you ever received any pension benefits?"
       },
       "bank": {
-        "title": "銀行口座",
-        "description": "受取口座の情報を教えてください"
+        "title": "Bank Account",
+        "description": "Please tell us about your bank account for payment"
       }
     },
     "field": {
-      "name": "お名前（ローマ字）",
-      "namePlaceholder": "例: TANAKA HANAKO",
-      "nameKana": "お名前（フリガナ）",
-      "nameKanaPlaceholder": "例: タナカ ハナコ",
-      "birthDate": "生年月日",
-      "nationality": "国籍",
-      "passportNumber": "パスポート番号",
-      "passportNumberPlaceholder": "例: AB1234567",
-      "residenceStatus": "在留資格",
-      "residencePeriod": "日本滞在期間",
-      "hasBlueCard": "青色マイナンバーカードを持っていますか？",
-      "pensionType": "加入していた年金の種類",
-      "employmentStatus": "勤務形態",
-      "employerName": "勤務先会社名",
-      "employerNamePlaceholder": "例: ABC株式会社",
-      "lastWorkDate": "最後に働いた日",
-      "departureStatus": "出国状況",
-      "departureDate": "出国日",
-      "reEntryPermit": "再入国許可書はありますか？",
-      "intendToReturn": "将来、日本に再入国する予定はありますか？",
-      "receivedPension": "過去に年金を受けたことはありますか？",
-      "pensionTypeReceived": "受けた年金の種類",
-      "pensionTypeReceivedPlaceholder": "例: 障害年金 老齢年金",
-      "hasJapaneseBank": "日本の銀行口座を持っていますか？",
-      "accountType": "口座種類",
-      "bankName": "銀行名",
-      "bankNamePlaceholder": "例: 三菱UFJ銀行",
-      "branchName": "支行名",
-      "branchNamePlaceholder": "例: 新宿支店",
-      "accountNumber": "口座番号（7桁）",
-      "accountNumberPlaceholder": "例: 1234567",
-      "accountHolder": "口座名義人",
-      "accountHolderPlaceholder": "例: TANAKA HANAKO"
+      "name": "Name (Roman letters)",
+      "namePlaceholder": "Example: TANAKA HANAKO",
+      "nameKana": "Name (Katakana)",
+      "nameKanaPlaceholder": "Example: タナカ ハナコ",
+      "birthDate": "Date of Birth",
+      "nationality": "Nationality",
+      "passportNumber": "Passport Number",
+      "passportNumberPlaceholder": "Example: AB1234567",
+      "residenceStatus": "Residence Status",
+      "residencePeriod": "Duration of Stay in Japan",
+      "hasBlueCard": "Do you have a blue My Number card?",
+      "pensionType": "Type of Pension You Were Enrolled In",
+      "employmentStatus": "Employment Type",
+      "employerName": "Employer Company Name",
+      "employerNamePlaceholder": "Example: ABC Corporation",
+      "lastWorkDate": "Last Day of Work",
+      "departureStatus": "Departure Status",
+      "departureDate": "Date of Departure",
+      "reEntryPermit": "Do you have a re-entry permit?",
+      "intendToReturn": "Do you plan to re-enter Japan in the future?",
+      "receivedPension": "Have you ever received any pension benefits?",
+      "pensionTypeReceived": "Type of Pension Received",
+      "pensionTypeReceivedPlaceholder": "Example: Disability Pension, Old-age Pension",
+      "hasJapaneseBank": "Do you have a Japanese bank account?",
+      "accountType": "Account Type",
+      "bankName": "Bank Name",
+      "bankNamePlaceholder": "Example: Mitsubishi UFJ Bank",
+      "branchName": "Branch Name",
+      "branchNamePlaceholder": "Example: Shinjuku Branch",
+      "accountNumber": "Account Number (7 digits)",
+      "accountNumberPlaceholder": "Example: 1234567",
+      "accountHolder": "Account Holder Name",
+      "accountHolderPlaceholder": "Example: TANAKA HANAKO"
     },
     "accountType": {
-      "savings": "普通預金",
-      "current": "当座預金",
-      "ordinary": "通常預金",
-      "unknown": "わからない"
+      "savings": "Ordinary Deposit",
+      "current": "Current Deposit",
+      "ordinary": "Regular Deposit",
+      "unknown": "I don't know",
+      "yesDesc": "Yes",
+      "noDesc": "No"
     },
     "residenceStatus": {
-      "skill_specified": "特定技能",
-      "technical_intern": "技能実習",
-      "student": "留学生",
-      "work_planning": "ワーキング Holiday",
-      "engineer": "技術・人文知識・国際業務",
-      "highly_skilled": "高度専門職",
-      "business_manager": "経営・管理",
-      "other": "その他"
+      "skill_specified": "Specified Skilled Worker",
+      "technical_intern": "Technical Intern Training",
+      "student": "Student",
+      "work_planning": "Working Holiday",
+      "engineer": "Engineer / Humanities / International Services",
+      "highly_skilled": "Highly Skilled Professional",
+      "business_manager": "Business Manager",
+      "other": "Other"
     },
     "residencePeriod": {
-      "lessThan6": "6ヶ月未満",
-      "6to12": "6ヶ月以上〜1年以下",
-      "12to24": "1年超〜2年以下",
-      "24to36": "2年超〜3年以下",
-      "36to60": "3年超〜5年以下",
-      "over60": "5年超"
+      "lessThan6": "Less than 6 months",
+      "6to12": "6 months to 1 year",
+      "12to24": "1 to 2 years",
+      "24to36": "2 to 3 years",
+      "36to60": "3 to 5 years",
+      "over60": "More than 5 years"
     },
     "hasBlueCard": {
-      "yesDesc": "青色（裏面にICチップ搭載）のカードを持っています",
-      "noDesc": "通常のオレンジ色または緑のカードです"
+      "yesDesc": "I have a blue card (with IC chip on the back)",
+      "noDesc": "It's a regular orange or green card"
     },
     "pensionType": {
-      "kokumin": "国民年金のみ",
-      "kyosai": "、共済年金のみ",
-      "both": "国民年金と共済年金の両方"
+      "kokumin": "National Pension Only",
+      "kyosai": "Mutual Aid Pension Only",
+      "both": "Both National and Mutual Aid Pension"
     },
     "employmentStatus": {
-      "employee": "会社員・従業員",
-      "self_employed": "自営業・フリーランス",
-      "unemployed": "無職"
+      "employee": "Company Employee",
+      "self_employed": "Self-employed / Freelance",
+      "unemployed": "Unemployed"
     },
     "departureStatus": {
-      "already_left": "すでに帰国した",
-      "already_left_desc": "日本から出国済みです",
-      "will_leave": "帰国予定",
-      "will_leave_desc": "まだ日本に住んでいて、近日中に帰国予定",
-      "staying": "日本に滞在中（帰国予定なし）",
-      "staying_desc": "これからも日本に住む予定"
+      "already_left": "Already left Japan",
+      "already_left_desc": "I have already departed from Japan",
+      "will_leave": "Planning to leave",
+      "will_leave_desc": "Still living in Japan, planning to leave soon",
+      "staying": "Staying in Japan (not planning to leave)",
+      "staying_desc": "Planning to continue living in Japan"
     },
     "receivedPension": {
-      "yesDesc": "障害年金や遺族年金を受けたことがある",
-      "noDesc": "受けたことがない"
+      "yesDesc": "I have received disability or survivor's pension",
+      "noDesc": "I have never received any pension"
     },
     "hasJapaneseBank": {
-      "yesDesc": "日本の銀行に振込可能な口座がある（自分の名義）",
-      "noDesc": "日本の口座がない（母国の口座に振込希望）"
+      "yesDesc": "I have a bank account in Japan under my name",
+      "noDesc": "I don't have a Japanese account (want transfer to home country)"
     },
     "helpTip": {
-      "name": "ローマ字はパスポートと同じ表記でご記入ください",
-      "accountNumber": "講座番号は7桁です。旧通帳記号は入力不要です",
-      "accountHolder": "ローマ字で入力してください。外国送金の際に必要です",
-      "departure": "出国から2年を超えると申請できません。早めの手続きをお勧めします",
-      "personal": "パスポートと同じ表記で入力してください"
+      "name": "Please write your name as it appears on your passport",
+      "accountNumber": "Account number is 7 digits. Old passbook symbols are not required",
+      "accountHolder": "Please write in Roman letters. Required for international transfers",
+      "departure": "Departure from Japan must be within 2 years for eligibility. Apply as soon as possible.",
+      "personal": "Enter your name as it appears on your passport"
     },
     "warnings": {
-      "title": "ご確認ください"
+      "title": "Please Note"
     },
     "bank": {
-      "requirementsTitle": "銀行口座の要件",
-      "requirement1": "本人名義の口座が必要です",
-      "requirement2": "外国送金の可否については、事前に銀行にご確認ください",
-      "requirement3": "ゆうちょ銀行の口座は、国際送金に対応していない場合があります",
-      "foreignTransferWarning": "日本の銀行口座がない場合、外国送金の手続きが必要となり、手数料がかかることがあります"
+      "requirementsTitle": "Bank Account Requirements",
+      "requirement1": "Account must be in your name",
+      "requirement2": "Please check with your bank about international transfers",
+      "requirement3": "Japan Post Bank accounts may not support international transfers",
+      "foreignTransferWarning": "If you don't have a Japanese bank account, international transfer procedures are required and fees may apply"
     },
     "questions": {
       "nationality": {
-        "question": "あなたは日本国籍を持っていますか？",
-        "description": "脱退一時金は、日本に在住したことがある外国人の方が対象です",
-        "yesDesc": "日本国籍を持っています",
-        "noDesc": "日本国籍は持っていません（外国籍です）",
-        "fail": "日本国籍の方は脱退一時金の対象外です"
+        "question": "Do you have Japanese nationality?",
+        "description": "Lump-sum withdrawal is for foreign nationals who lived in Japan",
+        "yesDesc": "I have Japanese nationality",
+        "noDesc": "I do not have Japanese nationality",
+        "fail": "Japanese nationals are not eligible for lump-sum withdrawal"
       },
       "months": {
-        "question": "日本の年金に加入していましたか？",
-        "description": "加入していた期間を選択してください",
+        "question": "How long were you enrolled in Japan's pension?",
+        "description": "Select your enrollment period",
         "options": {
-          "lessThan6": "6ヶ月未満",
-          "6to60": "6ヶ月以上〜5年以下",
-          "60to120": "5年超〜10年以下",
-          "over120": "10年超"
+          "lessThan6": "Less than 6 months",
+          "6to60": "6 months to 5 years",
+          "60to120": "5 to 10 years",
+          "over120": "More than 10 years"
         },
-        "failLess": "6ヶ月未満は対象外です",
-        "failMore": "10年以上加入の方は、老齢年金を受け取れます"
+        "failLess": "Less than 6 months is not eligible",
+        "failMore": "More than 10 years qualifies for old-age pension"
       },
       "disability": {
-        "question": "今までに、障害年金を受けたことはありますか？",
-        "description": "障害年金は、病気やけがで作った年金です",
-        "yesDesc": "受けたことがある",
-        "noDesc": "受けたことがない",
-        "fail": "障害年金を受けたことがある方は脱退一時金を受け取れません"
+        "question": "Have you ever received disability pension?",
+        "description": "Disability pension is for illness or injury",
+        "yesDesc": "Yes, I have",
+        "noDesc": "No, I have not",
+        "fail": "Those who have received disability pension are not eligible"
       },
       "residence": {
-        "question": "現在の状況を教えてください",
+        "question": "What is your current situation?",
         "description": "",
         "options": {
-          "leaving": "日本に住んでいる（帰国予定あり）",
-          "leavingDesc": "まだ日本に住んでいて、これから帰国予定",
-          "staying": "日本に住んでいる（帰国予定なし）",
-          "stayingDesc": "これからも日本に住む予定",
-          "left": "すでに帰国した",
-          "leftDesc": "日本から出国済み"
+          "leaving": "Living in Japan (planning to leave)",
+          "leavingDesc": "Still living in Japan, planning to return home",
+          "staying": "Living in Japan (not planning to leave)",
+          "stayingDesc": "Planning to continue living in Japan",
+          "left": "Already left Japan",
+          "leftDesc": "Already departed from Japan"
         },
-        "fail": "帰国予定がない間は申請できません"
+        "fail": "You cannot apply while staying in Japan"
       },
       "departureDate": {
-        "question": "日本を出国したのはいつですか？",
-        "description": "出国した日を選択してください"
+        "question": "When did you leave Japan?",
+        "description": "Select your departure date"
       },
       "deadline": {
-        "question": "出国から2年以内ですか？",
-        "fail": "出国から2年を超えると権利が消失します"
-      }
-    },
-    "result": {
-      "eligible": {
-        "title": "もらえる可能性があります！",
-        "description": "以下の条件に当てはまれば、脱退一時金を受け取れます",
-        "estimatedAmount": "予想受取額",
-        "amountNote": "{months}ヶ月加入の場合の目安",
-        "cta": "登録して続ける",
-        "nextSteps": "次のステップ"
-      },
-      "notEligible": {
-        "title": "現在は対象外です",
-        "tip": "日本年金機構に問い合わせると、詳しい情報がわかります",
-        "consultLink": "年金事務所に相談する",
-        "retry": "最初から"
+        "question": "Is it within 2 years since you left Japan?",
+        "fail": "The right expires 2 years after leaving Japan"
       }
     },
     "pensionHistory": {
-      "warning": "過去に年金を受けたことがある場合、受け取れない、または金額が制限される可能性があります"
+      "warning": "If you have received pension benefits before, you may not be eligible or the amount may be limited"
     },
-    "disclaimer": "※この結果はあくまで目安です。正式な判定は年金機構が行います"
+    "result": {
+      "eligible": {
+        "title": "You May Be Eligible!",
+        "description": "You can receive lump-sum withdrawal if you meet these conditions",
+        "estimatedAmount": "Estimated Amount",
+        "amountNote": "Based on {months} months of enrollment",
+        "cta": "Register to Continue",
+        "nextSteps": "Next Steps"
+      },
+      "notEligible": {
+        "title": "Currently Not Eligible",
+        "tip": "Contact Japan Pension Service for more information",
+        "consultLink": "Consult Pension Office",
+        "retry": "Start Over"
+      }
+    },
+    "disclaimer": "* This is only an estimate. Final determination is made by Japan Pension Service"
   },
   "register": {
-    "title": "登録",
-    "selectMethod": "ログイン方法を選んでください",
-    "selectMethodDesc": "アカウントを作成して，申請を続けましょう",
-    "google": "Googleで続ける",
-    "or": "または",
-    "emailRegister": "メールアドレスで登録",
-    "emailFormTitle": "メールアドレスで登録",
-    "name": "お名前（ローマ字）",
-    "namePlaceholder": "例：TARO YAMADA",
-    "email": "メールアドレス",
-    "confirmEmail": "メールアドレス（確認用）",
-    "emailPlaceholder": "例：example@email.com",
-    "privacyNote": "プライバシーポリシーに同意いただいたものとして取り扱います",
-    "submit": "登録して続ける",
-    "later1": "今は登録せずに",
-    "later2": "書類を準備する",
-    "laterNote": "登録すると申請の進捗を追跡できます",
-    "successTitle": "登録完了！",
-    "successSubtitle": "いつでも申請を進められます",
-    "yourAmount": "あなたの予想受取額",
-    "amountNote": "{months}ヶ月加入の場合の目安",
-    "nextSteps": "次のステップ",
-    "step1Title": "書類を準備する",
-    "step1Desc": "必要な書類をアップロードまたは郵送",
-    "step2Title": "申請書を郵送する",
-    "step2Desc": "書類が揃ったら，年金機構に郵送",
-    "step3Title": "入金待ち",
-    "step3Desc": "約4ヶ月後，口座に振り込まれます",
-    "goToDocuments": "書類を準備する"
+    "title": "Register",
+    "selectMethod": "Choose how to sign in",
+    "selectMethodDesc": "Create an account to continue your application",
+    "google": "Continue with Google",
+    "or": "or",
+    "emailRegister": "Sign up with email",
+    "emailFormTitle": "Sign up with email",
+    "name": "Your name (in Roman letters)",
+    "namePlaceholder": "Example: JOHN SMITH",
+    "email": "Email address",
+    "confirmEmail": "Confirm email address",
+    "emailPlaceholder": "example@email.com",
+    "privacyNote": "By registering, you agree to our privacy policy",
+    "submit": "Register and Continue",
+    "later1": "Skip for now and",
+    "later2": "prepare documents",
+    "laterNote": "Registering allows you to track your application progress",
+    "successTitle": "Registration Complete!",
+    "successSubtitle": "You can continue your application anytime",
+    "yourAmount": "Your Estimated Amount",
+    "amountNote": "Based on {months} months of enrollment",
+    "nextSteps": "Next Steps",
+    "step1Title": "Prepare Documents",
+    "step1Desc": "Upload or mail your required documents",
+    "step2Title": "Mail Application",
+    "step2Desc": "Send your application to Japan Pension Service",
+    "step3Title": "Receive Payment",
+    "step3Desc": "About 4 months later, money is deposited",
+    "goToDocuments": "Prepare Documents"
   },
   "documents": {
-    "title": "書類を準備",
-    "estimatedAmount": "予想受取額",
-    "deadline": "申請期限まで",
-    "deadlineWarning": "出国から2年以内に申請が必要です",
-    "progress": "準備状況",
-    "items": "点完了",
-    "allComplete": "すべての必須書類が完了しました！",
-    "required": "必須",
-    "optional": "任意",
-    "upload": "アップロード",
-    "uploaded": "アップロード済み",
+    "title": "Prepare Documents",
+    "estimatedAmount": "Estimated Amount",
+    "deadline": "Apply within",
+    "deadlineWarning": "You must apply within 2 years of leaving Japan",
+    "progress": "Progress",
+    "items": "items completed",
+    "allComplete": "All required documents are ready!",
+    "required": "Required",
+    "optional": "Optional",
+    "upload": "Upload",
+    "uploaded": "Uploaded",
     "mailing": {
-      "title": "郵送代行サービス",
-      "description": "印刷・郵送を代行します",
+      "title": "Mailing Service",
+      "description": "We'll print and mail for you",
       "price": "¥3,000",
-      "cta": "依頼"
+      "cta": "Request"
     },
-    "submitApplication": "申請を完了する",
-    "helpLink": "よくある質問",
-    "documentItems": {
-      "pensionCertificate": {
-        "title": "年金加入期間証明書",
-        "description": "日本で年金に加入していた期間の証明書"
-      },
-      "passport": {
-        "title": "パスポートコピー",
-        "description": "パスポートの個人情報ページ",
-        "example": "写真のページ"
-      },
-      "residentRecord": {
-        "title": "住民票除票",
-        "description": "日本出国前の最後の居住地の証明書",
-        "example": "市区町村役場で発行"
-      },
-      "bankAccount": {
-        "title": "銀行口座情報",
-        "description": "返金を受け取る口座"
-      },
-      "withholdingSlip": {
-        "title": "源泉徴収票",
-        "description": "離職時に会社から発行",
-        "example": "白い紙"
-      }
-    }
+    "submitApplication": "Complete Application",
+    "helpLink": "FAQ"
   },
   "mypage": {
-    "title": "マイページ",
-    "status": "ステータス",
-    "statusComplete": "書類準備完了",
-    "statusMailed": "郵送完了・審査中",
-    "statusReviewing": "審査中",
-    "statusApproved": "承認済み",
-    "statusPaid": "入金完了",
-    "estimatedAmount": "予想受取額",
-    "expectedPayment": "入金予定",
-    "daysLater": "約{days}日後",
-    "nextAction": "次のアクション",
-    "actionMail": "書類を郵送してください",
-    "actionWait": "審査結果をお待ちください（約4ヶ月）",
-    "reportMailed": "郵送完了を報告",
-    "todoList": "Todoリスト",
-    "documents": "ダウンロード書類",
-    "countdownTitle": "入金予定まで",
-    "countdownDays": "日",
-    "pensionOffice": "年金事務所",
-    "share": "シェアする",
-    "mailingService": "郵送代行サービス",
+    "title": "My Page",
+    "status": "Status",
+    "statusComplete": "Documents Ready",
+    "statusMailed": "Mailed - Under Review",
+    "statusReviewing": "Under Review",
+    "statusApproved": "Approved",
+    "statusPaid": "Paid",
+    "estimatedAmount": "Estimated Amount",
+    "expectedPayment": "Expected Payment",
+    "daysLater": "About {days} days",
+    "nextAction": "Next Action",
+    "actionMail": "Please mail your documents",
+    "actionWait": "Please wait for review (about 4 months)",
+    "reportMailed": "Report Mailed",
+    "todoList": "Todo List",
+    "documents": "Documents",
+    "countdownTitle": "Until Payment",
+    "countdownDays": "days",
+    "pensionOffice": "Pension Office",
+    "share": "Share",
+    "mailingService": "Mailing Service",
     "mailingPrice": "¥3,000",
     "mailedModal": {
-      "title": "郵送完了報告",
-      "description": "日本年金機構に書類を郵送した場合は、完了報告给我们，让我们知道进度。",
-      "mailedDate": "郵送した日",
-      "warning": "※ 郵送した書類が年金機構に到着するまで、審査は開始されません。",
-      "submit": "郵送完了を報告する"
+      "title": "Report Mailing Complete",
+      "description": "If you've mailed your documents to Japan Pension Service, please report completion.",
+      "mailedDate": "Date Mailed",
+      "warning": "* Review will not start until your documents arrive at Japan Pension Service.",
+      "submit": "Report Completion"
     },
     "generateModal": {
-      "title": "申請書をダウンロード",
-      "description": "申請書をダウンロードして、必要事項を記入してください。",
-      "hint": "💡 ヒント",
-      "hintText": "記入例を見ながら填写すると、間違いを防げます。",
-      "download": "ダウンロード"
+      "title": "Download Application",
+      "description": "Download the application form and fill in the required information.",
+      "hint": "💡 Tip",
+      "hintText": "Fill in using the example as a guide to avoid mistakes.",
+      "download": "Download"
     },
     "statusLabels": {
-      "ready": "準備完了",
-      "pending": "準備中"
+      "ready": "Ready",
+      "pending": "Pending"
     }
   },
   "accessibility": {
-    "skipToMain": "メインコンテンツにスキップ",
-    "loading": "読み込み中",
-    "loaded": "読み込み完了",
-    "error": "エラー",
-    "success": "成功",
-    "warning": "警告",
-    "required": "必須",
-    "optional": "任意",
-    "expanded": "展開済み",
-    "collapsed": "折りたたみ済み",
-    "menu": "メニュー",
-    "closeMenu": "メニューを閉じる",
-    "openMenu": "メニューを開く",
-    "previous": "前へ",
-    "next": "次へ",
-    "goToTop": "トップに戻る",
+    "skipToMain": "Skip to main content",
+    "loading": "Loading",
+    "loaded": "Loaded",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "required": "Required",
+    "optional": "Optional",
+    "expanded": "Expanded",
+    "collapsed": "Collapsed",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu",
+    "previous": "Previous",
+    "next": "Next",
+    "goToTop": "Go to top",
     "formValidation": {
-      "required": "この項目は必須です",
-      "invalidEmail": "正しいメールアドレスを入力してください",
-      "invalidFormat": "正しい形式で入力してください",
-      "tooShort": "{min}文字以上で入力してください",
-      "tooLong": "{max}文字以内で入力してください",
-      "passwordMismatch": "パスワードが一致しません"
+      "required": "This field is required",
+      "invalidEmail": "Please enter a valid email address",
+      "invalidFormat": "Please enter in the correct format",
+      "tooShort": "Please enter at least {min} characters",
+      "tooLong": "Please enter no more than {max} characters",
+      "passwordMismatch": "Passwords do not match"
     },
     "upload": {
-      "dropzone": "ファイルをドラッグ＆ドロップ",
-      "browse": "またはタップして選択",
-      "uploading": "アップロード中...",
-      "uploaded": "アップロード完了",
-      "error": "アップロードに失敗しました",
-      "remove": "ファイルを削除"
+      "dropzone": "Drag and drop files here",
+      "browse": "or tap to select",
+      "uploading": "Uploading...",
+      "uploaded": "Upload complete",
+      "error": "Upload failed",
+      "remove": "Remove file"
     }
   },
   "toast": {
-    "success": "成功",
-    "error": "エラー",
-    "warning": "警告",
-    "info": "情報",
-    "dismiss": "閉じる",
-    "loggedOut": "ログアウトしました"
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Info",
+    "dismiss": "Dismiss"
   },
   "navigation": {
-    "home": "ホーム",
-    "eligibility": "資格確認",
-    "documents": "書類",
-    "mypage": "マイページ",
-    "settings": "設定",
-    "language": "言語",
-    "login": "ログイン",
-    "register": "新規登録",
-    "logout": "ログアウト",
-    "menu": "メニュー",
-    "closeMenu": "メニューを閉じる",
-    "faq": "よくある質問",
-    "requirements": "受給要件",
-    "terms": "利用規約",
-    "privacy": "プライバシーポリシー",
-    "contact": "お問い合わせ"
+    "home": "Home",
+    "eligibility": "Eligibility",
+    "documents": "Documents",
+    "mypage": "My Page",
+    "settings": "Settings",
+    "language": "Language",
+    "login": "Login",
+    "register": "Sign Up",
+    "logout": "Logout",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "faq": "FAQ",
+    "requirements": "Requirements",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "contact": "Contact"
   },
   "terms": {
-    "title": "利用規約",
+    "title": "Terms of Service",
     "section1": {
-      "title": "第1条（適用）",
-      "content": "本利用規約は、本サービスの提供条件及び利用に関する事項を定めるものです。"
+      "title": "Article 1 (Application)",
+      "content": "These Terms of Service establish the conditions and matters concerning the provision and use of the Service."
     },
     "section2": {
-      "title": "第2条（サービスの内容）",
-      "content": "本サービスは、脱退一時金の申請を希望する外国人の方を支援する情報提供サービスです。"
+      "title": "Article 2 (Service Content)",
+      "content": "This Service is an information service that supports foreign nationals who wish to apply for Lump-sum Withdrawal Payment."
     },
     "section3": {
-      "title": "第3条（免責事項）",
-      "content": "本サービスを通じて提供される情報は、日本年金機構の公式情報を基に作成されていますが、正式な判定は年金機構が行います。"
+      "title": "Article 3 (Disclaimer)",
+      "content": "The information provided through this Service is based on official information from the Japan Pension Service, but the final determination is made by the Pension Service."
     },
     "section4": {
-      "title": "第4条（著作権）",
-      "content": "本サービスに掲載される情報の著作権は、本サービスに帰属します。"
+      "title": "Article 4 (Copyright)",
+      "content": "The copyright of information published in this Service belongs to this Service."
     }
   },
   "privacy": {
-    "title": "プライバシーポリシー",
+    "title": "Privacy Policy",
     "section1": {
-      "title": "1. 個人情報の収集",
-      "content": "本サービスでは、サービスの提供必要な範囲内で個人情報を収集場合があります。"
+      "title": "1. Collection of Personal Information",
+      "content": "This Service may collect personal information within the scope necessary for providing the Service."
     },
     "section2": {
-      "title": "2. 個人情報の利用",
-      "content": "収集した個人情報は、サービス提供及びユーザーサポートの目的でのみ利用します。"
+      "title": "2. Use of Personal Information",
+      "content": "Collected personal information is used only for the purpose of providing the Service and user support."
     },
     "section3": {
-      "title": "3. 第三者への提供",
-      "content": "法令に基づく場合を除き、個人情報を第三者に提供することはございません。"
+      "title": "3. Provision to Third Parties",
+      "content": "Personal information will not be provided to third parties except as required by law."
     },
     "section4": {
-      "title": "4. 安全管理措置",
-      "content": "個人情報を適切に管理し、漏洩等の防止に努めます。"
+      "title": "4. Security Measures",
+      "content": "We will appropriately manage personal information and strive to prevent leakage, etc."
     },
     "section5": {
-      "title": "5. お問い合わせ",
-      "content": "個人情報に関するご質問は問い合わせください。"
+      "title": "5. Inquiries",
+      "content": "For questions regarding personal information, please contact us from the Contact page."
     }
   },
   "contact": {
-    "title": "お問い合わせ",
-    "description": "脱退一時金に関するご質問やご相談は、以下の方法でお問い合わせください。",
+    "title": "Contact Us",
+    "description": "For questions about Lump-sum Withdrawal Payment, please contact us through the following methods.",
     "email": {
-      "label": "メールアドレス",
+      "label": "Email Address",
       "value": "support@nenkinback.com"
     },
     "phone": {
-      "label": "電話番号",
+      "label": "Phone Number",
       "value": "03-1234-5678",
-      "hours": "営業時間: 平日 9:00-18:00"
+      "hours": "Business Hours: Weekdays 9:00-18:00"
     },
     "address": {
-      "label": "所在地",
-      "value": "東京都新宿区西新宿1-1-1 新宿ビル 10階"
+      "label": "Address",
+      "value": "1-1-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo\nShinjuku Building 10F"
     },
-    "note": "※ 日本年金機構へのご質問は、最寄りの年金事務所または日本年金機構本部へ直接お問い合わせください。"
+    "note": "* For questions about Japan Pension Service, please contact your local pension office or Japan Pension Service headquarters directly."
   },
   "loading": {
-    "loading": "読み込み中...",
-    "processing": "処理中...",
-    "pleaseWait": "しばらくお待ちください",
-    "error": "エラーが発生しました",
-    "retry": "再試行",
-    "retryLabel": "再試行"
-  },
-  "validation": {
-    "departureDateRequired": "出国日を入力してください",
-    "pensionTypeRequired": "受けたことのある年金の種類を入力してください",
-    "bankInfoRequired": "銀行名・支行名・口座番号・名義人を入力してください"
-},
+    "loading": "Loading...",
+    "processing": "Processing...",
+    "pleaseWait": "Please wait",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "retryLabel": "Retry"
+  }
+}
