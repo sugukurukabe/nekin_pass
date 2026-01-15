@@ -1,0 +1,603 @@
+{
+  "common": {
+    "appName": "NenkinBack",
+    "tagline": "Hỗ trợ lệnh chi một lần",
+    "continue": "Tiếp tục",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "submit": "Gửi",
+    "cancel": "Hủy",
+    "close": "Đóng",
+    "download": "Tải xuống",
+    "loading": "Đang tải...",
+    "error": "Đã xảy ra lỗi",
+    "yes": "Có",
+    "no": "Không"
+  },
+  "header": {
+    "official": "Cơ quan lương hưu chính thức",
+    "requirements": "Điều kiện nhận",
+    "documents": "Giấy tờ cần thiết",
+    "faq": "Câu hỏi thường gặp"
+  },
+  "requirements": {
+    "title": "Điều kiện nhận",
+    "eligible": {
+      "title": "Ai có thể nhận lệnh chi một lần",
+      "items": [
+        "Những người không có quốc tịch Nhật Bản",
+        "Những người có thời gian tham gia lương hưu từ 6 tháng trở lên nhưng dưới 120 tháng",
+        "Những người chưa từng nhận lương hưu tàn tật",
+        "Những người đã rời khỏi Nhật Bản trong vòng 2 năm"
+      ]
+    },
+    "notEligible": {
+      "title": "Ai không thể nhận",
+      "items": [
+        "Những người có quốc tịch Nhật Bản",
+        "Những người có thời gian tham gia lương hưu dưới 6 tháng",
+        "Những người đã từng nhận lương hưu tàn tật",
+        "Những người đã rời khỏi Nhật Bản hơn 2 năm trước"
+      ]
+    },
+    "documents": {
+      "title": "Giấy tờ cần thiết",
+      "items": [
+        "Đơn yêu cầu lệnh chi một lần",
+        "Bản sao hộ chiếu",
+        "Giấy xác nhận xóa đăng ký cư trú",
+        "Thông tin tài khoản ngân hàng",
+        "Biên lai khấu lưu (Tùy chọn)"
+      ]
+    },
+    "note": "* Vui lòng liên hệ Cơ quan Lương hưu Nhật Bản để biết chi tiết"
+  },
+  "faq": {
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "searchPlaceholder": "Tìm kiếm",
+    "items": {
+      "what": {
+        "question": "Lệnh chi một lần là gì?",
+        "answer": "Đây là chế độ cho phép người nước ngoài từng tham gia hệ thống lương hưu Nhật Bản nhận được một khoản tiền một lần khi rời khỏi Nhật Bản, tùy thuộc vào thời gian tham gia."
+      },
+      "deadline": {
+        "question": "Thời hạn nộp đơn là khi nào?",
+        "answer": "Nộp đơn trong vòng 2 năm sau khi rời khỏi Nhật Bản. Vui lòng nộp đơn càng sớm càng tốt."
+      },
+      "amount": {
+        "question": "Tôi có thể nhận được bao nhiêu tiền?",
+        "answer": "Số tiền tùy thuộc vào thời gian tham gia và loại lương hưu. Khoảng 80.000 yên cho 6 tháng, 300.000 yên cho 1,5 năm, và khoảng 800.000 yên cho 5 năm."
+      },
+      "documents": {
+        "question": "Những giấy tờ nào cần thiết?",
+        "answer": "Cần có Đơn đề nghị thanh toán lệnh chi một lần, hộ chiếu, thẻ cư trú hoặc sổ lương hưu. Vui lòng kiểm tra trang Giấy tờ để biết chi tiết."
+      },
+      "where": {
+        "question": "Tôi nộp đơn ở đâu?",
+        "answer": "Nộp đơn qua đường bưu điện đến cơ quan lương hưu có thẩm quyền khu vực bạn sinh sống hoặc đến trụ sở/chi nhánh của Cơ quan Lương hưu Nhật Bản."
+      },
+      "language": {
+        "question": "Tôi không giỏi tiếng Nhật nhưng có thể nộp đơn không?",
+        "answer": "Có, đơn có sẵn bằng 14 ngôn ngữ. Dịch vụ của chúng tôi cũng hỗ trợ 14 ngôn ngữ."
+      },
+      "bank": {
+        "question": "Tôi không có tài khoản ngân hàng Nhật Bản",
+        "answer": "Có thể chuyển khoản đến tài khoản ngân hàng nước ngoài. Tuy nhiên, có thể có phí. Tài khoản Japan Post Bank có thể không hỗ trợ chuyển khoản quốc tế."
+      },
+      "twice": {
+        "question": "Tôi có thể nộp đơn hai lần không?",
+        "answer": "Lệnh chi một lần chỉ có thể nộp đơn một lần trong đời. Ngay cả khi bạn quay lại Nhật Bản và tham gia lương hưu, bạn không đủ điều kiện."
+      },
+      "status": {
+        "question": "Tôi muốn kiểm tra tình trạng đơn",
+        "answer": "Bạn có thể kiểm tra tình trạng bằng cách liên hệ với Cơ quan Lương hưu Nhật Bản. Bạn cũng có thể kiểm tra tiến độ từ Trang cá nhân."
+      },
+      "timeline": {
+        "question": "Mất bao lâu để nhận tiền?",
+        "answer": "Thẩm tra mất khoảng 4 tháng sau khi nộp đơn. Tiền sẽ được chuyển vào tài khoản đã chỉ định sau khi thẩm tra hoàn tất."
+      }
+    }
+  },
+  "landing": {
+    "hero": {
+      "title": "Hỗ trợ nộp đơn lệnh chi một lần",
+      "subtitle": "Lump-sum Withdrawal Payment Support",
+      "description": "Lệnh chi một lần là chế độ công cho phép người nước ngoài từng làm việc tại Nhật Bản lấy lại một phần tiền lương hưu đã đóng",
+      "cta": "Kiểm tra điều kiện nhận (Miễn phí)",
+      "ctaNote": "Khoảng 2 phút, không cần đăng ký"
+    },
+    "warning": {
+      "title": "Bạn có biết?",
+      "description": "Nhiều người nước ngoài đã về nước mà không nộp đơn nhận lại tiền lương hưu. Đừng để quyền lợi của bạn bị bỏ lại."
+    },
+    "stats": {
+      "totalCases": "Tổng số quyết định chi trả",
+      "totalCasesPeriod": "10 năm qua",
+      "foreignResidents": "Người nước ngoài cư trú",
+      "foreignResidentsYear": "2024",
+      "unclaimedRate": "Tỷ lệ ước tính chưa yêu cầu"
+    },
+    "performance": {
+      "title": "Thành tích hỗ trợ NenkinBack",
+      "applications": "Hỗ trợ nộp đơn",
+      "totalAmount": "Tổng số tiền hỗ trợ nhận lại",
+      "languages": "Ngôn ngữ hỗ trợ",
+      "approvalRate": "Tỷ lệ phê duyệt",
+      "satisfaction": "Độ hài lòng"
+    },
+    "journey": {
+      "title": "Tình huống của bạn là gì?",
+      "subtitle": "Nhấn để chọn",
+      "intern": {
+        "title": "Đã hoàn thành thực tập kỹ năng và về nước",
+        "subtitle": "Technical Intern Training"
+      },
+      "ssw": {
+        "title": "Làm việc theo diện kỹ năng đặc định",
+        "subtitle": "Specified Skilled Worker"
+      },
+      "left": {
+        "title": "Đã rời khỏi Nhật Bản",
+        "subtitle": "Already left Japan"
+      },
+      "longterm": {
+        "title": "Đóng lương hưu trên 5 năm, chưa yêu cầu",
+        "subtitle": "Paid 5+ years, not claimed"
+      }
+    },
+    "thanks": {
+      "title": "Cảm ơn bạn đã làm việc tại Nhật Bản",
+      "description": "Đóng góp của bạn đã hỗ trợ xã hội Nhật Bản. Bây giờ đến lượt chúng tôi đáp lại. Hãy lấy lại quyền lợi của bạn."
+    },
+    "testimonials": {
+      "title": "Phản hồi từ người dùng"
+    },
+    "links": {
+      "title": "Liên kết thông tin chính thức",
+      "nenkin": "Cơ quan Lương hưu Nhật Bản - Lệnh chi một lần",
+      "forms": "Tải mẫu đơn (14 ngôn ngữ)",
+      "office": "Tìm văn phòng lương hưu"
+    }
+  },
+  "eligibility": {
+    "title": "Kiểm tra điều kiện nhận",
+    "stepIndicator": "Bước {current} / {total}",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "checkResult": "Xem kết quả",
+    "pleaseSelect": "Vui lòng chọn một phương án",
+    "options": {
+      "yes": "Có",
+      "no": "Không",
+      "unknown": "Tôi không biết",
+      "yesDesc": "Có",
+      "noDesc": "Không"
+    },
+    "steps": {
+      "personal": {
+        "title": "Thông tin cơ bản",
+        "description": "Vui lòng cho biết thông tin cơ bản của bạn"
+      },
+      "residence": {
+        "title": "Thông tin cư trú",
+        "description": "Vui lòng cho biết tình trạng cư trú và thời gian lưu trú tại Nhật Bản"
+      },
+      "employment": {
+        "title": "Công việc & Lương hưu",
+        "description": "Vui lòng cho biết về công việc và tình trạng đóng lương hưu"
+      },
+      "departure": {
+        "title": "Thông tin xuất cảnh",
+        "description": "Vui lòng cho biết về việc xuất cảnh khỏi Nhật Bản"
+      },
+      "pensionHistory": {
+        "title": "Lịch sử lương hưu",
+        "description": "Bạn đã từng nhận lương hưu chưa?"
+      },
+      "bank": {
+        "title": "Tài khoản ngân hàng",
+        "description": "Vui lòng cho biết thông tin tài khoản ngân hàng để nhận tiền"
+      }
+    },
+    "field": {
+      "name": "Họ tên (chữ cái La Mã)",
+      "namePlaceholder": "Ví dụ: NGUYEN VAN A",
+      "nameKana": "Họ tên (Katakana)",
+      "nameKanaPlaceholder": "例: タナカ ハナコ",
+      "birthDate": "Ngày sinh",
+      "nationality": "Quốc tịch",
+      "passportNumber": "Số hộ chiếu",
+      "passportNumberPlaceholder": "Ví dụ: AB1234567",
+      "residenceStatus": "Tình trạng cư trú",
+      "residencePeriod": "Thời gian lưu trú tại Nhật Bản",
+      "hasBlueCard": "Bạn có thẻ My Number màu xanh dương không?",
+      "pensionType": "Loại lương hưu bạn đã tham gia",
+      "employmentStatus": "Hình thức làm việc",
+      "employerName": "Tên công ty",
+      "employerNamePlaceholder": "Ví dụ: Công ty ABC",
+      "lastWorkDate": "Ngày làm việc cuối cùng",
+      "departureStatus": "Tình trạng xuất cảnh",
+      "departureDate": "Ngày xuất cảnh",
+      "reEntryPermit": "Bạn có giấy phép tái nhập cảnh không?",
+      "intendToReturn": "Bạn có dự định tái nhập cảnh Nhật Bản trong tương lai không?",
+      "receivedPension": "Bạn đã từng nhận lương hưu chưa?",
+      "pensionTypeReceived": "Loại lương hưu đã nhận",
+      "pensionTypeReceivedPlaceholder": "Ví dụ: Lương hưu khuyết tật, Lương hưu hưu trí",
+      "hasJapaneseBank": "Bạn có tài khoản ngân hàng Nhật Bản không?",
+      "accountType": "Loại tài khoản",
+      "bankName": "Tên ngân hàng",
+      "bankNamePlaceholder": "Ví dụ: Ngân hàng Mitsubishi UFJ",
+      "branchName": "Tên chi nhánh",
+      "branchNamePlaceholder": "Ví dụ: Chi nhánh Shinjuku",
+      "accountNumber": "Số tài khoản (7 chữ số)",
+      "accountNumberPlaceholder": "Ví dụ: 1234567",
+      "accountHolder": "Tên chủ tài khoản",
+      "accountHolderPlaceholder": "Ví dụ: NGUYEN VAN A"
+    },
+    "accountType": {
+      "savings": "Tiền gửi thường",
+      "current": "Tài khoản vãng lai",
+      "ordinary": "Tiền gửi thường",
+      "unknown": "Tôi không biết",
+      "yesDesc": "Có",
+      "noDesc": "Không"
+    },
+    "residenceStatus": {
+      "skill_specified": "Kỹ năng đặc định",
+      "technical_intern": "Thực tập kỹ năng",
+      "student": "Du học sinh",
+      "work_planning": "Working Holiday",
+      "engineer": "Kỹ sư / Kiến thức nhân văn / Dịch vụ quốc tế",
+      "highly_skilled": "Chuyên gia có tay nghề cao",
+      "business_manager": "Quản lý kinh doanh",
+      "other": "Khác"
+    },
+    "residencePeriod": {
+      "lessThan6": "Dưới 6 tháng",
+      "6to12": "6 tháng đến 1 năm",
+      "12to24": "1 đến 2 năm",
+      "24to36": "2 đến 3 năm",
+      "36to60": "3 đến 5 năm",
+      "over60": "Trên 5 năm"
+    },
+    "hasBlueCard": {
+      "yesDesc": "Tôi có thẻ màu xanh dương (có chip IC ở mặt sau)",
+      "noDesc": "Đó là thẻ màu cam hoặc xanh lá thông thường"
+    },
+    "pensionType": {
+      "kokumin": "Chỉ Lương hưu Quốc dân",
+      "kyosai": "Chỉ Lương hưu Tương hỗ",
+      "both": "Cả Lương hưu Quốc dân và Tương hỗ"
+    },
+    "employmentStatus": {
+      "employee": "Nhân viên công ty",
+      "self_employed": "Kinh doanh tự do",
+      "unemployed": "Thất nghiệp"
+    },
+    "departureStatus": {
+      "already_left": "Đã về nước",
+      "already_left_desc": "Tôi đã rời khỏi Nhật Bản",
+      "will_leave": "Dự định về nước",
+      "will_leave_desc": "Vẫn đang sống ở Nhật Bản, dự định về nước sớm",
+      "staying": "Đang ở Nhật Bản (không có dự định về nước)",
+      "staying_desc": "Dự định tiếp tục sống ở Nhật Bản"
+    },
+    "receivedPension": {
+      "yesDesc": "Tôi đã nhận lương hưu khuyết tật hoặc tử tuất",
+      "noDesc": "Tôi chưa từng nhận lương hưu nào"
+    },
+    "hasJapaneseBank": {
+      "yesDesc": "Tôi có tài khoản ngân hàng Nhật Bản mang tên mình",
+      "noDesc": "Tôi không có tài khoản Nhật Bản (muốn chuyển về nước)"
+    },
+    "helpTip": {
+      "name": "Vui lòng ghi họ tên như trên hộ chiếu",
+      "accountNumber": "Số tài khoản là 7 chữ số. Không cần nhập ký hiệu sổ tiết kiệm cũ",
+      "accountHolder": "Vui lòng ghi bằng chữ cái La Mã. Cần thiết cho chuyển tiền quốc tế",
+      "departure": "Departure from Japan must be within 2 years for eligibility. Apply as soon as possible.",
+      "personal": "Enter your name as it appears on your passport"
+    },
+    "warnings": {
+      "title": "Lưu ý"
+    },
+    "bank": {
+      "requirementsTitle": "Yêu cầu về tài khoản ngân hàng",
+      "requirement1": "Tài khoản phải mang tên bạn",
+      "requirement2": "Vui lòng kiểm tra với ngân hàng về chuyển tiền quốc tế",
+      "requirement3": "Tài khoản Bưu điện Nhật Bản có thể không hỗ trợ chuyển tiền quốc tế",
+      "foreignTransferWarning": "Nếu bạn không có tài khoản ngân hàng Nhật Bản, cần thực hiện thủ tục chuyển tiền quốc tế và có thể mất phí"
+    },
+    "questions": {
+      "nationality": {
+        "question": "Bạn có quốc tịch Nhật Bản không?",
+        "description": "Lệnh chi một lần dành cho người nước ngoài từng cư trú tại Nhật Bản",
+        "yesDesc": "Tôi có quốc tịch Nhật Bản",
+        "noDesc": "Tôi không có quốc tịch Nhật Bản",
+        "fail": "Công dân Nhật Bản không đủ điều kiện nhận lệnh chi một lần"
+      },
+      "months": {
+        "question": "Bạn đã đóng lương hưu Nhật Bản bao lâu?",
+        "description": "Vui lòng chọn thời gian tham gia",
+        "options": {
+          "lessThan6": "Dưới 6 tháng",
+          "6to60": "6 tháng đến 5 năm",
+          "60to120": "5 đến 10 năm",
+          "over120": "Trên 10 năm"
+        },
+        "failLess": "Dưới 6 tháng không đủ điều kiện",
+        "failMore": "Trên 10 năm đủ điều kiện nhận lương hưu hưu trí"
+      },
+      "disability": {
+        "question": "Bạn đã từng nhận lương hưu khuyết tật chưa?",
+        "description": "Lương hưu khuyết tật là lương hưu do bệnh hoặc thương tích",
+        "yesDesc": "Có, tôi đã nhận",
+        "noDesc": "Không, chưa từng nhận",
+        "fail": "Những người đã nhận lương hưu khuyết tật không đủ điều kiện"
+      },
+      "residence": {
+        "question": "Tình trạng hiện tại của bạn là gì?",
+        "description": "",
+        "options": {
+          "leaving": "Đang sống ở Nhật Bản (dự định về nước)",
+          "leavingDesc": "Vẫn đang sống ở Nhật Bản, dự định về nước",
+          "staying": "Đang sống ở Nhật Bản (không có dự định về nước)",
+          "stayingDesc": "Dự định tiếp tục sống ở Nhật Bản",
+          "left": "Đã về nước",
+          "leftDesc": "Đã rời khỏi Nhật Bản"
+        },
+        "fail": "Bạn không thể nộp đơn khi đang ở Nhật Bản"
+      },
+      "departureDate": {
+        "question": "Bạn đã rời Nhật Bản khi nào?",
+        "description": "Vui lòng chọn ngày xuất cảnh"
+      },
+      "deadline": {
+        "question": "Bạn đã xuất cảnh được dưới 2 năm chưa?",
+        "fail": "Quyền lợi hết hạn sau 2 năm kể từ khi xuất cảnh"
+      }
+    },
+    "pensionHistory": {
+      "warning": "Nếu bạn đã từng nhận lương hưu trước đây, bạn có thể không đủ điều kiện hoặc số tiền có thể bị giới hạn"
+    },
+    "result": {
+      "eligible": {
+        "title": "Bạn có thể đủ điều kiện!",
+        "description": "Bạn có thể nhận lệnh chi một lần nếu đáp ứng các điều kiện này",
+        "estimatedAmount": "Số tiền ước tính",
+        "amountNote": "Dựa trên {months} tháng tham gia",
+        "cta": "Đăng ký để tiếp tục",
+        "nextSteps": "Bước tiếp theo"
+      },
+      "notEligible": {
+        "title": "Hiện tại không đủ điều kiện",
+        "tip": "Liên hệ Cơ quan Lương hưu Nhật Bản để biết thêm thông tin",
+        "consultLink": "Tư vấn với văn phòng lương hưu",
+        "retry": "Bắt đầu lại"
+      }
+    },
+    "disclaimer": "* Đây chỉ là ước tính. Quyết định cuối cùng do Cơ quan Lương hưu Nhật Bản đưa ra"
+  },
+  "register": {
+    "title": "Đăng ký",
+    "selectMethod": "Chọn cách đăng nhập",
+    "selectMethodDesc": "Tạo tài khoản để tiếp tục đơn",
+    "google": "Tiếp tục với Google",
+    "or": "hoặc",
+    "emailRegister": "Đăng ký bằng email",
+    "emailFormTitle": "Đăng ký bằng email",
+    "name": "Họ tên (chữ cái La Mã)",
+    "namePlaceholder": "Ví dụ: NGUYEN VAN A",
+    "email": "Địa chỉ email",
+    "confirmEmail": "Xác nhận địa chỉ email",
+    "emailPlaceholder": "example@email.com",
+    "privacyNote": "Bằng cách đăng ký, bạn đồng ý với chính sách bảo mật",
+    "submit": "Đăng ký và tiếp tục",
+    "later1": "Bỏ qua bây giờ và",
+    "later2": "chuẩn bị giấy tờ",
+    "laterNote": "Đăng ký cho phép bạn theo dõi tiến độ đơn",
+    "successTitle": "Đăng ký thành công!",
+    "successSubtitle": "Bạn có thể tiếp tục đơn bất cứ lúc nào",
+    "yourAmount": "Số tiền ước tính của bạn",
+    "amountNote": "Dựa trên {months} tháng tham gia",
+    "nextSteps": "Bước tiếp theo",
+    "step1Title": "Chuẩn bị giấy tờ",
+    "step1Desc": "Tải lên hoặc gửi bưu điện các giấy tờ cần thiết",
+    "step2Title": "Gửi đơn qua bưu điện",
+    "step2Desc": "Gửi đơn đến Cơ quan Lương hưu Nhật Bản",
+    "step3Title": "Nhận tiền",
+    "step3Desc": "Khoảng 4 tháng sau, tiền sẽ được chuyển",
+    "goToDocuments": "Chuẩn bị giấy tờ"
+  },
+  "documents": {
+    "title": "Chuẩn bị giấy tờ",
+    "estimatedAmount": "Số tiền ước tính",
+    "deadline": "Nộp đơn trong vòng",
+    "deadlineWarning": "Bạn phải nộp đơn trong vòng 2 năm kể từ khi xuất cảnh",
+    "progress": "Tiến độ",
+    "items": "mục đã hoàn thành",
+    "allComplete": "Tất cả giấy tờ cần thiết đã sẵn sàng!",
+    "required": "Bắt buộc",
+    "optional": "Tùy chọn",
+    "upload": "Tải lên",
+    "uploaded": "Đã tải lên",
+    "mailing": {
+      "title": "Dịch vụ gửi bưu điện",
+      "description": "Chúng tôi sẽ in và gửi thay bạn",
+      "price": "3.000 yên",
+      "cta": "Yêu cầu"
+    },
+    "submitApplication": "Hoàn tất đơn",
+    "helpLink": "Câu hỏi thường gặp"
+  },
+  "mypage": {
+    "title": "Trang cá nhân",
+    "status": "Trạng thái",
+    "statusComplete": "Đã chuẩn bị giấy tờ",
+    "statusMailed": "Đã gửi bưu điện - Đang xem xét",
+    "statusReviewing": "Đang xem xét",
+    "statusApproved": "Đã phê duyệt",
+    "statusPaid": "Đã nhận tiền",
+    "estimatedAmount": "Số tiền ước tính",
+    "expectedPayment": "Dự kiến thanh toán",
+    "daysLater": "Khoảng {days} ngày",
+    "nextAction": "Hành động tiếp theo",
+    "actionMail": "Vui lòng gửi giấy tờ qua bưu điện",
+    "actionWait": "Vui lòng chờ xem xét (khoảng 4 tháng)",
+    "reportMailed": "Báo cáo đã gửi",
+    "todoList": "Danh sách việc cần làm",
+    "documents": "Giấy tờ tải xuống",
+    "countdownTitle": "Đến khi nhận tiền",
+    "countdownDays": "ngày",
+    "pensionOffice": "Văn phòng lương hưu",
+    "share": "Chia sẻ",
+    "mailingService": "Dịch vụ gửi bưu điện",
+    "mailingPrice": "3.000 yên",
+    "mailedModal": {
+      "title": "Báo cáo hoàn thành gửi bưu điện",
+      "description": "Nếu bạn đã gửi giấy tờ đến Cơ quan Lương hưu Nhật Bản, vui lòng báo cáo hoàn thành.",
+      "mailedDate": "Ngày gửi",
+      "warning": "* Giấy tờ sẽ không được xem xét cho đến khi đến Cơ quan Lương hưu Nhật Bản.",
+      "submit": "Báo cáo đã gửi bưu điện"
+    },
+    "generateModal": {
+      "title": "Tải xuống đơn đăng ký",
+      "description": "Tải xuống đơn đăng ký và điền thông tin cần thiết.",
+      "hint": "💡 Gợi ý",
+      "hintText": "Bạn có thể tránh sai sót bằng cách điền theo ví dụ.",
+      "download": "Tải xuống"
+    },
+    "statusLabels": {
+      "ready": "Sẵn sàng",
+      "pending": "Đang chuẩn bị"
+    }
+  },
+  "accessibility": {
+    "skipToMain": "Chuyển đến nội dung chính",
+    "loading": "Đang tải",
+    "loaded": "Đã tải xong",
+    "error": "Lỗi",
+    "success": "Thành công",
+    "warning": "Cảnh báo",
+    "info": "Thông tin",
+    "required": "Bắt buộc",
+    "optional": "Tùy chọn",
+    "expanded": "Đã mở rộng",
+    "collapsed": "Đã thu gọn",
+    "menu": "Menu",
+    "closeMenu": "Đóng menu",
+    "openMenu": "Mở menu",
+    "previous": "Trước",
+    "next": "Tiếp theo",
+    "goToTop": "Quay lên đầu",
+    "formValidation": {
+      "required": "Mục này là bắt buộc",
+      "invalidEmail": "Vui lòng nhập địa chỉ email hợp lệ",
+      "invalidFormat": "Vui lòng nhập đúng định dạng",
+      "tooShort": "Vui lòng nhập ít nhất {min} ký tự",
+      "tooLong": "Vui lòng nhập không quá {max} ký tự",
+      "passwordMismatch": "Mật khẩu không khớp"
+    },
+    "upload": {
+      "dropzone": "Kéo và thả tệp vào đây",
+      "browse": "hoặc nhấn để chọn",
+      "uploading": "Đang tải lên...",
+      "uploaded": "Tải lên hoàn tất",
+      "error": "Tải lên thất bại",
+      "remove": "Xóa tệp"
+    }
+  },
+  "toast": {
+    "success": "Thành công",
+    "error": "Lỗi",
+    "warning": "Cảnh báo",
+    "info": "Thông tin",
+    "dismiss": "Đóng"
+  },
+  "navigation": {
+    "home": "Trang chủ",
+    "eligibility": "Kiểm tra điều kiện",
+    "documents": "Giấy tờ",
+    "mypage": "Trang cá nhân",
+    "settings": "Cài đặt",
+    "language": "Ngôn ngữ",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "logout": "Đăng xuất",
+    "menu": "Menu",
+    "closeMenu": "Đóng menu",
+    "faq": "Câu hỏi thường gặp",
+    "requirements": "Điều kiện",
+    "terms": "Điều khoản sử dụng",
+    "privacy": "Chính sách bảo mật",
+    "contact": "Liên hệ"
+  },
+  "terms": {
+    "title": "Điều khoản sử dụng",
+    "section1": {
+      "title": "Điều 1 (Áp dụng)",
+      "content": "Các Điều khoản sử dụng này quy định các điều kiện và vấn đề liên quan đến việc cung cấp và sử dụng Dịch vụ."
+    },
+    "section2": {
+      "title": "Điều 2 (Nội dung dịch vụ)",
+      "content": "Dịch vụ này là dịch vụ thông tin hỗ trợ người nước ngoài muốn nộp đơn lệnh chi một lần."
+    },
+    "section3": {
+      "title": "Điều 3 (Miễn trách)",
+      "content": "Thông tin được cung cấp qua Dịch vụ này dựa trên thông tin chính thức từ Cơ quan Lương hưu Nhật Bản, nhưng quyết định cuối cùng do Cơ quan Lương hưu đưa ra."
+    },
+    "section4": {
+      "title": "Điều 4 (Bản quyền)",
+      "content": "Bản quyền của thông tin đăng tải trong Dịch vụ này thuộc về Dịch vụ này."
+    }
+  },
+  "privacy": {
+    "title": "Chính sách bảo mật",
+    "section1": {
+      "title": "1. Thu thập thông tin cá nhân",
+      "content": "Dịch vụ này có thể thu thập thông tin cá nhân trong phạm vi cần thiết để cung cấp Dịch vụ."
+    },
+    "section2": {
+      "title": "2. Sử dụng thông tin cá nhân",
+      "content": "Thông tin cá nhân được thu thập chỉ được sử dụng cho mục đích cung cấp Dịch vụ và hỗ trợ người dùng."
+    },
+    "section3": {
+      "title": "3. Cung cấp cho bên thứ ba",
+      "content": "Thông tin cá nhân sẽ không được cung cấp cho bên thứ ba ngoại trừ khi được yêu cầu bởi pháp luật."
+    },
+    "section4": {
+      "title": "4. Biện pháp bảo mật",
+      "content": "Chúng tôi sẽ quản lý thông tin cá nhân một cách thích hợp và nỗ lực ngăn chặn rò rỉ, v.v."
+    },
+    "section5": {
+      "title": "5. Liên hệ",
+      "content": "Đối với các câu hỏi về thông tin cá nhân, vui lòng liên hệ chúng tôi từ trang Liên hệ."
+    }
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "description": "Đối với các câu hỏi về lệnh chi một lần, vui lòng liên hệ chúng tôi qua các phương thức sau.",
+    "email": {
+      "label": "Địa chỉ email",
+      "value": "support@nenkinback.com"
+    },
+    "phone": {
+      "label": "Số điện thoại",
+      "value": "03-1234-5678",
+      "hours": "Giờ làm việc: Thứ 2 - Thứ 6 9:00-18:00"
+    },
+    "address": {
+      "label": "Địa chỉ",
+      "value": "1-1-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo\nTòa nhà Shinjuku 10F"
+    },
+    "note": "* Đối với các câu hỏi về Cơ quan Lương hưu Nhật Bản, vui lòng liên hệ văn phòng lương hưu địa phương hoặc trụ sở chính của Cơ quan Lương hưu Nhật Bản."
+  },
+  "loading": {
+    "loading": "Đang tải...",
+    "processing": "Đang xử lý...",
+    "pleaseWait": "Vui lòng chờ",
+    "error": "Đã xảy ra lỗi",
+    "retry": "Thử lại",
+    "retryLabel": "Thử lại"
+  }
+}

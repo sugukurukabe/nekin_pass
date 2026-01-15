@@ -1,0 +1,603 @@
+{
+  "common": {
+    "appName": "NenkinBack",
+    "tagline": "Suporta sa Lump-sum Withdrawal",
+    "continue": "Magpatuloy",
+    "back": "Bumalik",
+    "next": "Susunod",
+    "submit": "Ipasa",
+    "cancel": "Kanselahin",
+    "close": "Isara",
+    "download": "I-download",
+    "loading": "Naglo-load...",
+    "error": "May error",
+    "yes": "Oo",
+    "no": "Hindi"
+  },
+  "header": {
+    "official": "Opisyal mula sa ahensya ng pension",
+    "requirements": "Mga kinakailangan para makakuha",
+    "documents": "Mga kailangang dokumento",
+    "faq": "Mga madalas na tanong"
+  },
+  "requirements": {
+    "title": "Mga Kinakailangan para Makakuha",
+    "eligible": {
+      "title": "Sino ang Makakakuha ng Lump-sum Withdrawal",
+      "items": [
+        "Ang mga hindi nagmamay-ari ng Japanese nationality",
+        "Ang mga may period ng pension enrollment na 6 months o more pero less than 120 months",
+        "Ang mga hindi pa nakakatanggap ng disability pension",
+        "Ang mga umalis sa Japan within 2 years"
+      ]
+    },
+    "notEligible": {
+      "title": "Sino ang Hindi Makakakuha",
+      "items": [
+        "Ang mga may Japanese nationality",
+        "Ang mga may period ng pension enrollment na less than 6 months",
+        "Ang mga nakakatanggap na ng disability pension",
+        "Ang mga umalis sa Japan ng higit sa 2 years ang nakalipas"
+      ]
+    },
+    "documents": {
+      "title": "Mga Kailangang Dokumento",
+      "items": [
+        "Lump-sum Withdrawal Application Form",
+        "Passport Copy",
+        "Certificate of Record Removal",
+        "Bank Account Information",
+        "Withholding Slip (Optional)"
+      ]
+    },
+    "note": "* Mangyaring makipag-ugnayan sa Japan Pension Service para sa mga detalye"
+  },
+  "faq": {
+  "faq": {
+    "title": "Mga Madalas na Tanong",
+    "searchPlaceholder": "Hanapin",
+    "items": {
+      "what": {
+        "question": "Ano ang Lump-sum Withdrawal Payment?",
+        "answer": "Ito ay programang nagbibigay-daan sa mga dayuhan na naka-enroll sa sistema ng pension ng Japan na makakuha ng lump-sum refund kapag umalis sa Japan, batay sa kanilang enrollment period."
+      },
+      "deadline": {
+        "question": "Ano ang deadline ng aplikasyon?",
+        "answer": "Ang aplikasyon ay dapat isumite sa loob ng 2 taon pagkatong umalis sa Japan. Mangyaring mag-apply hangga't maaga."
+      },
+      "amount": {
+        "question": "Magkano ang makukuha ko?",
+        "answer": "Ang halaga ay nakadepende sa enrollment period at uri ng pension. Humigit-kumulang 80,000 yen para sa 6 na buwan, 300,000 yen para sa 1.5 taon, at humigit-kumulang 800,000 yen para sa 5 taon."
+      },
+      "documents": {
+        "question": "Anong mga dokumento ang kailangan?",
+        "answer": "Kailangan ang Lump-sum Withdrawal Application Form, passport, residence card o pension handbook. Mangyaring tingnan ang page ng Dokumento para sa mga detalye."
+      },
+      "where": {
+        "question": "Saan ako mag-aapply?",
+        "answer": "Mag-apply sa pamamagitan ng koreo sa pension office na may hurisdiksyon sa iyong lugar o sa headquarters/branch ng Japan Pension Service."
+      },
+      "language": {
+        "question": "Puede ba akong mag-apply kung hindi ako marunong ng Japanese?",
+        "answer": "Oo, available ang mga form ng aplikasyon sa 14 na wika. Sinusuportahan din ng aming serbisyo ang 14 na wika."
+      },
+      "bank": {
+        "question": "Wala akong Japanese bank account",
+        "answer": "Available din ang transfer sa foreign bank account. Gayunpaman, maaaring may bayad. Ang Japan Post Bank accounts ay maaaring hindi sumuporta ng international transfer."
+      },
+      "twice": {
+        "question": "Pwede ba akong mag-apply ng dalawang beses?",
+        "answer": "Ang Lump-sum withdrawal ay maaaring i-apply lang ng isang beses sa buong buhay. Kahit bumalik ka sa Japan at mag-enroll ulit sa pension, hindi ka eligible."
+      },
+      "status": {
+        "question": "Gusto kong tingnan ang status ng aking aplikasyon",
+        "answer": "Maaari mong tingnan ang status sa pamamagitan ng pakikipag-ugnayan sa Japan Pension Service. Maaari mo ring tingnan ang progress mula sa My Page."
+      },
+      "timeline": {
+        "question": "Gaano katagal bago ko matanggap ang bayad?",
+        "answer": "Ang review ay tumatagal ng humigit-kumulang 4 na buwan pagkatapos ng aplikasyon. Ang bayad ay ilalipat sa iyong specified account pagkatapos ng review."
+      }
+    }
+  },
+  "landing": {
+    "hero": {
+      "title": "Suporta sa aplikasyon ng lump-sum withdrawal",
+      "subtitle": "Lump-sum Withdrawal Payment Support",
+      "description": "Ang lump-sum withdrawal ay isang gobyerno program na nagbibigay-daan sa mga foreigner na nagtrabaho sa Japan na makakuha ng ibang bahagi ng binayarang pension",
+      "cta": "Suriin ang eligibility (Free)",
+      "ctaNote": "Mga 2 minuto, hindi kailangan ng registration"
+    },
+    "warning": {
+      "title": "Alam mo ba?",
+      "description": "Maraming foreigner ang umuwi ng kanilang bansa without mag-apply. Huwag hayaang mawala ang iyong karapatan."
+    },
+    "stats": {
+      "totalCases": "Kabuuang bilang ng desisyon sa pagbabayad",
+      "totalCasesPeriod": "Huling 10 taon",
+      "foreignResidents": "Mga foreigner na nakatira",
+      "foreignResidentsYear": "2024",
+      "unclaimedRate": "Tinatayang rate na hindi nai-claim"
+    },
+    "performance": {
+      "title": "NenkinBack Support Performance",
+      "applications": "Support sa aplikasyon",
+      "totalAmount": "Kabuuang suportang natanggap",
+      "languages": "Mga wika na sinusuportahan",
+      "approvalRate": "Rate ng approval",
+      "satisfaction": "Kasiyahan"
+    },
+    "journey": {
+      "title": "Ano ang iyong sitwasyon?",
+      "subtitle": "I-tap para pumili",
+      "intern": {
+        "title": "Tapos na ang technical internship at uuwi na",
+        "subtitle": "Technical Intern Training"
+      },
+      "ssw": {
+        "title": "Nagtatrabaho sa specified skills",
+        "subtitle": "Specified Skilled Worker"
+      },
+      "left": {
+        "title": "Umiwi na mula sa Japan",
+        "subtitle": "Already left Japan"
+      },
+      "longterm": {
+        "title": "Nagbayad ng 5+ taon, hindi nai-claim",
+        "subtitle": "Paid 5+ years, not claimed"
+      }
+    },
+    "thanks": {
+      "title": "Salamat sa pagtatrabaho sa Japan",
+      "description": "Ang iyong kontribusyon ay sumusuporta sa lipunan ng Japan. Ngayon, ang pagkakataon naming magbalik. Kunin mo ang iyong karapatan."
+    },
+    "testimonials": {
+      "title": "Feedback mula sa mga gumagamit"
+    },
+    "links": {
+      "title": "Opisyal na link ng impormasyon",
+      "nenkin": "Japan Pension System - Lump-sum withdrawal",
+      "forms": "I-download ang forms (14 wika)",
+      "office": "Hanapin ang pension office"
+    }
+  },
+  "eligibility": {
+    "title": "Suriin ang Eligibility",
+    "stepIndicator": "Hakbang {current} sa {total}",
+    "back": "Bumalik",
+    "next": "Susunod",
+    "checkResult": "Tingnan ang Resulta",
+    "pleaseSelect": "Pumili ng opsyon",
+    "options": {
+      "yes": "Oo",
+      "no": "Hindi",
+      "unknown": "Hindi ko alam",
+      "yesDesc": "Oo",
+      "noDesc": "Hindi"
+    },
+    "steps": {
+      "personal": {
+        "title": "Pangunahing Impormasyon",
+        "description": "Mangyaring sabihin ang iyong pangunahing impormasyon"
+      },
+      "residence": {
+        "title": "Impormasyon sa Residensya",
+        "description": "Mangyaring sabihin ang iyong status ngresidensya at tagal ng pagtira sa Japan"
+      },
+      "employment": {
+        "title": "Employment & Pension",
+        "description": "Mangyaring sabihin ang iyong trabaho at status ng pension enrollment"
+      },
+      "departure": {
+        "title": "Impormasyon sa Pag-alis",
+        "description": "Mangyaring sabihin ang iyong pag-alis mula sa Japan"
+      },
+      "pensionHistory": {
+        "title": "Kasaysayan ng Pension",
+        "description": "Nakapag-receive ka na ba ng anumang pension benefits?"
+      },
+      "bank": {
+        "title": "Bank Account",
+        "description": "Mangyaring sabihin ang iyong bank account para sa pagbabayad"
+      }
+    },
+    "field": {
+      "name": "Pangalan (Latin letters)",
+      "namePlaceholder": "Hal: JUAN DELA CRUZ",
+      "nameKana": "Pangalan (Katakana)",
+      "nameKanaPlaceholder": "例: タナカ ハナコ",
+      "birthDate": "Araw ng kapanganakan",
+      "nationality": "Pagkamamamayan",
+      "passportNumber": "Numero ng passport",
+      "passportNumberPlaceholder": "Hal: AB1234567",
+      "residenceStatus": "Status ng Residensya",
+      "residencePeriod": "Tagal ng pagtira sa Japan",
+      "hasBlueCard": "May blue My Number card ka ba?",
+      "pensionType": "Uri ng pension na iyong kinuha",
+      "employmentStatus": "Uri ng employment",
+      "employerName": "Pangalan ng kumpanya",
+      "employerNamePlaceholder": "Hal: ABC Corporation",
+      "lastWorkDate": "Huling araw ng trabaho",
+      "departureStatus": "Status ng pag-alis",
+      "departureDate": "Araw ng pag-alis",
+      "reEntryPermit": "May re-entry permit ka ba?",
+      "intendToReturn": "Balak mo bang bumalik sa Japan sa hinaharap?",
+      "receivedPension": "Nakapag-receive ka na ba ng pension?",
+      "pensionTypeReceived": "Uri ng pension na nakuha",
+      "pensionTypeReceivedPlaceholder": "Hal: Disability Pension, Old-age Pension",
+      "hasJapaneseBank": "May Japanese bank account ka ba?",
+      "accountType": "Uri ng account",
+      "bankName": "Pangalan ng bank",
+      "bankNamePlaceholder": "Hal: Mitsubishi UFJ Bank",
+      "branchName": "Pangalan ng branch",
+      "branchNamePlaceholder": "Hal: Shinjuku Branch",
+      "accountNumber": "Account number (7 digits)",
+      "accountNumberPlaceholder": "Hal: 1234567",
+      "accountHolder": "Pangalan ng account holder",
+      "accountHolderPlaceholder": "Hal: JUAN DELA CRUZ"
+    },
+    "accountType": {
+      "savings": "Ordinary Deposit",
+      "current": "Current Deposit",
+      "ordinary": "Regular Deposit",
+      "unknown": "Hindi ko alam",
+      "yesDesc": "Oo",
+      "noDesc": "Hindi"
+    },
+    "residenceStatus": {
+      "skill_specified": "Specified Skilled Worker",
+      "technical_intern": "Technical Intern Training",
+      "student": "Student",
+      "work_planning": "Working Holiday",
+      "engineer": "Engineer / Humanities / International Services",
+      "highly_skilled": "Highly Skilled Professional",
+      "business_manager": "Business Manager",
+      "other": "Iba pa"
+    },
+    "residencePeriod": {
+      "lessThan6": "Mas mababa sa 6 buwan",
+      "6to12": "6 buwan hanggang 1 taon",
+      "12to24": "1 hanggang 2 taon",
+      "24to36": "2 hanggang 3 taon",
+      "36to60": "3 hanggang 5 taon",
+      "over60": "Mahigit sa 5 taon"
+    },
+    "hasBlueCard": {
+      "yesDesc": "May blue card ako (with IC chip sa likuran)",
+      "noDesc": "Regular na orange o green card lang ito"
+    },
+    "pensionType": {
+      "kokumin": "National Pension lang",
+      "kyosai": "Mutual Aid Pension lang",
+      "both": "National at Mutual Aid Pension"
+    },
+    "employmentStatus": {
+      "employee": "Company Employee",
+      "self_employed": "Self-employed / Freelance",
+      "unemployed": "Unemployed"
+    },
+    "departureStatus": {
+      "already_left": "Umiwi na mula sa Japan",
+      "already_left_desc": "Umalis na ako sa Japan",
+      "will_leave": "Balak umuwi",
+      "will_leave_desc": "Nakatira pa sa Japan, balak umuwi sa luma",
+      "staying": "Nakatira sa Japan (walang balak umuwi)",
+      "staying_desc": "Balak magpatuloy sa pagtira sa Japan"
+    },
+    "receivedPension": {
+      "yesDesc": "Nakapag-receive ako ng disability o survivor's pension",
+      "noDesc": "Hindi pa ako nakakakuha ng anumang pension"
+    },
+    "hasJapaneseBank": {
+      "yesDesc": "May Japanese bank account ako sa pangalan ko",
+      "noDesc": "Wala akong Japanese account (gusto mag-transfer sa home country)"
+    },
+    "helpTip": {
+      "name": "Mangyaring isulat ang pangalan mo tulad ng sa passport",
+      "accountNumber": "Account number ay 7 digits. Old passbook symbols ay hindi kailangan",
+      "accountHolder": "Mangyaring isulat sa Latin letters. Kailangan para sa international transfers",
+      "departure": "Departure from Japan must be within 2 years for eligibility. Apply as soon as possible.",
+      "personal": "Enter your name as it appears on your passport"
+    },
+    "warnings": {
+      "title": "Mangyaring Tandaan"
+    },
+    "bank": {
+      "requirementsTitle": "Bank Account Requirements",
+      "requirement1": "Account dapat sa pangalan mo",
+      "requirement2": "Mangyaring tignan sa bank mo tungkol sa international transfers",
+      "requirement3": "Japan Post Bank accounts ay hindi maaaring sumupporta ng international transfers",
+      "foreignTransferWarning": "Kung wala kang Japanese bank account, kailangan ng international transfer procedures at maaaring may fees"
+    },
+    "questions": {
+      "nationality": {
+        "question": "May Japanese citizenship ka ba?",
+        "description": "Lump-sum withdrawal para sa mga foreign nationals na nakatira sa Japan",
+        "yesDesc": "May Japanese citizenship ako",
+        "noDesc": "Wala akong Japanese citizenship",
+        "fail": "Japanese nationals ay hindi eligible para sa lump-sum withdrawal"
+      },
+      "months": {
+        "question": "Gaano katagal nakapag-enrol sa pension ng Japan?",
+        "description": "Piliin ang iyong enrollment period",
+        "options": {
+          "lessThan6": "Mas mababa sa 6 buwan",
+          "6to60": "6 buwan hanggang 5 taon",
+          "60to120": "5 hanggang 10 taon",
+          "over120": "Mahigit sa 10 taon"
+        },
+        "failLess": "Mas mababa sa 6 buwan ay hindi eligible",
+        "failMore": "Mahigit sa 10 taon ay qualified para sa old-age pension"
+      },
+      "disability": {
+        "question": "Nakapag-receive ka na ba ng disability pension?",
+        "description": "Disability pension para sa sakit o pinsala",
+        "yesDesc": "Oo, nakakuha ako",
+        "noDesc": "Hindi, hindi pa",
+        "fail": "Ang mga nakakuha ng disability pension ay hindi eligible"
+      },
+      "residence": {
+        "question": "Ano ang kasalukuyang sitwasyon mo?",
+        "description": "",
+        "options": {
+          "leaving": "Nakatira sa Japan (balak umuwi)",
+          "leavingDesc": "Nakatira pa sa Japan, balak umuwi",
+          "staying": "Nakatira sa Japan (walang balak umuwi)",
+          "stayingDesc": "Balak magpatuloy sa pagtira sa Japan",
+          "left": "Umiwi na mula sa Japan",
+          "leftDesc": "Umiwi na mula sa Japan"
+        },
+        "fail": "Hindi ka maaaring mag-apply habang nakatira sa Japan"
+      },
+      "departureDate": {
+        "question": "Kailan ka umalis sa Japan?",
+        "description": "Piliin ang iyong departure date"
+      },
+      "deadline": {
+        "question": "Within 2 years na ba since umalis ka sa Japan?",
+        "fail": "Ang right ay expire after 2 years ng pag-alis sa Japan"
+      }
+    },
+    "pensionHistory": {
+      "warning": "Kung nakapag-receive ka na ng pension benefits dati, maaaring hindi ka eligible o ang amount ay maaaring limitahan"
+    },
+    "result": {
+      "eligible": {
+        "title": "Maaaring Eligible Ka!",
+        "description": "Maaari kang makakuha ng lump-sum withdrawal kung natutugmo mo ang mga conditions",
+        "estimatedAmount": "Estimated Amount",
+        "amountNote": "Batay sa {months} buwan ng enrollment",
+        "cta": "Magparehistro para Magpatuloy",
+        "nextSteps": "Susunod na Hakbang"
+      },
+      "notEligible": {
+        "title": "Kasalukuyang Hindi Eligible",
+        "tip": "Makipag-ugnay sa Japan Pension Service para sa karagdagang impormasyon",
+        "consultLink": "Kumonsulta sa Pension Office",
+        "retry": "Magsimula Mula Sa Simula"
+      }
+    },
+    "disclaimer": "* Ito ay estimate lang. Final determination ay ginagawa ng Japan Pension Service"
+  },
+  "register": {
+    "title": "Magparehistro",
+    "selectMethod": "Pumili kung paano mag-sign in",
+    "selectMethodDesc": "Gumawa ng account para magpatuloy sa iyong application",
+    "google": "Magpatuloy sa Google",
+    "or": "o",
+    "emailRegister": "Mag-sign up gamit ang email",
+    "emailFormTitle": "Mag-sign up gamit ang email",
+    "name": "Ang iyong pangalan (sa Latin letters)",
+    "namePlaceholder": "Hal: JUAN DELA CRUZ",
+    "email": "Email address",
+    "confirmEmail": "Kumpirmahin ang email address",
+    "emailPlaceholder": "example@email.com",
+    "privacyNote": "Sa pagrehistro, sumasang-ayon ka sa aming privacy policy",
+    "submit": "Magparehistro at Magpatuloy",
+    "later1": "Skip for now at",
+    "later2": "maghanda ng documents",
+    "laterNote": "Ang pagrehistro ay nagbibigay-daan sa iyong subaybayan ang progress ng iyong aplikasyon",
+    "successTitle": "Registration Complete!",
+    "successSubtitle": "Maaari mong ipagpatuloy ang application mo anumang oras",
+    "yourAmount": "Your Estimated Amount",
+    "amountNote": "Based on {months} months of enrollment",
+    "nextSteps": "Susunod na Hakbang",
+    "step1Title": "Maghanda ng Documents",
+    "step1Desc": "Mag-upload o mag-mail ng required documents",
+    "step2Title": "Mag-mail ng Application",
+    "step2Desc": "I-send ang application mo sa Japan Pension Service",
+    "step3Title": "Tumanggap ng Payment",
+    "step3Desc": "Mga 4 months later, pera ay idedeposit",
+    "goToDocuments": "Maghanda ng Documents"
+  },
+  "documents": {
+    "title": "Maghanda ng Documents",
+    "estimatedAmount": "Estimated Amount",
+    "deadline": "Apply within",
+    "deadlineWarning": "Kailangan mag-apply within 2 years ng pag-alis sa Japan",
+    "progress": "Progress",
+    "items": "items completed",
+    "allComplete": "All required documents are ready!",
+    "required": "Required",
+    "optional": "Optional",
+    "upload": "Upload",
+    "uploaded": "Uploaded",
+    "mailing": {
+      "title": "Mailing Service",
+      "description": "Ipi-print at i-mail namin para sa iyo",
+      "price": "¥3,000",
+      "cta": "Request"
+    },
+    "submitApplication": "Complete Application",
+    "helpLink": "FAQ"
+  },
+  "mypage": {
+    "title": "My Page",
+    "status": "Status",
+    "statusComplete": "Documents Ready",
+    "statusMailed": "Mailed - Under Review",
+    "statusReviewing": "Under Review",
+    "statusApproved": "Approved",
+    "statusPaid": "Paid",
+    "estimatedAmount": "Estimated Amount",
+    "expectedPayment": "Expected Payment",
+    "daysLater": "About {days} days",
+    "nextAction": "Susunod na Hakbang",
+    "actionMail": "Mangyaring i-mail ang iyong documents",
+    "actionWait": "Mangyaring hintayin ang review (mga 4 buwan)",
+    "reportMailed": "Report Mailed",
+    "todoList": "Todo List",
+    "documents": "Documents",
+    "countdownTitle": "Until Payment",
+    "countdownDays": "days",
+    "pensionOffice": "Pension Office",
+    "share": "Share",
+    "mailingService": "Mailing Service",
+    "mailingPrice": "¥3,000",
+    "mailedModal": {
+      "title": "Report Mailing Complete",
+      "description": "Kung nai-mail mo na ang iyong documents sa Japan Pension Service, mangyaring i-report ang completion.",
+      "mailedDate": "Date Mailed",
+      "warning": "* Ang documents ay hindi maaaring i-review hanggang ma-receive ng Japan Pension Service.",
+      "submit": "I-report ang mailing complete"
+    },
+    "generateModal": {
+      "title": "I-download ang Application",
+      "description": "I-download ang application form at punan ang kinakailangang impormasyon.",
+      "hint": "💡 Hint",
+      "hintText": "Maaari mong maiwasan ang mga pagkakamali sa pamamagitan ng pag-fill out ayon sa halimbawa.",
+      "download": "Download"
+    },
+    "statusLabels": {
+      "ready": "Ready",
+      "pending": "Preparing"
+    }
+  },
+  "accessibility": {
+    "skipToMain": "Lumaktaw sa main content",
+    "loading": "Naglo-load",
+    "loaded": "Nai-load na",
+    "error": "Error",
+    "success": "Tagumpay",
+    "warning": "Babala",
+    "info": "Impormasyon",
+    "required": "Required",
+    "optional": "Optional",
+    "expanded": "Naka-expand",
+    "collapsed": "Naka-collapse",
+    "menu": "Menu",
+    "closeMenu": "Isara ang menu",
+    "openMenu": "Buksan ang menu",
+    "previous": "Nakaraan",
+    "next": "Susunod",
+    "goToTop": "Bumalik sa taas",
+    "formValidation": {
+      "required": "Required field",
+      "invalidEmail": "Mangyaring ilagay ang valid email address",
+      "invalidFormat": "Mangyaring ilagay sa tamang format",
+      "tooShort": "Mangyaring ilagay ng hindi bababa sa {min} characters",
+      "tooLong": "Mangyaring ilagay ng hindi higit sa {max} characters",
+      "passwordMismatch": "Hindi tumutugma ang password"
+    },
+    "upload": {
+      "dropzone": "I-drag at i-drop ang mga file dito",
+      "browse": "o i-tap para pumili",
+      "uploading": "Nag-u-upload...",
+      "uploaded": "Nai-upload na",
+      "error": "Nabigo ang upload",
+      "remove": "Tanggalin ang file"
+    }
+  },
+  "toast": {
+    "success": "Tagumpay",
+    "error": "Error",
+    "warning": "Babala",
+    "info": "Impormasyon",
+    "dismiss": "Isara"
+  },
+  "navigation": {
+    "home": "Home",
+    "eligibility": "Eligibility",
+    "documents": "Documents",
+    "mypage": "My Page",
+    "settings": "Settings",
+    "language": "Wika",
+    "login": "Login",
+    "register": "Mag-sign Up",
+    "logout": "Mag-logout",
+    "menu": "Menu",
+    "closeMenu": "Isara ang menu",
+    "faq": "FAQ",
+    "requirements": "Mga Kinakailangan",
+    "terms": "Mga Tuntunin ng Serbisyo",
+    "privacy": "Patakaran sa Privacy",
+    "contact": "Makipag-ugnay"
+  },
+  "terms": {
+    "title": "Mga Tuntunin ng Serbisyo",
+    "section1": {
+      "title": "Artikulo 1 (Paglalapat)",
+      "content": "Ang mga Tuntunin ng Serbisyong ito ay nagtatakda ng mga kondisyon at bagay na may kaugnayan sa pagbibigay at paggamit ng Serbisyo."
+    },
+    "section2": {
+      "title": "Artikulo 2 (Nilalaman ng Serbisyo)",
+      "content": "Ang Serbisyong ito ay isang serbisyo ng impormasyon na sumusuporta sa mga dayuhan na gustong mag-apply para sa Lump-sum Withdrawal Payment."
+    },
+    "section3": {
+      "title": "Artikulo 3 (Pagwawalay ng Pananagutan)",
+      "content": "Ang impormasyong ibinibigay sa pamamagitan ng Serbisyong ito ay batay sa opisyal na impormasyon mula sa Japan Pension Service, ngunit ang huling pagpapasiya ay ginagawa ng Pension Service."
+    },
+    "section4": {
+      "title": "Artikulo 4 (Copyright)",
+      "content": "Ang copyright ng impormasyong nailathala sa Serbisyong ito ay pagmamay-ari ng Serbisyong ito."
+    }
+  },
+  "privacy": {
+    "title": "Patakaran sa Privacy",
+    "section1": {
+      "title": "1. Pags Collection ng Personal na Impormasyon",
+      "content": "Ang Serbisyong ito ay maaaring mangalap ng personal na impormasyon sa loob ng saklaw na kinakailangan para sa pagbibigay ng Serbisyo."
+    },
+    "section2": {
+      "title": "2. Paggamit ng Personal na Impormasyon",
+      "content": "Ang nakalap na personal na impormasyon ay ginagamit lamang para sa layunin ng pagbibigay ng Serbisyo at suporta sa user."
+    },
+    "section3": {
+      "title": "3. Pagbibigay sa mga Third Party",
+      "content": "Ang personal na impormasyon ay hindi ibibigay sa mga third party maliban kung kinakailangan ng batas."
+    },
+    "section4": {
+      "title": "4. Mga Hakbang sa Seguridad",
+      "content": "Magbibigay kami ng angkop na pamamahala sa personal na impormasyon at magbubuyo upang maiwasan ang pagtagas, atbp."
+    },
+    "section5": {
+      "title": "5. Mga Pagsusuri",
+      "content": "Para sa mga katanungan tungkol sa personal na impormasyon, mangyaring makipag-ugnay sa amin mula sa page ng Pakikipag-ugnay."
+    }
+  },
+  "contact": {
+    "title": "Makipag-ugnay",
+    "description": "Para sa mga katanungan tungkol sa Lump-sum Withdrawal Payment, mangyaring makipag-ugnay sa amin sa pamamagitan ng mga sumusunod na paraan.",
+    "email": {
+      "label": "Email Address",
+      "value": "support@nenkinback.com"
+    },
+    "phone": {
+      "label": "Phone Number",
+      "value": "03-1234-5678",
+      "hours": "Business Hours: Weekdays 9:00-18:00"
+    },
+    "address": {
+      "label": "Address",
+      "value": "1-1-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo\nShinjuku Building 10F"
+    },
+    "note": "* Para sa mga katanungan tungkol sa Japan Pension Service, mangyaring makipag-ugnay sa iyong lokal na pension office o sa Japan Pension Service headquarters."
+  },
+  "loading": {
+    "loading": "Naglo-load...",
+    "processing": "Pinoproseso...",
+    "pleaseWait": "Mangyaring maghintay",
+    "error": "May error na nangyari",
+    "retry": "Subukan muli",
+    "retryLabel": "Subukan muli"
+  }
+}

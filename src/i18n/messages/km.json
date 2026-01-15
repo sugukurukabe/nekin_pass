@@ -1,0 +1,555 @@
+{
+  "common": {
+    "appName": "NenkinBack",
+    "tagline": "ការ​គាំ​ទំ​លាក់​ប្រាក់​មួយ​ដង",
+    "continue": "បន្ត",
+    "back": "ត្រឡប់",
+    "next": "បន្ទាប់",
+    "submit": "ដាក់​ស្នើ",
+    "cancel": "បោះ​ចោល",
+    "close": "បិទ",
+    "download": "ទាញ​យក",
+    "loading": "កំពុង​ផ្ទុក...",
+    "error": "កំហុស​បាន​កើត​ឡើង",
+    "yes": "បាទ/ចាស",
+    "no": "ទេ"
+  },
+  "header": {
+    "official": "ផ្លូវ​ការ​ពី​ការ​ិយាល័យ​ការ​ប្រាក់​រុប",
+    "requirements": "ល័ក្ខ​ខណ្ឌ​ទទួល​ប្រាក់",
+    "documents": "ឯកសារ​ចាំ​បាច់",
+    "faq": "សំណួរ​ដែល​សួរ​ញឹក​ញ៉ា"
+  },
+  "requirements": {
+    "title": "ល័ក្ខ​ខណ្ឌ​ទទួល​ប្រាក់",
+    "eligible": {
+      "title": "អ្នក​ណា​អាច​ទទួល​ប្រាក់​កាសែត​បាន",
+      "items": [
+        "អ្នក​ដែល​មិន​មាន​សញ្ជាតិ​ជប៉ុន",
+        "អ្នក​ដែល​មាន​រយៈ​ពេល​ចុះ​ឈ្មោះ​ប្រាក់​កាសែត 6 ខែ​ឡើង​ទៅ​តែ​តិច​ជា​ង 120 ខែ",
+        "អ្នក​ដែល​ម ិន​ទាន់​បាន​ទទួល​ប្រាក់​កាសែត​ពិក្ស",
+        "អ្នក​ដែល​បាន​ចេញ​ពី​ជប៉ុន​ក្នុង​រយៈ​ពេល 2 ឆ្នាំ"
+      ]
+    },
+    "notEligible": {
+      "title": "អ្នក​ដែល​ម ិន​អាច​ទទួល​បាន",
+      "items": [
+        "អ្នក​ដែល​មាន​សញ្ជាតិ​ជប៉ុន",
+        "អ្នក​ដែល​មាន​រយៈ​ពេល​ចុះ​ឈ្មោះ​ប្រាក់​កាសែត​តិច​ជា​ង 6 ខែ",
+        "អ្នក​ដែល​បាន​ទទួល​ប្រាក់​កាសែត​ពិក្ស",
+        "អ្នក​ដែល​បាន​ចេញ​ពី​ជប៉ុន​លើ​ស​ពី 2 ឆ្នាំ"
+      ]
+    },
+    "documents": {
+      "title": "ឯកសារ​ចាំ​បាច់",
+      "items": [
+        "ទម្រង់​ពាក្យ​ស្នើ​សុំ​ប្រាក់​កាសែត",
+        "ច្បាប់​ឆ្មាំ",
+        "វិញ្ញាបនបត្រ​លុប​ឈ្មោះ",
+        "ព័ត៌មាន​គណនេយ្យ​ធនាគារ",
+        "វិក្កយបត្រ (ជា​ជម្រើស)"
+      ]
+    },
+    "note": "* សូម​ទំនាក់​ទំនង​ទៅ​សេវាកម្ម​ប្រាក់​កាសែត​ជប៉ុន"
+  },
+  "faq": {
+  "landing": {
+    "hero": {
+      "title": "ការ​គាំ​ទំ​លាក់​ប្រាក់​មួយ​ដង",
+      "subtitle": "Lump-sum Withdrawal Payment Support",
+      "description": "ការ​ទាញ​យក​ប្រាក់​មួយ​ដង​គឺ​កម្ម​វិធី​រដ្ឋ​បាល​ដែល​អនុញ្ញាត​ឲ្យ​ជន​បរទេស​ដែល​បាន​ធ្វើ​ការ​នៅ​ការ​ប្រាក់​រុប​របស់​ប្រទេស​ជប៉ុន​អាច​ទទួល​បាន​ផ្នែក​មួយ​នៃ​ប្រាក់​ពន្ធ​ដែល​បាន​បង់",
+      "cta": "ពិនិត្យ​សិទ្ធ​ិ​ភាព (ឥត​គិត​ថ្លៃ)",
+      "ctaNote": "ប្រហែល ២ នាទី គ្មាន​ការ​ចុះ​ឈ្មោះ"
+    },
+    "warning": {
+      "title": "តើ​អ្នក​ដឹង​ទេ?",
+      "description": "ជន​បរទេស​ជា​ច្រើន​បាន​ត្រឡប់​ទៅ​ប្រ​ទេស​ដោយ​មិន​បាន​ដាក់​ពាក្យ​ស្នើ​សេចក្តី​សម្រេច​របស់​ពួក​គេ​នេះ​ទេ កុំ​ឲ្យ​សិទ្ធ​ិ​ភាព​របស់​អ្នក​ត្រូវ​បាត់​បាំង​ដូច​យ៉ាង​នេះ​ឡើយ"
+    },
+    "stats": {
+      "totalCases": "ចំនួន​សេចក្តី​សម្រេច​ប្រាក់​សរុប",
+      "totalCasesPeriod": "១០​ឆ្នាំ​កន្លង​មក​នេះ",
+      "foreignResidents": "ជន​បរទេស​រស់​នៅ",
+      "foreignResidentsYear": "2024",
+      "unclaimedRate": "អត្រា​ប្រ​មាន​អត្រា​មិន​បាន​ដាក់​ពាក្យ"
+    },
+    "performance": {
+      "title": "លទ្ធផល​គាំ​ទំ​NenkinBack",
+      "applications": "ការ​គាំ​ទំ​ដេញ​ប្រាក់",
+      "totalAmount": "ចំនួន​ប្រាក់​ទាំ​ទាំ​គាំ​ទំ​បាន​ទទួល",
+      "languages": "ការ​គាំ​ទំ​ភាសា",
+      "approvalRate": "អត្រា​យល់​ព្រម",
+      "satisfaction": "ការ​ព្រម​ព្រលយ"
+    },
+    "journey": {
+      "title": "តើ​ស្ថាន​ភាព​របស់​អ្នក​ជា​អ្វី?",
+      "subtitle": "ចុច​ដើម្បី​ជ្រើស​រើស",
+      "intern": {
+        "title": "បញ្ចប់​ការ​ហ្វឹក​ហំប៉ៅ​បច្ចេកទេស​ហើយ​ត្រឡប់",
+        "subtitle": "Technical Intern Training"
+      },
+      "ssw": {
+        "title": "ធ្វើ​ការ​ជា​ប្រេវែង​លំហែរ",
+        "subtitle": "Specified Skilled Worker"
+      },
+      "left": {
+        "title": "បាន​ចេញ​ពី​ជប៉ុន​ហើយ",
+        "subtitle": "Already left Japan"
+      },
+      "longterm": {
+        "title": "បង់​5+ ឆ្នាំ មិន​បាន​ដេញ​ប្រាក់",
+        "subtitle": "Paid 5+ years, not claimed"
+      }
+    },
+    "thanks": {
+      "title": "សូម​អរគុណ​ចំពោះ​ការ​ធ្វើ​ការ​នៅ​ជប៉ុន",
+      "description": "ការ​រួម​ចំណេញ​របស់​អ្នក​បាន​គាំ​ទំ​សេដ្ឋ​កិច្ច​ជប៉ុន ។ ឥឡូវ​នេះ​វេន​របស់​យើង​ដើម្បី​ជូន​តាម​វិញ ។ ទទួល​យក​សិទ្ធ​ិ​ភាព​របស់​អ្នក​វិញ ។"
+    },
+    "testimonials": {
+      "title": "មតិ​ពី​អ្នក​ប្រើ​ប្រាស់"
+    },
+    "links": {
+      "title": "តំណ​ភ្ជាប់​ព័ត៌មាន​ផ្លូវ​ការ",
+      "nenkin": "សេវាកម្ម​ប្រាក់​រុប​ជប៉ុន - ប្រព័រ​និមិត្ត​កម្ម​ទាញ​យក​ប្រាក់​មួយ​ដង",
+      "forms": "ទាញ​យក​ប្រភេទ​ពាក្យ​(14 ភាសា)",
+      "office": "រក​ការ​ិយាល័យ​ប្រាក់​រុប"
+    }
+  },
+  "eligibility": {
+    "title": "ពិនិត្យ​សិទ្ធ​ិ​ភាព",
+    "stepIndicator": "ជំហាន {current} នៃ {total}",
+    "back": "ត្រឡប់",
+    "next": "បន្ទាប់",
+    "checkResult": "មើល​លទ្ធផល",
+    "pleaseSelect": "សូម​ជ្រើស​រើស​ជម្រើស",
+    "options": {
+      "yes": "បាទ/ចាស",
+      "no": "ទេ",
+      "unknown": "ខ្ញុំ​មិន​ដឹង",
+      "yesDesc": "បាទ/ចាស",
+      "noDesc": "ទេ"
+    },
+    "steps": {
+      "personal": {
+        "title": "ព័ត៌មាន​មូលដ្ឋាន",
+        "description": "សូម​ប្រាប់​ព័ត៌មាន​មូលដ្ឋាន​របស់​អ្នក"
+      },
+      "residence": {
+        "title": "ព័ត៌មាន​ការ​ស្នាក់​នៅ",
+        "description": "សូម​ប្រាប់​ព័ត៌មាន​ស្ថាន​ភាព​ស្នាក់​នៅ​និង​រយៈ​ពេល​នៅ​ជប៉ុន"
+      },
+      "employment": {
+        "title": "ការ​ងារ​និង​ប្រាក់​រុប",
+        "description": "សូម​ប្រាប់​អំពី​ការ​ងារ​និង​ស្ថាន​ភាព​ចុះ​ឈ្មោះ​ប្រាក់​រុប"
+      },
+      "departure": {
+        "title": "ព័ត៌មាន​ចេញ​ចេញ",
+        "description": "សូម​ប្រាប់​អំពី​ការ​ចេញ​ពី​ជប៉ុន"
+      },
+      "pensionHistory": {
+        "title": "ប្រវត្តិ​ប្រាក់​រុប",
+        "description": "តើ​អ្នក​ ever received any pension benefits?"
+      },
+      "bank": {
+        "title": "�ណនេយ្យ​ធនាគា",
+        "description": "Please tell us about your bank account for payment"
+      }
+    },
+    "field": {
+      "name": "Name (Latin letters)",
+      "namePlaceholder": "Ex: SOK VANNARA",
+      "nameKana": "Name (Katakana)",
+      "nameKanaPlaceholder": "例: タナカ ハナコ",
+      "birthDate": "Date of Birth",
+      "nationality": "Nationality",
+      "passportNumber": "Passport Number",
+      "passportNumberPlaceholder": "Ex: AB1234567",
+      "residenceStatus": "Residence Status",
+      "residencePeriod": "Duration of Stay in Japan",
+      "hasBlueCard": "Do you have a blue My Number card?",
+      "pensionType": "Type of Pension You Were Enrolled In",
+      "employmentStatus": "Employment Type",
+      "employerName": "Employer Company Name",
+      "employerNamePlaceholder": "Ex: ABC Corporation",
+      "lastWorkDate": "Last Day of Work",
+      "departureStatus": "Departure Status",
+      "departureDate": "Date of Departure",
+      "reEntryPermit": "Do you have a re-entry permit?",
+      "intendToReturn": "Do you plan to re-enter Japan in the future?",
+      "receivedPension": "Have you ever received any pension benefits?",
+      "pensionTypeReceived": "Type of Pension Received",
+      "pensionTypeReceivedPlaceholder": "Ex: Disability Pension, Old-age Pension",
+      "hasJapaneseBank": "Do you have a Japanese bank account?",
+      "accountType": "Account Type",
+      "bankName": "Bank Name",
+      "bankNamePlaceholder": "Ex: Mitsubishi UFJ Bank",
+      "branchName": "Branch Name",
+      "branchNamePlaceholder": "Ex: Shinjuku Branch",
+      "accountNumber": "Account Number (7 digits)",
+      "accountNumberPlaceholder": "Ex: 1234567",
+      "accountHolder": "Account Holder Name",
+      "accountHolderPlaceholder": "Ex: SOK VANNARA"
+    },
+    "accountType": {
+      "savings": "Ordinary Deposit",
+      "current": "Current Deposit",
+      "ordinary": "Regular Deposit",
+      "unknown": "I don't know"
+    },
+    "residenceStatus": {
+      "skill_specified": "Specified Skills",
+      "technical_intern": "Technical Internship",
+      "student": "Student",
+      "work_planning": "Working Holiday",
+      "engineer": "Engineer / Humanities / International Services",
+      "highly_skilled": "Highly Skilled Professional",
+      "business_manager": "Business Manager",
+      "other": "Other"
+    },
+    "residencePeriod": {
+      "lessThan6": "Less than 6 months",
+      "6to12": "6 months to 1 year",
+      "12to24": "1 to 2 years",
+      "24to36": "2 to 3 years",
+      "36to60": "3 to 5 years",
+      "over60": "More than 5 years"
+    },
+    "hasBlueCard": {
+      "yesDesc": "I have a blue card (with IC chip on the back)",
+      "noDesc": "It's a regular orange or green card"
+    },
+    "pensionType": {
+      "kokumin": "National Pension Only",
+      "kyosai": "Mutual Aid Pension Only",
+      "both": "Both National and Mutual Aid Pension"
+    },
+    "employmentStatus": {
+      "employee": "Company Employee",
+      "self_employed": "Self-employed / Freelance",
+      "unemployed": "Unemployed"
+    },
+    "departureStatus": {
+      "already_left": "Already left Japan",
+      "already_left_desc": "I have already departed from Japan",
+      "will_leave": "Planning to leave",
+      "will_leave_desc": "Still living in Japan, planning to leave soon",
+      "staying": "Staying in Japan (not planning to leave)",
+      "staying_desc": "Planning to continue living in Japan"
+    },
+    "receivedPension": {
+      "yesDesc": "I have received disability or survivor's pension",
+      "noDesc": "I have never received any pension"
+    },
+    "hasJapaneseBank": {
+      "yesDesc": "I have a bank account in Japan under my name",
+      "noDesc": "I don't have a Japanese account (want transfer to home country)"
+    },
+    "helpTip": {
+      "name": "Please write your name as it appears on your passport",
+      "accountNumber": "Account number is 7 digits. Old passbook symbols are not required",
+      "accountHolder": "Please write in Roman letters. Required for international transfers",
+      "departure": "Departure from Japan must be within 2 years for eligibility. Apply as soon as possible.",
+      "personal": "Enter your name as it appears on your passport"
+    },
+    "warnings": {
+      "title": "Please Note"
+    },
+    "bank": {
+      "requirementsTitle": "Bank Account Requirements",
+      "requirement1": "Account must be in your name",
+      "requirement2": "Please check with your bank about international transfers",
+      "requirement3": "Japan Post Bank accounts may not support international transfers",
+      "foreignTransferWarning": "If you don't have a Japanese bank account, international transfer procedures are required and fees may apply"
+    },
+    "questions": {
+      "nationality": {
+        "question": "Do you have Japanese nationality?",
+        "description": "Lump-sum withdrawal is for foreign nationals who lived in Japan",
+        "yesDesc": "I have Japanese nationality",
+        "noDesc": "I do not have Japanese nationality",
+        "fail": "Japanese nationals are not eligible for lump-sum withdrawal"
+      },
+      "months": {
+        "question": "How long were you enrolled in Japan's pension?",
+        "description": "Select your enrollment period",
+        "options": {
+          "lessThan6": "Less than 6 months",
+          "6to60": "6 months to 5 years",
+          "60to120": "5 to 10 years",
+          "over120": "More than 10 years"
+        },
+        "failLess": "Less than 6 months is not eligible",
+        "failMore": "More than 10 years qualifies for old-age pension"
+      },
+      "disability": {
+        "question": "Have you ever received disability pension?",
+        "description": "Disability pension is for illness or injury",
+        "yesDesc": "Yes, I have",
+        "noDesc": "No, I have not",
+        "fail": "Those who have received disability pension are not eligible"
+      },
+      "residence": {
+        "question": "What is your current situation?",
+        "description": "",
+        "options": {
+          "leaving": "Living in Japan (planning to leave)",
+          "leavingDesc": "Still living in Japan, planning to return home",
+          "staying": "Living in Japan (not planning to leave)",
+          "stayingDesc": "Planning to continue living in Japan",
+          "left": "Already left Japan",
+          "leftDesc": "Already departed from Japan"
+        },
+        "fail": "You cannot apply while staying in Japan"
+      },
+      "departureDate": {
+        "question": "When did you leave Japan?",
+        "description": "Select your departure date"
+      },
+      "deadline": {
+        "question": "Is it within 2 years since you left Japan?",
+        "fail": "The right expires 2 years after leaving Japan"
+      }
+    },
+    "pensionHistory": {
+      "warning": "If you have received pension benefits before, you may not be eligible or the amount may be limited"
+    },
+    "result": {
+      "eligible": {
+        "title": "You May Be Eligible!",
+        "description": "You can receive lump-sum withdrawal if you meet these conditions",
+        "estimatedAmount": "Estimated Amount",
+        "amountNote": "Based on {months} months of enrollment",
+        "cta": "Register to Continue",
+        "nextSteps": "Next Steps"
+      },
+      "notEligible": {
+        "title": "Currently Not Eligible",
+        "tip": "Contact Japan Pension Service for more information",
+        "consultLink": "Consult Pension Office",
+        "retry": "Start Over"
+      }
+    },
+    "disclaimer": "* This is only an estimate. Final determination is made by Japan Pension Service"
+  },
+  "register": {
+    "title": "Register",
+    "selectMethod": "Choose how to sign in",
+    "selectMethodDesc": "Create an account to continue your application",
+    "google": "Continue with Google",
+    "or": "or",
+    "emailRegister": "Sign up with email",
+    "emailFormTitle": "Sign up with email",
+    "name": "Your name (in Roman letters)",
+    "namePlaceholder": "Example: SOK VANNARA",
+    "email": "Email address",
+    "confirmEmail": "Confirm email address",
+    "emailPlaceholder": "example@email.com",
+    "privacyNote": "By registering, you agree to our privacy policy",
+    "submit": "Register and Continue",
+    "later1": "Skip for now and",
+    "later2": "prepare documents",
+    "laterNote": "Registering allows you to track your application progress",
+    "successTitle": "Registration Complete!",
+    "successSubtitle": "You can continue your application anytime",
+    "yourAmount": "Your Estimated Amount",
+    "amountNote": "Based on {months} months of enrollment",
+    "nextSteps": "Next Steps",
+    "step1Title": "Prepare Documents",
+    "step1Desc": "Upload or mail your required documents",
+    "step2Title": "Mail Application",
+    "step2Desc": "Send your application to Japan Pension Service",
+    "step3Title": "Receive Payment",
+    "step3Desc": "About 4 months later, money is deposited",
+    "goToDocuments": "Prepare Documents"
+  },
+  "documents": {
+    "title": "Prepare Documents",
+    "estimatedAmount": "Estimated Amount",
+    "deadline": "Apply within",
+    "deadlineWarning": "You must apply within 2 years of leaving Japan",
+    "progress": "Progress",
+    "items": "items completed",
+    "allComplete": "All required documents are ready!",
+    "required": "Required",
+    "optional": "Optional",
+    "upload": "Upload",
+    "uploaded": "Uploaded",
+    "mailing": {
+      "title": "Mailing Service",
+      "description": "We'll print and mail for you",
+      "price": "¥3,000",
+      "cta": "Request"
+    },
+    "submitApplication": "Complete Application",
+    "helpLink": "FAQ"
+  },
+  "mypage": {
+    "title": "My Page",
+    "status": "Status",
+    "statusComplete": "Documents Ready",
+    "statusMailed": "Mailed - Under Review",
+    "statusReviewing": "Under Review",
+    "statusApproved": "Approved",
+    "statusPaid": "Paid",
+    "estimatedAmount": "Estimated Amount",
+    "expectedPayment": "Expected Payment",
+    "daysLater": "About {days} days",
+    "nextAction": "Next Action",
+    "actionMail": "Please mail your documents",
+    "actionWait": "Please wait for review (about 4 months)",
+    "reportMailed": "Report Mailed",
+    "todoList": "Todo List",
+    "documents": "Documents",
+    "countdownTitle": "Until Payment",
+    "countdownDays": "days",
+    "pensionOffice": "Pension Office",
+    "share": "Share",
+    "mailingService": "Mailing Service",
+    "mailingPrice": "¥3,000",
+    "mailedModal": {
+      "title": "Report Mailing Complete",
+      "description": "If you've mailed your documents to Japan Pension Service, please report completion.",
+      "mailedDate": "Date Mailed",
+      "warning": "* The documents will not be reviewed until received by Japan Pension Service.",
+      "submit": "Report mailing complete"
+    },
+    "generateModal": {
+      "title": "Download Application",
+      "description": "Download the application form and fill in the required information.",
+      "hint": "💡 Hint",
+      "hintText": "You can avoid mistakes by filling out according to the example.",
+      "download": "Download"
+    },
+    "statusLabels": {
+      "ready": "Ready",
+      "pending": "Preparing"
+    }
+  },
+  "accessibility": {
+    "skipToMain": "Skip to main content",
+    "loading": "Loading",
+    "loaded": "Loaded",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Information",
+    "required": "Required",
+    "optional": "Optional",
+    "expanded": "Expanded",
+    "collapsed": "Collapsed",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu",
+    "previous": "Previous",
+    "next": "Next",
+    "goToTop": "Go to top",
+    "formValidation": {
+      "required": "This field is required",
+      "invalidEmail": "Please enter a valid email address",
+      "invalidFormat": "Please enter in the correct format",
+      "tooShort": "Please enter at least {min} characters",
+      "tooLong": "Please enter no more than {max} characters",
+      "passwordMismatch": "Passwords do not match"
+    },
+    "upload": {
+      "dropzone": "Drag and drop files here",
+      "browse": "or tap to select",
+      "uploading": "Uploading...",
+      "uploaded": "Upload complete",
+      "error": "Upload failed",
+      "remove": "Remove file"
+    }
+  },
+  "toast": {
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Information",
+    "dismiss": "Dismiss"
+  },
+  "navigation": {
+    "home": "Home",
+    "eligibility": "Eligibility",
+    "documents": "Documents",
+    "mypage": "My Page",
+    "settings": "Settings",
+    "language": "Language",
+    "login": "Login",
+    "register": "Sign Up",
+    "logout": "Logout",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "faq": "FAQ",
+    "requirements": "Requirements",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "contact": "Contact"
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "section1": {
+      "title": "Article 1 (Application)",
+      "content": "These Terms of Service establish the conditions and matters concerning the provision and use of the Service."
+    },
+    "section2": {
+      "title": "Article 2 (Service Content)",
+      "content": "This Service is an information service that supports foreign nationals who wish to apply for Lump-sum Withdrawal Payment."
+    },
+    "section3": {
+      "title": "Article 3 (Disclaimer)",
+      "content": "The information provided through this Service is based on official information from the Japan Pension Service, but the final determination is made by the Pension Service."
+    },
+    "section4": {
+      "title": "Article 4 (Copyright)",
+      "content": "The copyright of information published in this Service belongs to this Service."
+    }
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "section1": {
+      "title": "1. Collection of Personal Information",
+      "content": "This Service may collect personal information within the scope necessary for providing the Service."
+    },
+    "section2": {
+      "title": "2. Use of Personal Information",
+      "content": "Collected personal information is used only for the purpose of providing the Service and user support."
+    },
+    "section3": {
+      "title": "3. Provision to Third Parties",
+      "content": "Personal information will not be provided to third parties except as required by law."
+    },
+    "section4": {
+      "title": "4. Security Measures",
+      "content": "We will appropriately manage personal information and strive to prevent leakage, etc."
+    },
+    "section5": {
+      "title": "5. Inquiries",
+      "content": "For questions regarding personal information, please contact us from the Contact page."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "For questions about Lump-sum Withdrawal Payment, please contact us through the following methods.",
+    "email": {
+      "label": "Email Address",
+      "value": "support@nenkinback.com"
+    },
+    "phone": {
+      "label": "Phone Number",
+      "value": "03-1234-5678",
+      "hours": "Business Hours: Weekdays 9:00-18:00"
+    },
+    "address": {
+      "label": "Address",
+      "value": "1-1-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo\nShinjuku Building 10F"
+    },
+    "note": "* For questions about Japan Pension Service, please contact your local pension office or Japan Pension Service headquarters directly."
+  },
+  "loading": {
+    "loading": "Loading...",
+    "processing": "Processing...",
+    "pleaseWait": "Please wait",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "retryLabel": "Retry"
+  }
+}

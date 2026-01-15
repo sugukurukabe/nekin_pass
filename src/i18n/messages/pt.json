@@ -1,0 +1,557 @@
+{
+  "common": {
+    "appName": "NenkinBack",
+    "tagline": "Suporte ao Pagamento Único de Aposentadoria",
+    "continue": "Continuar",
+    "back": "Voltar",
+    "next": "Próximo",
+    "submit": "Enviar",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "download": "Baixar",
+    "loading": "Carregando...",
+    "error": "Ocorreu um erro",
+    "yes": "Sim",
+    "no": "Não"
+  },
+  "header": {
+    "official": "Oficial da Agência de Pensões",
+    "requirements": "Requisitos para Recebimento",
+    "documents": "Documentos Necessários",
+    "faq": "Perguntas Frequentes"
+  },
+  "requirements": {
+    "title": "Requisitos para Recebimento",
+    "eligible": {
+      "title": "Quem Pode Receber o Pagamento Único",
+      "items": [
+        "Aqueles que não possuem nacionalidade japonesa",
+        "Aqueles com período de contribuição de 6 meses ou mais, mas menos de 120 meses",
+        "Aqueles que nunca receberam pensão por invalidez",
+        "Aqueles que deixaram o Japão dentro de 2 anos"
+      ]
+    },
+    "notEligible": {
+      "title": "Quem Não Pode Receber",
+      "items": [
+        "Aqueles com nacionalidade japonesa",
+        "Aqueles com período de contribuição de menos de 6 meses",
+        "Aqueles que já receberam pensão por invalidez",
+        "Aqueles que deixaram o Japão há mais de 2 anos"
+      ]
+    },
+    "documents": {
+      "title": "Documentos Necessários",
+      "items": [
+        "Formulário de Solicitação de Pagamento Único",
+        "Cópia do Passaporte",
+        "Certificado de Cancelamento de Registro",
+        "Informações da Conta Bancária",
+        "Comprovante de Retenção de Imposto (Opcional)"
+      ]
+    },
+    "note": "* Por favor, entre em contato com o Serviço de Pensões do Japão para mais detalhes"
+  },
+  "faq": {
+  "landing": {
+    "hero": {
+      "title": "Suporte para Solicitar o Pagamento Único de Aposentadoria",
+      "subtitle": "Lump-sum Withdrawal Payment Support",
+      "description": "O pagamento único de aposentadoria é um programa governamental que permite que estrangeiros que trabalharam no Japão recuperem parte das contribuições de aposentadoria que pagaram",
+      "cta": "Verificar Elegibilidade (Gratuito)",
+      "ctaNote": "Aproximadamente 2 minutos, sem cadastro"
+    },
+    "warning": {
+      "title": "Você Sabia?",
+      "description": " Muitos estrangeiros voltam para seus países sem solicitar. Não deixe seus direitos se perderem."
+    },
+    "stats": {
+      "totalCases": "Total de Decisões de Pagamento",
+      "totalCasesPeriod": "Últimos 10 Anos",
+      "foreignResidents": "Estrangeiros Residentes",
+      "foreignResidentsYear": "2024",
+      "unclaimedRate": "Taxa Estimada Não Solicitada"
+    },
+    "performance": {
+      "title": "Desempenho de Suporte NenkinBack",
+      "applications": "Suporte a Solicitações",
+      "totalAmount": "Valor Total Suportado",
+      "languages": "Idiomas Suportados",
+      "approvalRate": "Taxa de Aprovação",
+      "satisfaction": "Satisfação"
+    },
+    "journey": {
+      "title": "Qual é a sua situação?",
+      "subtitle": "Toque para selecionar",
+      "intern": {
+        "title": "Concluiu o estágio e retornará",
+        "subtitle": "Technical Intern Training"
+      },
+      "ssw": {
+        "title": "Trabalhando com Habilidades Específicas",
+        "subtitle": "Specified Skilled Worker"
+      },
+      "left": {
+        "title": "Já deixou o Japão",
+        "subtitle": "Already left Japan"
+      },
+      "longterm": {
+        "title": "Pagou 5+ anos, não solicitou",
+        "subtitle": "Paid 5+ years, not claimed"
+      }
+    },
+    "thanks": {
+      "title": "Obrigado por trabalhar no Japão",
+      "description": "Sua contribuição apoia a sociedade japonesa. Agora é nossa vez de retribuir. Reivindique seus direitos."
+    },
+    "testimonials": {
+      "title": "Feedback dos Usuários"
+    },
+    "links": {
+      "title": "Links de Informações Oficiais",
+      "nenkin": "Agência de Pensões do Japão - Sistema de Pagamento Único",
+      "forms": "Baixar Formulários (14 idiomas)",
+      "office": "Encontrar Escritório de Pensões"
+    }
+  },
+  "eligibility": {
+    "title": "Verificar Elegibilidade",
+    "stepIndicator": "Passo {current} de {total}",
+    "back": "Voltar",
+    "next": "Próximo",
+    "checkResult": "Ver Resultado",
+    "pleaseSelect": "Por favor selecione uma opção",
+    "options": {
+      "yes": "Sim",
+      "no": "Não",
+      "unknown": "Não sei",
+      "yesDesc": "Sim",
+      "noDesc": "Não"
+    },
+    "steps": {
+      "personal": {
+        "title": "Informações Básicas",
+        "description": "Por favor, informe suas informações básicas"
+      },
+      "residence": {
+        "title": "Informações de Residência",
+        "description": "Por favor, informe seu status de residência e duração da estadia"
+      },
+      "employment": {
+        "title": "Emprego e Aposentadoria",
+        "description": "Por favor, informe sobre seu trabalho e status de contribuição"
+      },
+      "departure": {
+        "title": "Informações de Partida",
+        "description": "Por favor, informe sobre sua saída do Japão"
+      },
+      "pensionHistory": {
+        "title": "Histórico de Aposentadoria",
+        "description": "Você já recebeu algum benefício de aposentadoria?"
+      },
+      "bank": {
+        "title": "Conta Bancária",
+        "description": "Por favor, informe sobre sua conta bancária para recebimento"
+      }
+    },
+    "field": {
+      "name": "Nome (letras latinas)",
+      "namePlaceholder": "Ex: CARLOS SILVA",
+      "nameKana": "Nome (Katakana)",
+      "nameKanaPlaceholder": "例: タナカ ハナコ",
+      "birthDate": "Data de Nascimento",
+      "nationality": "Nacionalidade",
+      "passportNumber": "Número do Passaporte",
+      "passportNumberPlaceholder": "Ex: AB1234567",
+      "residenceStatus": "Status de Residência",
+      "residencePeriod": "Duração da Estadia no Japão",
+      "hasBlueCard": "Você tem cartão My Number azul?",
+      "pensionType": "Tipo de Aposentadoria em que Você Contribuiu",
+      "employmentStatus": "Tipo de Emprego",
+      "employerName": "Nome da Empresa",
+      "employerNamePlaceholder": "Ex: Empresa ABC",
+      "lastWorkDate": "Último Dia de Trabalho",
+      "departureStatus": "Status de Partida",
+      "departureDate": "Data de Partida",
+      "reEntryPermit": "Você tem permissão de reentrada?",
+      "intendToReturn": "Você planeja reentrar no Japão no futuro?",
+      "receivedPension": "Você já recebeu algum benefício de aposentadoria?",
+      "pensionTypeReceived": "Tipo de Aposentadoria Recebida",
+      "pensionTypeReceivedPlaceholder": "Ex: Aposentadoria por Invalidez, Aposentadoria por Idade",
+      "hasJapaneseBank": "Você tem conta bancária japonesa?",
+      "accountType": "Tipo de Conta",
+      "bankName": "Nome do Banco",
+      "bankNamePlaceholder": "Ex: Banco Mitsubishi UFJ",
+      "branchName": "Nome da Agência",
+      "branchNamePlaceholder": "Ex: Agência Shinjuku",
+      "accountNumber": "Número da Conta (7 dígitos)",
+      "accountNumberPlaceholder": "Ex: 1234567",
+      "accountHolder": "Nome do Titular",
+      "accountHolderPlaceholder": "Ex: CARLOS SILVA"
+    },
+    "accountType": {
+      "savings": "Conta Poupança",
+      "current": "Conta Corrente",
+      "ordinary": "Conta Regular",
+      "unknown": "Não sei",
+      "yesDesc": "Sim",
+      "noDesc": "Não"
+    },
+    "residenceStatus": {
+      "skill_specified": "Habilidades Específicas",
+      "technical_intern": "Estágio de Habilidades",
+      "student": "Estudante",
+      "work_planning": "Férias de Trabalho",
+      "engineer": "Engenharia / Conhecimento Humano / Serviços Internacionais",
+      "highly_skilled": "Profissional Altamente Qualificado",
+      "business_manager": "Gerente de Negócios",
+      "other": "Outro"
+    },
+    "residencePeriod": {
+      "lessThan6": "Menos de 6 meses",
+      "6to12": "6 meses a 1 ano",
+      "12to24": "1 a 2 anos",
+      "24to36": "2 a 3 anos",
+      "36to60": "3 a 5 anos",
+      "over60": "Mais de 5 anos"
+    },
+    "hasBlueCard": {
+      "yesDesc": "Tenho cartão azul (com chip IC na parte de trás)",
+      "noDesc": "É um cartão laranja ou verde comum"
+    },
+    "pensionType": {
+      "kokumin": "Apenas Aposentadoria Nacional",
+      "kyosai": "Apenas Aposentadoria Mútua",
+      "both": "Ambos Aposentadoria Nacional e Mútua"
+    },
+    "employmentStatus": {
+      "employee": "Funcionário de Empresa",
+      "self_employed": "Autônomo / Freelancer",
+      "unemployed": "Desempregado"
+    },
+    "departureStatus": {
+      "already_left": "Já Saiu do Japão",
+      "already_left_desc": "Já saí do Japão",
+      "will_leave": "Planejando Sair",
+      "will_leave_desc": "Ainda morando no Japão, planejando sair em breve",
+      "staying": "Morando no Japão (não planejando sair)",
+      "staying_desc": "Planejando continuar morando no Japão"
+    },
+    "receivedPension": {
+      "yesDesc": "Já recebi aposentadoria por invalidez ou sobrevivência",
+      "noDesc": "Nunca recebi nenhuma aposentadoria"
+    },
+    "hasJapaneseBank": {
+      "yesDesc": "Tenho conta bancária no Japão em meu nome",
+      "noDesc": "Não tenho conta japonesa (quero transferir para o país de origem)"
+    },
+    "helpTip": {
+      "name": "Por favor, escreva seu nome como aparece no passaporte",
+      "accountNumber": "O número da conta tem 7 dígitos. Símbolos de caderneta antiga não são necessários",
+      "accountHolder": "Por favor, escreva em letras latinas. Necessário para transferências internacionais",
+      "departure": "Departure from Japan must be within 2 years for eligibility. Apply as soon as possible.",
+      "personal": "Enter your name as it appears on your passport"
+    },
+    "warnings": {
+      "title": "Por Favor, Note"
+    },
+    "bank": {
+      "requirementsTitle": "Requisitos de Conta Bancária",
+      "requirement1": "A conta deve estar em seu nome",
+      "requirement2": "Por favor, verifique com seu banco sobre transferências internacionais",
+      "requirement3": "Contas do Japan Post Bank podem não suportar transferências internacionais",
+      "foreignTransferWarning": "Se você não tem conta bancária japonesa, procedimentos de transferência internacional são necessários e taxas podem ser aplicadas"
+    },
+    "questions": {
+      "nationality": {
+        "question": "Você tem nacionalidade japonesa?",
+        "description": "O pagamento único de aposentadoria é para estrangeiros que viveram no Japão",
+        "yesDesc": "Tenho nacionalidade japonesa",
+        "noDesc": "Não tenho nacionalidade japonesa",
+        "fail": "Nacionais japoneses não são elegíveis para o pagamento único de aposentadoria"
+      },
+      "months": {
+        "question": "Por quanto tempo você contribuiu para a aposentadoria do Japão?",
+        "description": "Selecione seu período de contribuição",
+        "options": {
+          "lessThan6": "Menos de 6 meses",
+          "6to60": "6 meses a 5 anos",
+          "60to120": "5 a 10 anos",
+          "over120": "Mais de 10 anos"
+        },
+        "failLess": "Menos de 6 meses não é elegível",
+        "failMore": "Mais de 10 anos se qualifica para aposentadoria por idade"
+      },
+      "disability": {
+        "question": "Você já recebeu aposentadoria por invalidez?",
+        "description": "Aposentadoria por invalidez é para doença ou lesão",
+        "yesDesc": "Sim, recebi",
+        "noDesc": "Não, não recebi",
+        "fail": "Aqueles que receberam aposentadoria por invalidez não são elegíveis"
+      },
+      "residence": {
+        "question": "Qual é sua situação atual?",
+        "description": "",
+        "options": {
+          "leaving": "Morando no Japão (planejando partir)",
+          "leavingDesc": "Ainda morando no Japão, planejando retornar",
+          "staying": "Morando no Japão (não planejando partir)",
+          "stayingDesc": "Planejando continuar morando no Japão",
+          "left": "Já Saiu do Japão",
+          "leftDesc": "Já saiu do Japão"
+        },
+        "fail": "Você não pode solicitar enquanto mora no Japão"
+      },
+      "departureDate": {
+        "question": "Quando você saiu do Japão?",
+        "description": "Selecione sua data de partida"
+      },
+      "deadline": {
+        "question": "Está dentro de 2 anos desde que você saiu do Japão?",
+        "fail": "O direito expira 2 anos após sair do Japão"
+      }
+    },
+    "pensionHistory": {
+      "warning": "Se você já recebeu benefícios de aposentadoria antes, pode não ser elegível ou o valor pode ser limitado"
+    },
+    "result": {
+      "eligible": {
+        "title": "Você Pode Ser Elegível!",
+        "description": "Você pode receber o pagamento único de aposentadoria se atender estas condições",
+        "estimatedAmount": "Valor Estimado",
+        "amountNote": "Baseado em {months} meses de contribuição",
+        "cta": "Cadastrar para Continuar",
+        "nextSteps": "Próximos Passos"
+      },
+      "notEligible": {
+        "title": "Atualmente Não Elegível",
+        "tip": "Contate a Agência de Pensões do Japão para mais informações",
+        "consultLink": "Consultar Escritório de Pensões",
+        "retry": "Recomeçar"
+      }
+    },
+    "disclaimer": "* Isto é apenas uma estimativa. A determinação final é feita pela Agência de Pensões do Japão"
+  },
+  "register": {
+    "title": "Cadastrar",
+    "selectMethod": "Escolha como fazer login",
+    "selectMethodDesc": "Crie uma conta para continuar sua solicitação",
+    "google": "Continuar com Google",
+    "or": "ou",
+    "emailRegister": "Cadastrar com email",
+    "emailFormTitle": "Cadastrar com email",
+    "name": "Seu nome (letras latinas)",
+    "namePlaceholder": "Ex: CARLOS SILVA",
+    "email": "Endereço de email",
+    "confirmEmail": "Confirmar endereço de email",
+    "emailPlaceholder": "example@email.com",
+    "privacyNote": "Ao se cadastrar, você concorda com nossa política de privacidade",
+    "submit": "Cadastrar e Continuar",
+    "later1": "Pular agora e",
+    "later2": "preparar documentos",
+    "laterNote": "O cadastro permite acompanhar o progresso da sua solicitação",
+    "successTitle": "Cadastro Completo!",
+    "successSubtitle": "Você pode continuar sua solicitação a qualquer momento",
+    "yourAmount": "Seu Valor Estimado",
+    "amountNote": "Baseado em {months} meses de contribuição",
+    "nextSteps": "Próximos Passos",
+    "step1Title": "Preparar Documentos",
+    "step1Desc": "Envie ou envie pelo correio os documentos necessários",
+    "step2Title": "Enviar Solicitação",
+    "step2Desc": "Envie sua solicitação para a Agência de Pensões do Japão",
+    "step3Title": "Receber Pagamento",
+    "step3Desc": "Aproximadamente 4 meses depois, o dinheiro será depositado",
+    "goToDocuments": "Preparar Documentos"
+  },
+  "documents": {
+    "title": "Preparar Documentos",
+    "estimatedAmount": "Valor Estimado",
+    "deadline": "Solicitar dentro de",
+    "deadlineWarning": "Você deve solicitar dentro de 2 anos de sair do Japão",
+    "progress": "Progresso",
+    "items": "itens completados",
+    "allComplete": "Todos os documentos necessários estão prontos!",
+    "required": "Obrigatório",
+    "optional": "Opcional",
+    "upload": "Enviar",
+    "uploaded": "Enviado",
+    "mailing": {
+      "title": "Serviço de Correio",
+      "description": "Imprimimos e enviamos para você",
+      "price": "¥3.000",
+      "cta": "Solicitar"
+    },
+    "submitApplication": "Completar Solicitação",
+    "helpLink": "Perguntas Frequentes"
+  },
+  "mypage": {
+    "title": "Minha Página",
+    "status": "Status",
+    "statusComplete": "Documentos Prontos",
+    "statusMailed": "Enviado - Em Revisão",
+    "statusReviewing": "Em Revisão",
+    "statusApproved": "Aprovado",
+    "statusPaid": "Pago",
+    "estimatedAmount": "Valor Estimado",
+    "expectedPayment": "Pagamento Esperado",
+    "daysLater": "Aproximadamente {dias} dias",
+    "nextAction": "Próxima Ação",
+    "actionMail": "Por favor, envie seus documentos",
+    "actionWait": "Por favor, aguarde a revisão (aproximadamente 4 meses)",
+    "reportMailed": "Relatar Enviado",
+    "todoList": "Lista de Tarefas",
+    "documents": "Documentos",
+    "countdownTitle": "Até o Pagamento",
+    "countdownDays": "dias",
+    "pensionOffice": "Escritório de Pensões",
+    "share": "Compartilhar",
+    "mailingService": "Serviço de Correio",
+    "mailingPrice": "¥3.000",
+    "mailedModal": {
+      "title": "Relatar Envio Completo",
+      "description": "Se você enviou seus documentos para a Agência de Pensões do Japão, por favor relate a conclusão.",
+      "mailedDate": "Data de Envio",
+      "warning": "* Os documentos não serão revisados até serem recebidos pela Agência de Pensões do Japão.",
+      "submit": "Relatar envio completo"
+    },
+    "generateModal": {
+      "title": "Baixar Solicitação",
+      "description": "Baixe o formulário de solicitação e preencha as informações necessárias.",
+      "hint": "💡 Dica",
+      "hintText": "Você pode evitar erros preenchendo de acordo com o exemplo.",
+      "download": "Baixar"
+    },
+    "statusLabels": {
+      "ready": "Pronto",
+      "pending": "Preparando"
+    }
+  },
+  "accessibility": {
+    "skipToMain": "Pular para o conteúdo principal",
+    "loading": "Carregando",
+    "loaded": "Carregado",
+    "error": "Erro",
+    "success": "Sucesso",
+    "warning": "Aviso",
+    "info": "Informação",
+    "required": "Obrigatório",
+    "optional": "Opcional",
+    "expanded": "Expandido",
+    "collapsed": "Recolhido",
+    "menu": "Menu",
+    "closeMenu": "Fechar menu",
+    "openMenu": "Abrir menu",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "goToTop": "Voltar ao topo",
+    "formValidation": {
+      "required": "Este campo é obrigatório",
+      "invalidEmail": "Por favor, insira um endereço de email válido",
+      "invalidFormat": "Por favor, insira no formato correto",
+      "tooShort": "Por favor, insira pelo menos {min} caracteres",
+      "tooLong": "Por favor, insira no máximo {max} caracteres",
+      "passwordMismatch": "As senhas não coincidem"
+    },
+    "upload": {
+      "dropzone": "Arraste e solte arquivos aqui",
+      "browse": "ou toque para selecionar",
+      "uploading": "Enviando...",
+      "uploaded": "Envio concluído",
+      "error": "Falha no envio",
+      "remove": "Remover arquivo"
+    }
+  },
+  "toast": {
+    "success": "Sucesso",
+    "error": "Erro",
+    "warning": "Aviso",
+    "info": "Informação",
+    "dismiss": "Fechar"
+  },
+  "navigation": {
+    "home": "Início",
+    "eligibility": "Verificar Elegibilidade",
+    "documents": "Documentos",
+    "mypage": "Minha Página",
+    "settings": "Configurações",
+    "language": "Idioma",
+    "login": "Entrar",
+    "register": "Cadastrar",
+    "logout": "Sair",
+    "menu": "Menu",
+    "closeMenu": "Fechar menu",
+    "faq": "Perguntas Frequentes",
+    "requirements": "Requisitos",
+    "terms": "Termos de Serviço",
+    "privacy": "Política de Privacidade",
+    "contact": "Contato"
+  },
+  "terms": {
+    "title": "Termos de Serviço",
+    "section1": {
+      "title": "Artigo 1 (Aplicação)",
+      "content": "Estes Termos de Serviço estabelecem as condições e questões relativas à prestação e uso do Serviço."
+    },
+    "section2": {
+      "title": "Artigo 2 (Conteúdo do Serviço)",
+      "content": "Este Serviço é um serviço de informações que apoia estrangeiros que desejam solicitar o Pagamento Único de Aposentadoria."
+    },
+    "section3": {
+      "title": "Artigo 3 (Aviso Legal)",
+      "content": "As informações fornecidas através deste Serviço são baseadas em informações oficiais do Serviço de Pensões do Japão, mas a determinação final é feita pelo Serviço de Pensões."
+    },
+    "section4": {
+      "title": "Artigo 4 (Direitos Autorais)",
+      "content": "Os direitos autorais das informações publicadas neste Serviço pertencem a este Serviço."
+    }
+  },
+  "privacy": {
+    "title": "Política de Privacidade",
+    "section1": {
+      "title": "1. Coleta de Informações Pessoais",
+      "content": "Este Serviço pode coletar informações pessoais dentro do escopo necessário para fornecer o Serviço."
+    },
+    "section2": {
+      "title": "2. Uso de Informações Pessoais",
+      "content": "As informações pessoais coletadas são usadas apenas para o propósito de fornecer o Serviço e suporte ao usuário."
+    },
+    "section3": {
+      "title": "3. Fornecimento a Terceiros",
+      "content": "As informações pessoais não serão fornecidas a terceiros, exceto conforme exigido por lei."
+    },
+    "section4": {
+      "title": "4. Medidas de Segurança",
+      "content": "Gerenciaremos adequadamente as informações pessoais e nos esforçaremos para evitar vazamentos, etc."
+    },
+    "section5": {
+      "title": "5. Consultas",
+      "content": "Para perguntas sobre informações pessoais, por favor entre em contato conosco através da página de Contato."
+    }
+  },
+  "contact": {
+    "title": "Contato",
+    "description": "Para perguntas sobre o Pagamento Único de Aposentadoria, por favor entre em contato conosco através dos seguintes métodos.",
+    "email": {
+      "label": "Endereço de Email",
+      "value": "support@nenkinback.com"
+    },
+    "phone": {
+      "label": "Número de Telefone",
+      "value": "03-1234-5678",
+      "hours": "Horário de Funcionamento: Dias Úteis 9:00-18:00"
+    },
+    "address": {
+      "label": "Endereço",
+      "value": "1-1-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo\nEdifício Shinjuku 10º Andar"
+    },
+    "note": "* Para perguntas sobre o Serviço de Pensões do Japão, por favor entre em contato com o escritório de pensões local ou com a sede do Serviço de Pensões do Japão diretamente."
+  },
+  "loading": {
+    "loading": "Carregando...",
+    "processing": "Processando...",
+    "pleaseWait": "Por favor, aguarde",
+    "error": "Ocorreu um erro",
+    "retry": "Tentar novamente",
+    "retryLabel": "Tentar novamente"
+  }
+}

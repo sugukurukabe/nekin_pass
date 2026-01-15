@@ -1,0 +1,90 @@
+# NenkinBack プロジェクトルール
+
+## プロジェクト概要
+NenkinBackは、日本で働いた外国人向けの脱退一時金（年金返還金）申請サポートサービスです。
+
+## 技術スタック
+- Next.js 14 (App Router)
+- TypeScript (strict mode)
+- Tailwind CSS
+- next-intl (14言語対応)
+- React Hook Form + Zod (バリデーション)
+- Framer Motion (アニメーション)
+
+## コーディング規約
+
+### 1. TypeScript
+- `any`の使用禁止、必ず型を定義する
+- 型定義は`src/types/`に配置
+- コンポーネントのPropsは`interface`で定義
+
+### 2. コンポーネント
+- React Server Componentsをデフォルトで使用
+- クライアントコンポーネントには`'use client'`を明示
+- コンポーネントはアロー関数で定義
+- ファイル名はPascalCase（例: `EligibilityCheck.tsx`）
+
+### 3. スタイリング
+- Tailwind CSSを使用、インラインstyleは避ける
+- 年金機構カラー: `nenkin`プレフィックス（例: `bg-nenkin`, `text-nenkin-light`）
+- モバイルファースト: `sm:`, `md:`, `lg:`の順でレスポンシブ
+
+### 4. 多言語対応
+- テキストは直接書かず、`useTranslations`フックを使用
+- メッセージファイルは`src/i18n/messages/{locale}.json`
+- 14言語: ja, en, vi, id, tl, zh, my, ne, km, th, mn, pt, es, ko
+
+### 5. ディレクトリ構造
+```
+src/
+├── app/[locale]/         # ページ（App Router）
+├── components/
+│   ├── ui/               # 汎用UIコンポーネント
+│   ├── landing/          # ランディングページ用
+│   ├── eligibility/      # 資格確認フロー
+│   ├── documents/        # 書類準備
+│   └── mypage/           # マイページ
+├── lib/                  # ユーティリティ
+├── hooks/                # カスタムフック
+├── types/                # 型定義
+└── i18n/                 # 国際化設定
+```
+
+### 6. 命名規則
+- コンポーネント: PascalCase (`Button.tsx`)
+- フック: camelCase, `use`プレフィックス (`useEligibility.ts`)
+- ユーティリティ: camelCase (`formatCurrency.ts`)
+- 定数: UPPER_SNAKE_CASE (`MAX_PENSION_MONTHS`)
+- 型/インターフェース: PascalCase (`EligibilityAnswer`)
+
+### 7. フォーム
+- React Hook Form + Zod でバリデーション
+- エラーメッセージは多言語対応
+- 入力フィールドは`src/components/ui/Input.tsx`を使用
+
+### 8. API
+- App RouterのRoute Handlers使用（`/api/*`）
+- Server Actionsを積極活用
+- エラーハンドリングは統一フォーマット
+
+## ビジネスロジック
+
+### 脱退一時金の受給要件
+1. 日本国籍を持っていない
+2. 年金加入期間が6ヶ月以上10年未満
+3. 障害年金を受けたことがない
+4. 日本に住所がない（帰国済み）
+5. 出国から2年以内
+
+### 支給額計算式（厚生年金）
+```
+支給額 = 平均標準報酬額 × 保険料率(18.3%) × 1/2 × 加入月数
+※加入月数の上限: 60ヶ月（5年）
+※税控除: 20.42%（還付申請可能）
+```
+
+## 注意事項
+- 金額表示は必ず`toLocaleString()`で3桁区切り
+- 年金機構への外部リンクは`target="_blank" rel="noopener"`
+- 個人情報を扱うフォームはHTTPS必須
+- エラー時は年金事務所への相談を案内

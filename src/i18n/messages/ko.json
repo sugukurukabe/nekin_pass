@@ -1,0 +1,557 @@
+{
+  "common": {
+    "appName": "NenkinBack",
+    "tagline": "脱退一時金 지원",
+    "continue": "계속",
+    "back": "뒤로",
+    "next": "다음",
+    "submit": "제출",
+    "cancel": "취소",
+    "close": "닫기",
+    "download": "다운로드",
+    "loading": "로딩 중...",
+    "error": "오류 발생",
+    "yes": "예",
+    "no": "아니오"
+  },
+  "header": {
+    "official": "공식 연금 기관",
+    "requirements": "수급 자격",
+    "documents": "필요 서류",
+    "faq": "자주 묻는 질문"
+  },
+  "requirements": {
+    "title": "수급 자격",
+    "eligible": {
+      "title": "일시금을 받을 수 있는 분",
+      "items": [
+        "일본 국적을 가지지 않은 분",
+        "연금 가입 기간이 6개월 이상 120개월 미만인 분",
+        "장애 연금을 받은 적이 없는 분",
+        "일본을 떠난 지 2년 이내인 분"
+      ]
+    },
+    "notEligible": {
+      "title": "받을 수 없는 분",
+      "items": [
+        "일본 국적을 가진 분",
+        "연금 가입 기간이 6개월 미만인 분",
+        "장애 연금을 받은 적이 있는 분",
+        "일본을 떠난 지 2년이 초과한 분"
+      ]
+    },
+    "documents": {
+      "title": "필요 서류",
+      "items": [
+        "일시금 신청서",
+        "여권 사본",
+        "주민등록말소 증명서",
+        "은행 계좌 정보",
+        "원천징수 영수증 (선택)"
+      ]
+    },
+    "note": "* 자세한 내용은 일본 연금 서비스에 문의하세요"
+  },
+  "faq": {
+  "landing": {
+    "hero": {
+      "title": "脱退一時금 신청 지원",
+      "subtitle": "Lump-sum Withdrawal Payment Support",
+      "description": "脱退一時금은 일본에서 일한 외국인들이 납부한 연금의 일부를 돌려받을 수 있는 정부 제도입니다",
+      "cta": "무료로 수급 자격 확인",
+      "ctaNote": "약 2분, 회원가입 불필요"
+    },
+    "warning": {
+      "title": "知道吗?",
+      "description": "많은 외국인이 신청 없이 귀국하고 있습니다. 귀하의 권리를 그대로 두지 마세요."
+    },
+    "stats": {
+      "totalCases": "누적 지급 결정 건수",
+      "totalCasesPeriod": "지난 10년",
+      "foreignResidents": "재류 외국인수",
+      "foreignResidentsYear": "2024년",
+      "unclaimedRate": "추정 미청구율"
+    },
+    "performance": {
+      "title": "NenkinBack 지원 실적을",
+      "applications": "신청 지원",
+      "totalAmount": "누적 수급 지원액",
+      "languages": "언어 지원",
+      "approvalRate": "서류 승인율",
+      "satisfaction": "만족도"
+    },
+    "journey": {
+      "title": "귀하의 상황은?",
+      "subtitle": "해당 항목을 탭하세요",
+      "intern": {
+        "title": "기술습속 종료 후 귀국 예정",
+        "subtitle": "Technical Intern Training"
+      },
+      "ssw": {
+        "title": "특정기술로 일하고 있음",
+        "subtitle": "Specified Skilled Worker"
+      },
+      "left": {
+        "title": "이미 일본을 떠남",
+        "subtitle": "Already left Japan"
+      },
+      "longterm": {
+        "title": "5년 이상 납부했으나 미청구",
+        "subtitle": "Paid 5+ years, not claimed"
+      }
+    },
+    "thanks": {
+      "title": "일본에서 근무해 주셔서 감사합니다",
+      "description": "귀하의 기여가 일본 사회를 지탱하고 있습니다. 이제 우리가 보답할 차례입니다. 귀하의 권리를 되찾으세요."
+    },
+    "testimonials": {
+      "title": "이용자 후기"
+    },
+    "links": {
+      "title": "공식 정보 링크",
+      "nenkin": "일본 연금기구 - 脱退一時금 제도",
+      "forms": "신청서 다운로드 (14개 언어)",
+      "office": "연금事务所 찾기"
+    }
+  },
+  "eligibility": {
+    "title": "수급 자격 확인",
+    "stepIndicator": "단계 {current}/{total}",
+    "back": "뒤로",
+    "next": "다음",
+    "checkResult": "결과 보기",
+    "pleaseSelect": "옵션을 선택하세요",
+    "options": {
+      "yes": "예",
+      "no": "아니오",
+      "unknown": "모르겠습니다",
+      "yesDesc": "네",
+      "noDesc": "아니오"
+    },
+    "steps": {
+      "personal": {
+        "title": "기본 정보",
+        "description": "기본 정보에 대해 알려주세요"
+      },
+      "residence": {
+        "title": "재류 정보",
+        "description": "재류 자격과 체류 기간에 대해 알려주세요"
+      },
+      "employment": {
+        "title": "고용・연금 정보",
+        "description": "일과 연금 가입 상황에 대해 알려주세요"
+      },
+      "departure": {
+        "title": "출국 정보",
+        "description": "일본 출국 상황에 대해 알려주세요"
+      },
+      "pensionHistory": {
+        "title": "연금 수급 이력",
+        "description": "이전에 연금을 받은 적이 있습니까?"
+      },
+      "bank": {
+        "title": "은행 계좌",
+        "description": "송금 받을 은행 계좌 정보를 알려주세요"
+      }
+    },
+    "field": {
+      "name": "이름(로마자)",
+      "namePlaceholder": "예: KIM MINJUN",
+      "nameKana": "이름(가타카나)",
+      "nameKanaPlaceholder": "例: タナカ ハナコ",
+      "birthDate": "생년월일",
+      "nationality": "국적",
+      "passportNumber": "여권번호",
+      "passportNumberPlaceholder": "예: AB1234567",
+      "residenceStatus": "재류 자격",
+      "residencePeriod": "일본 체류 기간",
+      "hasBlueCard": "파란색 마이넘버 카드가 있습니까?",
+      "pensionType": "가입했던 연금 종류",
+      "employmentStatus": "근무 형태",
+      "employerName": "근무처 회사명",
+      "employerNamePlaceholder": "예: ABC 주식회사",
+      "lastWorkDate": "마지막 근무일",
+      "departureStatus": "출국 상태",
+      "departureDate": "출국일",
+      "reEntryPermit": "재입국 허가가 있습니까?",
+      "intendToReturn": "향후 일본에 재입국할 계획이 있습니까?",
+      "receivedPension": "이전에 연금을 받은 적이 있습니까?",
+      "pensionTypeReceived": "받은 연금 종류",
+      "pensionTypeReceivedPlaceholder": "예: 장애연금, 노령연금",
+      "hasJapaneseBank": "일본 은행 계좌가 있습니까?",
+      "accountType": "계좌 종류",
+      "bankName": "은행명",
+      "bankNamePlaceholder": "예: 미츠비시 UFJ 은행",
+      "branchName": "지점명",
+      "branchNamePlaceholder": "예: 신주쿠 지점",
+      "accountNumber": "계좌번호 (7자리)",
+      "accountNumberPlaceholder": "예: 1234567",
+      "accountHolder": "예금주명",
+      "accountHolderPlaceholder": "예: KIM MINJUN"
+    },
+    "accountType": {
+      "savings": "보통예금",
+      "current": "당좌예금",
+      "ordinary": "일반예금",
+      "unknown": "모르겠습니다",
+      "yesDesc": "네",
+      "noDesc": "아니오"
+    },
+    "residenceStatus": {
+      "skill_specified": "특정기술",
+      "technical_intern": "기술습속",
+      "student": "유학생",
+      "work_planning": "워킹 홀리데이",
+      "engineer": "기술・지식인・국제업무",
+      "highly_skilled": "고도전문직",
+      "business_manager": "경영・管理",
+      "other": "기타"
+    },
+    "residencePeriod": {
+      "lessThan6": "6개월 미만",
+      "6to12": "6개월~1년",
+      "12to24": "1~2년",
+      "24to36": "2~3년",
+      "36to60": "3~5년",
+      "over60": "5년 초과"
+    },
+    "hasBlueCard": {
+      "yesDesc": "뒷면에 IC 칩이 있는 파란색 카드가 있습니다",
+      "noDesc": "일반적인 오렌지색 또는 녹색 카드입니다"
+    },
+    "pensionType": {
+      "kokumin": "국민연금만",
+      "kyosai": "공적연금만",
+      "both": "국민연금과 공적연금 모두"
+    },
+    "employmentStatus": {
+      "employee": "회사원",
+      "self_employed": "자영업・프리랜서",
+      "unemployed": "무직"
+    },
+    "departureStatus": {
+      "already_left": "이미 귀국함",
+      "already_left_desc": "일본을 떠났습니다",
+      "will_leave": "귀국 예정",
+      "will_leave_desc": "일본에 거주 중이며近日中 귀국 예정",
+      "staying": "일본 거주 중(귀국 예정 없음)",
+      "staying_desc": "일본 거주 계속 예정"
+    },
+    "receivedPension": {
+      "yesDesc": "장애연금 또는 유족연금을 받은 적이 있습니다",
+      "noDesc": "아무 연금도 받은 적이 없습니다"
+    },
+    "hasJapaneseBank": {
+      "yesDesc": "일본 은행에 송금 가능한 계좌가 있습니다(본인 명의)",
+      "noDesc": "일본 계좌가 없습니다(본국으로 송금 희망)"
+    },
+    "helpTip": {
+      "name": "여권에 적힌 것과 동일하게 적어주세요",
+      "accountNumber": "계좌번호는 7자리입니다. 구통장 기호는 입력 불필요",
+      "accountHolder": "로마자로 입력해 주세요. 해외송금 시 필요합니다",
+      "departure": "Departure from Japan must be within 2 years for eligibility. Apply as soon as possible.",
+      "personal": "Enter your name as it appears on your passport"
+    },
+    "warnings": {
+      "title": "확인 사항"
+    },
+    "bank": {
+      "requirementsTitle": "은행 계좌 조건",
+      "requirement1": "본인 명의의 계좌이어야 합니다",
+      "requirement2": "해외송금 가능 여부는 사전에 은행에 확인해 주세요",
+      "requirement3": "우체국 은행 계좌는 해외송금을 지원하지 않을 수 있습니다",
+      "foreignTransferWarning": "일본 은행 계좌가 없는 경우 해외송금 절차가 필요하며 수수료가 발생할 수 있습니다"
+    },
+    "questions": {
+      "nationality": {
+        "question": "일본 국적이십니까?",
+        "description": "脱退一時금은 일본에 거주했던 외국인 대상입니다",
+        "yesDesc": "일본 국적이 있습니다",
+        "noDesc": "일본 국적은 없습니다(외국 국적)",
+        "fail": "일본 국적자는 脱退一時금 대상이 아닙니다"
+      },
+      "months": {
+        "question": "일본 연금에 얼마나 가입하셨습니까?",
+        "description": "가입했던 기간을 선택하세요",
+        "options": {
+          "lessThan6": "6개월 미만",
+          "6to60": "6개월~5년",
+          "60to120": "5년~10년",
+          "over120": "10년 초과"
+        },
+        "failLess": "6개월 미만은 대상이 아닙니다",
+        "failMore": "10년 이상 가입자는 노령연금을 받을 수 있습니다"
+      },
+      "disability": {
+        "question": "이전에 장애연금을 받은 적이 있습니까?",
+        "description": "장애연금은 질병이나 부상으로 만든 연금입니다",
+        "yesDesc": "받은 적이 있습니다",
+        "noDesc": "받은 적이 없습니다",
+        "fail": "장애연금을 받은 적이 있는方は 대상이 아닙니다"
+      },
+      "residence": {
+        "question": "현재 상황을 알려주세요",
+        "description": "",
+        "options": {
+          "leaving": "일본 거주 중(귀국 예정)",
+          "leavingDesc": "일본에 거주 중이며 귀국 예정",
+          "staying": "일본 거주 중(귀국 예정 없음)",
+          "stayingDesc": "일본 거주 계속 예정",
+          "left": "이미 귀국함",
+          "leftDesc": "일본을 떠남"
+        },
+        "fail": "귀국 예정이 없는 기간에는 신청할 수 없습니다"
+      },
+      "departureDate": {
+        "question": "일본을 언제 떠나셨습니까?",
+        "description": "출국한 날을 선택하세요"
+      },
+      "deadline": {
+        "question": "출국 후 2년 이내입니까?",
+        "fail": "출국 후 2년을 초과하면 권리가 소멸합니다"
+      }
+    },
+    "pensionHistory": {
+      "warning": "이전에 연금을 받은 적이 있는 경우, 대상이 아니거나 금액이 제한될 수 있습니다"
+    },
+    "result": {
+      "eligible": {
+        "title": "받을 수 있을 수 있습니다!",
+        "description": "다음 조건에 해당하면 脱退一時금을 받을 수 있습니다",
+        "estimatedAmount": "예상 수령액",
+        "amountNote": "{months}개월 가입 기준",
+        "cta": "등록하고 계속하기",
+        "nextSteps": "다음 단계"
+      },
+      "notEligible": {
+        "title": "현재 대상이 아닙니다",
+        "tip": "자세한 내용은 일본 연금기구로 문의하세요",
+        "consultLink": "연금事務所에 상담하기",
+        "retry": "처음부터"
+      }
+    },
+    "disclaimer": "* 이 결과는 참고용입니다. 최종 판단은 일본 연금기구가 합니다"
+  },
+  "register": {
+    "title": "등록",
+    "selectMethod": "로그인 방법 선택",
+    "selectMethodDesc": "계정을 만들어 신청을 계속하세요",
+    "google": "Google으로 계속",
+    "or": "또는",
+    "emailRegister": "이메일로 가입",
+    "emailFormTitle": "이메일로 가입",
+    "name": "이름(로마자)",
+    "namePlaceholder": "예: KIM MINJUN",
+    "email": "이메일 주소",
+    "confirmEmail": "이메일 주소 확인",
+    "emailPlaceholder": "example@email.com",
+    "privacyNote": "등록하면 개인정보보호정책에 동의하는 것입니다",
+    "submit": "등록하고 계속",
+    "later1": "지금은 건너뛰고",
+    "later2": "서류 준비하기",
+    "laterNote": "등록하면 신청 진행 상황을 추적할 수 있습니다",
+    "successTitle": "등록 완료!",
+    "successSubtitle": "언제든지 신청을 계속할 수 있습니다",
+    "yourAmount": "예상 금액",
+    "amountNote": "{months}개월 가입 기준",
+    "nextSteps": "다음 단계",
+    "step1Title": "서류 준비",
+    "step1Desc": "필요 서류를 업로드하거나 우편으로 보내세요",
+    "step2Title": "우편으로 신청",
+    "step2Desc": "신청서를 일본 연금기구에 보내세요",
+    "step3Title": "수령",
+    "step3Desc": "약 4개월 후 입금됩니다",
+    "goToDocuments": "서류 준비하기"
+  },
+  "documents": {
+    "title": "서류 준비",
+    "estimatedAmount": "예상 금액",
+    "deadline": "신청 기한",
+    "deadlineWarning": "출국 후 2년 이내에 신청해야 합니다",
+    "progress": "진행률",
+    "items": "개 완료",
+    "allComplete": "모든 필요 서류가 준비되었습니다!",
+    "required": "필수",
+    "optional": "선택",
+    "upload": "업로드",
+    "uploaded": "업로드됨",
+    "mailing": {
+      "title": "우편 발송 서비스",
+      "description": "대신 인쇄하고 보내드립니다",
+      "price": "3,000엔",
+      "cta": "신청"
+    },
+    "submitApplication": "신청 완료",
+    "helpLink": "FAQ"
+  },
+  "mypage": {
+    "title": "마이페이지",
+    "status": "상태",
+    "statusComplete": "서류 준비 완료",
+    "statusMailed": "우편 발송 완료・심사 중",
+    "statusReviewing": "심사 중",
+    "statusApproved": "승인됨",
+    "statusPaid": "입금 완료",
+    "estimatedAmount": "예상 금액",
+    "expectedPayment": "예상 지급",
+    "daysLater": "약{일}일 후",
+    "nextAction": "다음 액션",
+    "actionMail": "서류를 우편으로 보내세요",
+    "actionWait": "심사 결과 기다려주세요(약 4개월)",
+    "reportMailed": "발송 완료 보고",
+    "todoList": "할 일 목록",
+    "documents": "다운로드 서류",
+    "countdownTitle": "지급까지",
+    "countdownDays": "일",
+    "pensionOffice": "연금事務所",
+    "share": "공유하기",
+    "mailingService": "우편 발송 서비스",
+    "mailingPrice": "3,000엔",
+    "mailedModal": {
+      "title": "우편 발송 완료 보고",
+      "description": "일본 연금기구에 서류를 우편으로 보낸 경우 완료 보고를 해주세요.",
+      "mailedDate": "발송일",
+      "warning": "* 서류가 연금기구에 도착할 때까지 심사가 시작되지 않습니다.",
+      "submit": "우편 발송 완료 보고"
+    },
+    "generateModal": {
+      "title": "신청서 다운로드",
+      "description": "신청서를 다운로드하고 필요 사항을 작성하세요.",
+      "hint": "💡 힌트",
+      "hintText": "작성 예시를 보면서填写하면 실수를防げます.",
+      "download": "다운로드"
+    },
+    "statusLabels": {
+      "ready": "준비 완료",
+      "pending": "준비 중"
+    }
+  },
+  "accessibility": {
+    "skipToMain": "메인 콘텐츠로 건너뛰기",
+    "loading": "로딩 중",
+    "loaded": "로딩 완료",
+    "error": "오류",
+    "success": "성공",
+    "warning": "경고",
+    "info": "정보",
+    "required": "필수",
+    "optional": "선택",
+    "expanded": "확장됨",
+    "collapsed": "축소됨",
+    "menu": "메뉴",
+    "closeMenu": "메뉴 닫기",
+    "openMenu": "메뉴 열기",
+    "previous": "이전",
+    "next": "다음",
+    "goToTop": "맨 위로 이동",
+    "formValidation": {
+      "required": "이 항목은 필수입니다",
+      "invalidEmail": "유효한 이메일 주소를 입력하세요",
+      "invalidFormat": "올바른 형식으로 입력하세요",
+      "tooShort": "{min}자 이상 입력하세요",
+      "tooLong": "{max}자 이하로 입력하세요",
+      "passwordMismatch": "비밀번호가 일치하지 않습니다"
+    },
+    "upload": {
+      "dropzone": "파일을 여기로 드래그＆드롭",
+      "browse": "또는 탭하여 선택",
+      "uploading": "업로드 중...",
+      "uploaded": "업로드 완료",
+      "error": "업로드 실패",
+      "remove": "파일 삭제"
+    }
+  },
+  "toast": {
+    "success": "성공",
+    "error": "오류",
+    "warning": "경고",
+    "info": "정보",
+    "dismiss": "닫기"
+  },
+  "navigation": {
+    "home": "홈",
+    "eligibility": "자격 확인",
+    "documents": "서류",
+    "mypage": "마이페이지",
+    "settings": "설정",
+    "language": "언어",
+    "login": "로그인",
+    "register": "회원가입",
+    "logout": "로그아웃",
+    "menu": "메뉴",
+    "closeMenu": "메뉴 닫기",
+    "faq": "자주 묻는 질문",
+    "requirements": "수급 자격",
+    "terms": "이용약관",
+    "privacy": "개인정보처리방침",
+    "contact": "문의하기"
+  },
+  "terms": {
+    "title": "이용약관",
+    "section1": {
+      "title": "제1조 (적용)",
+      "content": "본 이용약관은 서비스의 제공 및 이용과 관련된 조건과 사항을 규정합니다."
+    },
+    "section2": {
+      "title": "제2조 (서비스 내용)",
+      "content": "본 서비스는 일시금 지급을 신청하고자 하는 외국인들을 지원하는 정보 서비스입니다."
+    },
+    "section3": {
+      "title": "제3조 (면책)",
+      "content": "본 서비스를 통해 제공되는 정보는 일본 연금서비스의 공식 정보를 기반으로 하지만, 최종 결정은 연금서비스에서 이루어집니다."
+    },
+    "section4": {
+      "title": "제4조 (저작권)",
+      "content": "본 서비스에 게시된 정보의 저작권은 본 서비스에 귀속됩니다."
+    }
+  },
+  "privacy": {
+    "title": "개인정보처리방침",
+    "section1": {
+      "title": "1. 개인정보의 수집",
+      "content": "본 서비스는 서비스를 제공하기 위해 필요한 범위 내에서 개인정보를 수집할 수 있습니다."
+    },
+    "section2": {
+      "title": "2. 개인정보의 이용",
+      "content": "수집된 개인정보는 서비스를 제공하고 사용자 지원을 위한 목적으로만 사용됩니다."
+    },
+    "section3": {
+      "title": "3. 제3자에 대한 제공",
+      "content": "법률에서 요구하는 경우를 제외하고 개인정보는 제3자에게 제공되지 않습니다."
+    },
+    "section4": {
+      "title": "4. 보안 조치",
+      "content": "우리는 개인정보를 적절하게 관리하고 유출 등을 방지하기 위해 노력합니다."
+    },
+    "section5": {
+      "title": "5. 문의",
+      "content": "개인정보에 관한 질문이 있으시면 문의하기 페이지에서 저희에게 연락 주세요."
+    }
+  },
+  "contact": {
+    "title": "문의하기",
+    "description": "일시금에 관한 질문이 있으시면 다음 방법 중 하나로 저희에게 연락 주세요.",
+    "email": {
+      "label": "이메일 주소",
+      "value": "support@nenkinback.com"
+    },
+    "phone": {
+      "label": "전화번호",
+      "value": "03-1234-5678",
+      "hours": "영업시간: 평일 9:00-18:00"
+    },
+    "address": {
+      "label": "주소",
+      "value": "도쿄도 신주쿠구 니시신주쿠 1-1-1\n신주쿠 빌딩 10층"
+    },
+    "note": "* 일본 연금서비스에 관한 질문이 있으시면 해당 지역 연금사무소 또는 일본 연금서비스 본部に 직접 문의해 주세요."
+  },
+  "loading": {
+    "loading": "로딩 중...",
+    "processing": "처리 중...",
+    "pleaseWait": "잠시만 기다려주세요",
+    "error": "오류 발생",
+    "retry": "재시도",
+    "retryLabel": "재시도"
+  }
+}

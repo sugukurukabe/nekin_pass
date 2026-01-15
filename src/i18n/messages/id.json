@@ -1,0 +1,603 @@
+{
+  "common": {
+    "appName": "NenkinBack",
+    "tagline": "Dukungan Uang Keluar",
+    "continue": "Lanjutkan",
+    "back": "Kembali",
+    "next": "Selanjutnya",
+    "submit": "Kirim",
+    "cancel": "Batal",
+    "close": "Tutup",
+    "download": "Unduh",
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan",
+    "yes": "Ya",
+    "no": "Tidak"
+  },
+  "header": {
+    "official": "Resmi dari Lembaga Pension",
+    "requirements": "Persyaratan Penerimaan",
+    "documents": "Dokumen yang Diperlukan",
+    "faq": "Pertanyaan Umum"
+  },
+  "requirements": {
+    "title": "Persyaratan Penerimaan",
+    "eligible": {
+      "title": "Siapa yang Dapat Menerima",
+      "items": [
+        "Mereka yang tidak memiliki kewarganegaraan Jepang",
+        "Mereka dengan periode pendaftaran pensiun 6 bulan atau lebih tetapi kurang dari 120 bulan",
+        "Mereka yang tidak pernah menerima pensiun disabilitas",
+        "Mereka yang meninggalkan Jepang dalam waktu 2 tahun"
+      ]
+    },
+    "notEligible": {
+      "title": "Siapa yang Tidak Dapat Menerima",
+      "items": [
+        "Mereka yang memiliki kewarganegaraan Jepang",
+        "Mereka dengan periode pendaftaran pensiun kurang dari 6 bulan",
+        "Mereka yang telah menerima pensiun disabilitas",
+        "Mereka yang meninggalkan Jepang lebih dari 2 tahun lalu"
+      ]
+    },
+    "documents": {
+      "title": "Dokumen yang Diperlukan",
+      "items": [
+        "Formulir Permintaan Lump-sum",
+        "Salinan Paspor",
+        "Sertifikat Penghapusan catatan kependudukan",
+        "Informasi Rekening Bank",
+        "Slip Potongan Gaji (Opsional)"
+      ]
+    },
+    "note": "* Silakan hubungi Layanan Pensiun Jepang untuk detailnya"
+  },
+  "faq": {
+  "faq": {
+    "title": "Pertanyaan yang Sering Diajukan",
+    "searchPlaceholder": "Cari",
+    "items": {
+      "what": {
+        "question": "Apa itu Pembayaran Lump-sum?",
+        "answer": "Ini adalah program yang memungkinkan warga negara asing yang terdaftar dalam sistem pensiun Jepang untuk menerima pengembalian lump-sum saat meninggalkan Jepang, berdasarkan masa berlaku."
+      },
+      "deadline": {
+        "question": "Berapa batas waktu pengajuan?",
+        "answer": "Pengajuan harus dilakukan dalam waktu 2 tahun setelah meninggalkan Jepang. Silakan ajukan secepat mungkin."
+      },
+      "amount": {
+        "question": "Berapa banyak yang bisa saya terima?",
+        "answer": "Jumlah bervariasi tergantung pada masa berlaku dan jenis pensiun. Sekitar 80.000 yen untuk 6 bulan, 300.000 yen untuk 1,5 tahun, dan sekitar 800.000 yen untuk 5 tahun."
+      },
+      "documents": {
+        "question": "Dokumen apa yang diperlukan?",
+        "answer": "Formulir Permintaan Lump-sum, paspor, kartu tinggal atau buku pensiun diperlukan. Silakan periksa halaman Dokumen untuk detailnya."
+      },
+      "where": {
+        "question": "Di mana saya mengajukan?",
+        "answer": "Ajukan melalui surat ke kantor pensiun yang memiliki yurisdiksi atas area Anda atau ke kantor pusat/cabang Layanan Pensiun Jepang."
+      },
+      "language": {
+        "question": "Bisakah saya mengajukan jika saya tidak bisa berbicara Jepang?",
+        "answer": "Ya, formulir aplikasi tersedia dalam 14 bahasa. Layanan kami juga mendukung 14 bahasa."
+      },
+      "bank": {
+        "question": "Saya tidak memiliki rekening bank Jepang",
+        "answer": "Transfer ke rekening bank asing juga dimungkinkan. Namun, biaya mungkin berlaku. Rekening Japan Post Bank mungkin tidak mendukung transfer internasional."
+      },
+      "twice": {
+        "question": "Bisakah saya mengajukan dua kali?",
+        "answer": "Pengembalian lump-sum hanya dapat diajukan sekali seumur hidup. Bahkan jika Anda kembali ke Jepang dan terdaftar dalam pensiun lagi, Anda tidak memenuhi syarat."
+      },
+      "status": {
+        "question": "Saya ingin memeriksa status aplikasi saya",
+        "answer": "Anda dapat memeriksa status dengan menghubungi Layanan Pensiun Jepang. Anda juga dapat memeriksa kemajuan dari Halaman Saya."
+      },
+      "timeline": {
+        "question": "Berapa lama sampai saya menerima pembayaran?",
+        "answer": "Peninjauan memakan waktu sekitar 4 bulan setelah aplikasi. Pembayaran akan dilakukan ke rekening yang ditentukan setelah peninjauan selesai."
+      }
+    }
+  },
+  "landing": {
+    "hero": {
+      "title": "Dukungan Pengajuan Uang Keluar",
+      "subtitle": "Lump-sum Withdrawal Payment Support",
+      "description": "Uang keluar adalah program pemerintah yang memungkinkan orang asing yang pernah bekerja di Jepang mendapatkan kembali sebagian uang pensiun yang telah dibayarkan",
+      "cta": "Periksa Kelayakan (Gratis)",
+      "ctaNote": "Sekitar 2 menit, tidak perlu mendaftar"
+    },
+    "warning": {
+      "title": "Apakah Anda Tahu?",
+      "description": "Banyak orang asing telah kembali ke negara asal tanpa mengajukan klaim. Jangan biarkan hak Anda begitu saja."
+    },
+    "stats": {
+      "totalCases": "Total Keputusan Pembayaran",
+      "totalCasesPeriod": "10 Tahun Terakhir",
+      "foreignResidents": "Warga Negara Asing Tinggal",
+      "foreignResidentsYear": "2024",
+      "unclaimedRate": "Perkiraan Tingkat Belum Diklaim"
+    },
+    "performance": {
+      "title": "Kinerja Dukungan NenkinBack",
+      "applications": "Dukungan Pengajuan",
+      "totalAmount": "Total Dukungan Penerimaan",
+      "languages": "Dukungan Bahasa",
+      "approvalRate": "Tingkat Persetujuan",
+      "satisfaction": "Kepuasan"
+    },
+    "journey": {
+      "title": "Situasi Anda Seperti Apa?",
+      "subtitle": "Ketuk untuk Memilih",
+      "intern": {
+        "title": "Selesai Magang dan Pulang",
+        "subtitle": "Technical Intern Training"
+      },
+      "ssw": {
+        "title": "Bekerja dengan Keterampilan Spesifik",
+        "subtitle": "Specified Skilled Worker"
+      },
+      "left": {
+        "title": "Sudah Pergi dari Jepang",
+        "subtitle": "Already left Japan"
+      },
+      "longterm": {
+        "title": "Bayar 5+ tahun, belum diklaim",
+        "subtitle": "Paid 5+ years, not claimed"
+      }
+    },
+    "thanks": {
+      "title": "Terima Kasih telah Bekerja di Jepang",
+      "description": "Kontribusi Anda mendukung masyarakat Jepang. Sekarang giliran kami untuk membalasnya. Dapatkan kembali hak Anda."
+    },
+    "testimonials": {
+      "title": "Umpan Balik Pengguna"
+    },
+    "links": {
+      "title": "Tautan Informasi Resmi",
+      "nenkin": "Lembaga Pension Jepang - Sistem Uang Keluar",
+      "forms": "Unduh Formulir (14 Bahasa)",
+      "office": "Temukan Kantor Pension"
+    }
+  },
+  "eligibility": {
+    "title": "Periksa Kelayakan",
+    "stepIndicator": "Langkah {current} dari {total}",
+    "back": "Kembali",
+    "next": "Selanjutnya",
+    "checkResult": "Lihat Hasil",
+    "pleaseSelect": "Silakan pilih opsi",
+    "options": {
+      "yes": "Ya",
+      "no": "Tidak",
+      "unknown": "Saya tidak tahu",
+      "yesDesc": "Ya",
+      "noDesc": "Tidak"
+    },
+    "steps": {
+      "personal": {
+        "title": "Informasi Dasar",
+        "description": "Silakan beri tahu informasi dasar Anda"
+      },
+      "residence": {
+        "title": "Informasi Tinggal",
+        "description": "Silakan beri tahu status tinggal dan durasi tinggal Anda di Jepang"
+      },
+      "employment": {
+        "title": "Pekerjaan & Pensiun",
+        "description": "Silakan beri tahu tentang pekerjaan dan status keanggotaan pensiun Anda"
+      },
+      "departure": {
+        "title": "Informasi Keberangkatan",
+        "description": "Silakan beri tahu tentang keberangkatan Anda dari Jepang"
+      },
+      "pensionHistory": {
+        "title": "Riwayat Pensiun",
+        "description": "Apakah Anda pernah menerima manfaat pensiun?"
+      },
+      "bank": {
+        "title": "Rekening Bank",
+        "description": "Silakan beri tahu tentang rekening bank Anda untuk pembayaran"
+      }
+    },
+    "field": {
+      "name": "Nama (Huruf Latin)",
+      "namePlaceholder": "Contoh: BUDI SANTOSO",
+      "nameKana": "Nama (Katakana)",
+      "nameKanaPlaceholder": "例: タナカ ハナコ",
+      "birthDate": "Tanggal Lahir",
+      "nationality": "Kewarganegaraan",
+      "passportNumber": "Nomor Paspor",
+      "passportNumberPlaceholder": "Contoh: AB1234567",
+      "residenceStatus": "Status Tinggal",
+      "residencePeriod": "Durasi Tinggal di Jepang",
+      "hasBlueCard": "Apakah Anda memiliki kartu My Number biru?",
+      "pensionType": "Jenis Pensiun yang Anda Ikuti",
+      "employmentStatus": "Jenis Pekerjaan",
+      "employerName": "Nama Perusahaan",
+      "employerNamePlaceholder": "Contoh: PT ABC",
+      "lastWorkDate": "Tanggal Kerja Terakhir",
+      "departureStatus": "Status Keberangkatan",
+      "departureDate": "Tanggal Keberangkatan",
+      "reEntryPermit": "Apakah Anda memiliki izin masuk kembali?",
+      "intendToReturn": "Apakah Anda berencana masuk kembali ke Jepang di masa depan?",
+      "receivedPension": "Apakah Anda pernah menerima manfaat pensiun?",
+      "pensionTypeReceived": "Jenis Pensiun Diterima",
+      "pensionTypeReceivedPlaceholder": "Contoh: Pensiun Disabilitas, Pensiun Hari Tua",
+      "hasJapaneseBank": "Apakah Anda memiliki rekening bank Jepang?",
+      "accountType": "Jenis Rekening",
+      "bankName": "Nama Bank",
+      "bankNamePlaceholder": "Contoh: Mitsubishi UFJ Bank",
+      "branchName": "Nama Cabang",
+      "branchNamePlaceholder": "Contoh: Cabang Shinjuku",
+      "accountNumber": "Nomor Rekening (7 digit)",
+      "accountNumberPlaceholder": "Contoh: 1234567",
+      "accountHolder": "Nama Pemilik Rekening",
+      "accountHolderPlaceholder": "Contoh: BUDI SANTOSO"
+    },
+    "accountType": {
+      "savings": "Tabungan Biasa",
+      "current": "Giro",
+      "ordinary": "Rekening Biasa",
+      "unknown": "Saya tidak tahu",
+      "yesDesc": "Ya",
+      "noDesc": "Tidak"
+    },
+    "residenceStatus": {
+      "skill_specified": "Keterampilan Spesifik",
+      "technical_intern": "Magang Keterampilan",
+      "student": "Mahasiswa",
+      "work_planning": "Working Holiday",
+      "engineer": "Insinyur / Pengetahuan Manusiawi / Layanan Internasional",
+      "highly_skilled": "Profesional Tingkat Tinggi",
+      "business_manager": "Manajer Bisnis",
+      "other": "Lainnya"
+    },
+    "residencePeriod": {
+      "lessThan6": "Kurang dari 6 bulan",
+      "6to12": "6 bulan hingga 1 tahun",
+      "12to24": "1 hingga 2 tahun",
+      "24to36": "2 hingga 3 tahun",
+      "36to60": "3 hingga 5 tahun",
+      "over60": "Lebih dari 5 tahun"
+    },
+    "hasBlueCard": {
+      "yesDesc": "Saya memiliki kartu biru (dengan chip IC di bagian belakang)",
+      "noDesc": "Ini adalah kartu oranye atau hijau biasa"
+    },
+    "pensionType": {
+      "kokumin": "Hanya Pensiun Nasional",
+      "kyosai": "Hanya Pensiun Tunjangan",
+      "both": "Pensiun Nasional dan Tunjangan Keduanya"
+    },
+    "employmentStatus": {
+      "employee": "Karyawan Perusahaan",
+      "self_employed": "Wirausaha / Freelance",
+      "unemployed": "Menganggur"
+    },
+    "departureStatus": {
+      "already_left": "Sudah Pergi dari Jepang",
+      "already_left_desc": "Saya sudah berangkat dari Jepang",
+      "will_leave": "Rencana Pergi",
+      "will_leave_desc": "Masih tinggal di Jepang, berencana pergi segera",
+      "staying": "Tinggal di Jepang (tidak berencana pergi)",
+      "staying_desc": "Berencana terus tinggal di Jepang"
+    },
+    "receivedPension": {
+      "yesDesc": "Saya pernah menerima pensiun disabilitas atau janda/duda",
+      "noDesc": "Saya tidak pernah menerima pensiun"
+    },
+    "hasJapaneseBank": {
+      "yesDesc": "Saya memiliki rekening bank di Jepang atas nama saya",
+      "noDesc": "Saya tidak memiliki rekening Jepang (ingin transfer ke negara asal)"
+    },
+    "helpTip": {
+      "name": "Silakan tulis nama Anda seperti yang tertera di paspor",
+      "accountNumber": "Nomor rekening 7 digit. Simpan lama tidak diperlukan",
+      "accountHolder": "Silakan tulis dalam huruf Latin. Diperlukan untuk transfer internasional",
+      "departure": "Departure from Japan must be within 2 years for eligibility. Apply as soon as possible.",
+      "personal": "Enter your name as it appears on your passport"
+    },
+    "warnings": {
+      "title": "Harap Diperhatikan"
+    },
+    "bank": {
+      "requirementsTitle": "Persyaratan Rekening Bank",
+      "requirement1": "Rekening harus atas nama Anda",
+      "requirement2": "Silakan periksa dengan bank Anda tentang transfer internasional",
+      "requirement3": "Rekening Kantor Pos Jepang mungkin tidak mendukung transfer internasional",
+      "foreignTransferWarning": "Jika Anda tidak memiliki rekening bank Jepang, prosedur transfer internasional diperlukan dan biaya mungkin berlaku"
+    },
+    "questions": {
+      "nationality": {
+        "question": "Apakah Anda memiliki kewarganegaraan Jepang?",
+        "description": "Uang keluar untuk warga negara asing yang pernah tinggal di Jepang",
+        "yesDesc": "Saya memiliki kewarganegaraan Jepang",
+        "noDesc": "Saya tidak memiliki kewarganegaraan Jepang",
+        "fail": "Warga negara Jepang tidak memenuhi syarat untuk uang keluar"
+      },
+      "months": {
+        "question": "Berapa lama Anda terdaftar di pensiun Jepang?",
+        "description": "Silakan pilih periode pendaftaran",
+        "options": {
+          "lessThan6": "Kurang dari 6 bulan",
+          "6to60": "6 bulan hingga 5 tahun",
+          "60to120": "5 hingga 10 tahun",
+          "over120": "Lebih dari 10 tahun"
+        },
+        "failLess": "Kurang dari 6 bulan tidak memenuhi syarat",
+        "failMore": "Lebih dari 10 tahun memenuhi syarat untuk pensiun hari tua"
+      },
+      "disability": {
+        "question": "Apakah Anda pernah menerima pensiun disabilitas?",
+        "description": "Pensiun disabilitas untuk penyakit atau cedera",
+        "yesDesc": "Ya, saya pernah",
+        "noDesc": "Tidak, belum pernah",
+        "fail": "Mereka yang pernah menerima pensiun disabilitas tidak memenuhi syarat"
+      },
+      "residence": {
+        "question": "Apa situasi Anda saat ini?",
+        "description": "",
+        "options": {
+          "leaving": "Tinggal di Jepang (rencana pergi)",
+          "leavingDesc": "Masih tinggal di Jepang, rencana pulang ke negara asal",
+          "staying": "Tinggal di Jepang (tidak rencana pergi)",
+          "stayingDesc": "Berencana terus tinggal di Jepang",
+          "left": "Sudah Pergi dari Jepang",
+          "leftDesc": "Sudah berangkat dari Jepang"
+        },
+        "fail": "Anda tidak dapat mengajukan saat tinggal di Jepang"
+      },
+      "departureDate": {
+        "question": "Kapan Anda meninggalkan Jepang?",
+        "description": "Silakan pilih tanggal keberangkatan"
+      },
+      "deadline": {
+        "question": "Apakah dalam 2 tahun sejak Anda meninggalkan Jepang?",
+        "fail": "Hak berakhir 2 tahun setelah meninggalkan Jepang"
+      }
+    },
+    "pensionHistory": {
+      "warning": "Jika Anda pernah menerima manfaat pensiun sebelumnya, Anda mungkin tidak memenuhi syarat atau jumlah mungkin dibatasi"
+    },
+    "result": {
+      "eligible": {
+        "title": "Anda Mungkin Memenuhi Syarat!",
+        "description": "Anda dapat menerima uang keluar jika memenuhi kondisi ini",
+        "estimatedAmount": "Perkiraan Jumlah",
+        "amountNote": "Berdasarkan {months} bulan pendaftaran",
+        "cta": "Daftar untuk Lanjutkan",
+        "nextSteps": "Langkah Selanjutnya"
+      },
+      "notEligible": {
+        "title": "Saat Ini Tidak Memenuhi Syarat",
+        "tip": "Hubungi Lembaga Pensiun Jepang untuk informasi lebih lanjut",
+        "consultLink": "Konsultasi Kantor Pensiun",
+        "retry": "Mulai Ulang"
+      }
+    },
+    "disclaimer": "* Ini hanya perkiraan. Penentuan akhir dilakukan oleh Lembaga Pensiun Jepang"
+  },
+  "register": {
+    "title": "Daftar",
+    "selectMethod": "Pilih cara masuk",
+    "selectMethodDesc": "Buat akun untuk melanjutkan aplikasi",
+    "google": "Lanjutkan dengan Google",
+    "or": "atau",
+    "emailRegister": "Daftar dengan email",
+    "emailFormTitle": "Daftar dengan email",
+    "name": "Nama Anda (huruf Latin)",
+    "namePlaceholder": "Contoh: BUDI SANTOSO",
+    "email": "Alamat email",
+    "confirmEmail": "Konfirmasi alamat email",
+    "emailPlaceholder": "contoh@email.com",
+    "privacyNote": "Dengan mendaftar, Anda menyetujui kebijakan privasi kami",
+    "submit": "Daftar dan Lanjutkan",
+    "later1": "Lewati sekarang dan",
+    "later2": "siapkan dokumen",
+    "laterNote": "Mendaftarkan memungkinkan Anda melacak kemajuan aplikasi",
+    "successTitle": "Pendaftaran Berhasil!",
+    "successSubtitle": "Anda dapat melanjutkan aplikasi kapan saja",
+    "yourAmount": "Perkiraan Jumlah Anda",
+    "amountNote": "Berdasarkan {months} bulan pendaftaran",
+    "nextSteps": "Langkah Selanjutnya",
+    "step1Title": "Siapkan Dokumen",
+    "step1Desc": "Unggah atau kirim dokumen yang diperlukan",
+    "step2Title": "Kirim Aplikasi",
+    "step2Desc": "Kirim aplikasi Anda ke Lembaga Pensiun Jepang",
+    "step3Title": "Terima Pembayaran",
+    "step3Desc": "Sekitar 4 bulan kemudian, uang akan disetor",
+    "goToDocuments": "Siapkan Dokumen"
+  },
+  "documents": {
+    "title": "Siapkan Dokumen",
+    "estimatedAmount": "Perkiraan Jumlah",
+    "deadline": "Ajukan dalam",
+    "deadlineWarning": "Anda harus mengajukan dalam 2 tahun sejak meninggalkan Jepang",
+    "progress": "Kemajuan",
+    "items": "item selesai",
+    "allComplete": "Semua dokumen yang diperlukan sudah siap!",
+    "required": "Wajib",
+    "optional": "Opsional",
+    "upload": "Unggah",
+    "uploaded": "Diunggah",
+    "mailing": {
+      "title": "Layanan Pengiriman",
+      "description": "Kami akan mencetak dan mengirim untuk Anda",
+      "price": "¥3.000",
+      "cta": "Minta"
+    },
+    "submitApplication": "Lengkapi Aplikasi",
+    "helpLink": "FAQ"
+  },
+  "mypage": {
+    "title": "Halaman Saya",
+    "status": "Status",
+    "statusComplete": "Dokumen Siap",
+    "statusMailed": "Terkirim - Dalam Peninjauan",
+    "statusReviewing": "Dalam Peninjauan",
+    "statusApproved": "Disetujui",
+    "statusPaid": "Dibayar",
+    "estimatedAmount": "Perkiraan Jumlah",
+    "expectedPayment": "Pembayaran Diharapkan",
+    "daysLater": "Sekitar {days} hari",
+    "nextAction": "Tindakan Berikutnya",
+    "actionMail": "Silakan kirim dokumen Anda",
+    "actionWait": "Silakan tunggu peninjauan (sekitar 4 bulan)",
+    "reportMailed": "Laporkan Terkirim",
+    "todoList": "Daftar Todo",
+    "documents": "Dokumen Unduhan",
+    "countdownTitle": "Sampai Pembayaran",
+    "countdownDays": "hari",
+    "pensionOffice": "Kantor Pensiun",
+    "share": "Bagikan",
+    "mailingService": "Layanan Pengiriman",
+    "mailingPrice": "¥3.000",
+    "mailedModal": {
+      "title": "Laporkan Pengiriman Selesai",
+      "description": "Jika Anda telah mengirim dokumen ke Lembaga Pensiun Jepang, harap laporkan penyelesaian.",
+      "mailedDate": "Tanggal Dikirim",
+      "warning": "* Dokumen tidak akan ditinjau sampai diterima oleh Lembaga Pensiun Jepang.",
+      "submit": "Laporkan pengiriman selesai"
+    },
+    "generateModal": {
+      "title": "Unduh Aplikasi",
+      "description": "Unduh aplikasi dan isi informasi yang diperlukan.",
+      "hint": "💡 Tips",
+      "hintText": "Anda dapat menghindari kesalahan dengan mengisi sesuai contoh.",
+      "download": "Unduh"
+    },
+    "statusLabels": {
+      "ready": "Siap",
+      "pending": "Menunggu"
+    }
+  },
+  "accessibility": {
+    "skipToMain": "Lewati ke konten utama",
+    "loading": "Memuat",
+    "loaded": "Selesai dimuat",
+    "error": "Kesalahan",
+    "success": "Berhasil",
+    "warning": "Peringatan",
+    "info": "Informasi",
+    "required": "Wajib",
+    "optional": "Opsional",
+    "expanded": "Diperluas",
+    "collapsed": "Ditutup",
+    "menu": "Menu",
+    "closeMenu": "Tutup menu",
+    "openMenu": "Buka menu",
+    "previous": "Sebelumnya",
+    "next": "Selanjutnya",
+    "goToTop": "Kembali ke atas",
+    "formValidation": {
+      "required": "Kolom ini wajib diisi",
+      "invalidEmail": "Silakan masukkan alamat email yang valid",
+      "invalidFormat": "Silakan masukkan dalam format yang benar",
+      "tooShort": "Silakan masukkan minimal {min} karakter",
+      "tooLong": "Silakan masukkan maksimal {max} karakter",
+      "passwordMismatch": "Kata sandi tidak cocok"
+    },
+    "upload": {
+      "dropzone": "Seret dan lepas file di sini",
+      "browse": "atau ketuk untuk memilih",
+      "uploading": "Mengunggah...",
+      "uploaded": "Unggahan selesai",
+      "error": "Unggahan gagal",
+      "remove": "Hapus file"
+    }
+  },
+  "toast": {
+    "success": "Berhasil",
+    "error": "Kesalahan",
+    "warning": "Peringatan",
+    "info": "Informasi",
+    "dismiss": "Tutup"
+  },
+  "navigation": {
+    "home": "Beranda",
+    "eligibility": "Periksa Kelayakan",
+    "documents": "Dokumen",
+    "mypage": "Halaman Saya",
+    "settings": "Pengaturan",
+    "language": "Bahasa",
+    "login": "Masuk",
+    "register": "Daftar",
+    "logout": "Keluar",
+    "menu": "Menu",
+    "closeMenu": "Tutup menu",
+    "faq": "FAQ",
+    "requirements": "Persyaratan",
+    "terms": "Ketentuan Layanan",
+    "privacy": "Kebijakan Privasi",
+    "contact": "Hubungi Kami"
+  },
+  "terms": {
+    "title": "Ketentuan Layanan",
+    "section1": {
+      "title": "Pasal 1 (Penerapan)",
+      "content": "Ketentuan Layanan ini menetapkan kondisi dan hal-hal mengenai penyediaan dan penggunaan Layanan."
+    },
+    "section2": {
+      "title": "Pasal 2 (Konten Layanan)",
+      "content": "Layanan ini adalah layanan informasi yang mendukung warga negara asing yang ingin mengajukan Lump-sum Withdrawal Payment."
+    },
+    "section3": {
+      "title": "Pasal 3 (Penafian)",
+      "content": "Informasi yang diberikan melalui Layanan ini didasarkan pada informasi resmi dari Layanan Pensiun Jepang, namun keputusan akhir dibuat oleh Layanan Pensiun."
+    },
+    "section4": {
+      "title": "Pasal 4 (Hak Cipta)",
+      "content": "Hak cipta atas informasi yang dipublikasikan di Layanan ini milik Layanan ini."
+    }
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "section1": {
+      "title": "1. Pengumpulan Informasi Pribadi",
+      "content": "Layanan ini dapat mengumpulkan informasi pribadi dalam lingkup yang diperlukan untuk menyediakan Layanan."
+    },
+    "section2": {
+      "title": "2. Penggunaan Informasi Pribadi",
+      "content": "Informasi pribadi yang dikumpulkan hanya digunakan untuk tujuan penyediaan Layanan dan dukungan pengguna."
+    },
+    "section3": {
+      "title": "3. Penyediaan kepada Pihak Ketiga",
+      "content": "Informasi pribadi tidak akan diberikan kepada pihak ketiga kecuali sebagaimana disyaratkan oleh hukum."
+    },
+    "section4": {
+      "title": "4. Langkah Keamanan",
+      "content": "Kami akan mengelola informasi pribadi dengan tepat dan berusaha mencegah kebocoran, dll."
+    },
+    "section5": {
+      "title": "5. Pertanyaan",
+      "content": "Untuk pertanyaan mengenai informasi pribadi, silakan hubungi kami dari halaman Hubungi Kami."
+    }
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "description": "Untuk pertanyaan tentang Lump-sum Withdrawal Payment, silakan hubungi kami melalui metode berikut.",
+    "email": {
+      "label": "Alamat Email",
+      "value": "support@nenkinback.com"
+    },
+    "phone": {
+      "label": "Nomor Telepon",
+      "value": "03-1234-5678",
+      "hours": "Jam Operasional: Senin-Jumat 9:00-18:00"
+    },
+    "address": {
+      "label": "Alamat",
+      "value": "1-1-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo\nGedung Shinjuku Lantai 10"
+    },
+    "note": "* Untuk pertanyaan tentang Layanan Pensiun Jepang, silakan hubungi kantor pensiun setempat atau kantor pusat Layanan Pensiun Jepang."
+  },
+  "loading": {
+    "loading": "Memuat...",
+    "processing": "Memproses...",
+    "pleaseWait": "Silakan tunggu",
+    "error": "Terjadi kesalahan",
+    "retry": "Coba lagi",
+    "retryLabel": "Coba lagi"
+  }
+}
