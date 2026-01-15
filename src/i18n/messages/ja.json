@@ -52,6 +52,7 @@
     },
     "note": "※ 詳細については、日本年金機構にご相談ください"
   },
+  "faq": {
     "title": "よくある質問",
     "searchPlaceholder": "検索する",
     "items": {
@@ -96,4 +97,533 @@
         "answer": "申請後、審査に約4ヶ月かかります。審査完了後、指定口座に振り込まれます。"
       }
     }
-  }
+  },
+  "landing": {
+    "hero": {
+      "title": "脱退一時金の申請をサポート",
+      "subtitle": "Lump-sum Withdrawal Payment Support",
+      "description": "日本で年金を払った外国人の方が帰国時に払ったお金の一部を取り戻せる公的制度です",
+      "cta": "無料で受給資格を確認する",
+      "ctaNote": "約2分・登録不要"
+    },
+    "warning": {
+      "title": "知っていますか？",
+      "description": "毎年多くの外国人が、申請しないまま帰国しています。あなたの権利を、そのままにしないでください。"
+    },
+    "stats": {
+      "totalCases": "累計支給決定数",
+      "totalCasesPeriod": "過去10年",
+      "foreignResidents": "在留外国人数",
+      "foreignResidentsYear": "2024年",
+      "unclaimedRate": "推定未請求率"
+    },
+    "performance": {
+      "title": "NenkinBack サポート実績",
+      "applications": "申請サポート",
+      "totalAmount": "累計受給サポート額",
+      "languages": "言語対応",
+      "approvalRate": "書類承認率",
+      "satisfaction": "満足度"
+    },
+    "journey": {
+      "title": "あなたの状況は？",
+      "subtitle": "該当するものをタップ",
+      "intern": {
+        "title": "技能実習を終えて帰国予定",
+        "subtitle": "Technical Intern Training"
+      },
+      "ssw": {
+        "title": "特定技能で働いている",
+        "subtitle": "Specified Skilled Worker"
+      },
+      "left": {
+        "title": "すでに日本を出国した",
+        "subtitle": "Already left Japan"
+      },
+      "longterm": {
+        "title": "5年以上払って未請求",
+        "subtitle": "Paid 5+ years, not claimed"
+      }
+    },
+    "thanks": {
+      "title": "日本で働いてくれて、ありがとうございます",
+      "description": "あなたの貢献が日本の社会を支えています。今度は私たちがお返しする番です。あなたの権利を、取り戻しましょう。"
+    },
+    "testimonials": {
+      "title": "利用者の声"
+    },
+    "links": {
+      "title": "公式情報リンク",
+      "nenkin": "日本年金機構 - 脱退一時金の制度",
+      "forms": "請求書のダウンロード（14言語）",
+      "office": "年金事務所を探す"
+    }
+  },
+  "eligibility": {
+    "title": "受給資格の確認",
+    "stepIndicator": "{current}/{total}ステップ",
+    "back": "戻る",
+    "next": "次へ",
+    "checkResult": "結果を見る",
+    "pleaseSelect": "いずれかを選択してください",
+    "options": {
+      "yes": "はい",
+      "no": "いいえ",
+      "unknown": "わからない",
+      "yesDesc": "はい",
+      "noDesc": "いいえ"
+    },
+    "steps": {
+      "personal": {
+        "title": "基本情報",
+        "description": "あなたについての基本情報を教えてください"
+      },
+      "residence": {
+        "title": "在留情報",
+        "description": "日本の在留資格と滞在期間について教えてください"
+      },
+      "employment": {
+        "title": "雇用・年金情報",
+        "description": "お仕事と年金加入状況について教えてください"
+      },
+      "departure": {
+        "title": "出国情報",
+        "description": "出国予定または出国済みについて教えてください"
+      },
+      "pensionHistory": {
+        "title": "年金 受給歴",
+        "description": "過去に年金を受けたことがありますか？"
+      },
+      "bank": {
+        "title": "銀行口座",
+        "description": "受取口座の情報を教えてください"
+      }
+    },
+    "field": {
+      "name": "お名前（ローマ字）",
+      "namePlaceholder": "例: TANAKA HANAKO",
+      "nameKana": "お名前（フリガナ）",
+      "nameKanaPlaceholder": "例: タナカ ハナコ",
+      "birthDate": "生年月日",
+      "nationality": "国籍",
+      "passportNumber": "パスポート番号",
+      "passportNumberPlaceholder": "例: AB1234567",
+      "residenceStatus": "在留資格",
+      "residencePeriod": "日本滞在期間",
+      "hasBlueCard": "青色マイナンバーカードを持っていますか？",
+      "pensionType": "加入していた年金の種類",
+      "employmentStatus": "勤務形態",
+      "employerName": "勤務先会社名",
+      "employerNamePlaceholder": "例: ABC株式会社",
+      "lastWorkDate": "最後に働いた日",
+      "departureStatus": "出国状況",
+      "departureDate": "出国日",
+      "reEntryPermit": "再入国許可書はありますか？",
+      "intendToReturn": "将来、日本に再入国する予定はありますか？",
+      "receivedPension": "過去に年金を受けたことはありますか？",
+      "pensionTypeReceived": "受けた年金の種類",
+      "pensionTypeReceivedPlaceholder": "例: 障害年金 老齢年金",
+      "hasJapaneseBank": "日本の銀行口座を持っていますか？",
+      "accountType": "口座種類",
+      "bankName": "銀行名",
+      "bankNamePlaceholder": "例: 三菱UFJ銀行",
+      "branchName": "支行名",
+      "branchNamePlaceholder": "例: 新宿支店",
+      "accountNumber": "口座番号（7桁）",
+      "accountNumberPlaceholder": "例: 1234567",
+      "accountHolder": "口座名義人",
+      "accountHolderPlaceholder": "例: TANAKA HANAKO"
+    },
+    "accountType": {
+      "savings": "普通預金",
+      "current": "当座預金",
+      "ordinary": "通常預金",
+      "unknown": "わからない"
+    },
+    "residenceStatus": {
+      "skill_specified": "特定技能",
+      "technical_intern": "技能実習",
+      "student": "留学生",
+      "work_planning": "ワーキング Holiday",
+      "engineer": "技術・人文知識・国際業務",
+      "highly_skilled": "高度専門職",
+      "business_manager": "経営・管理",
+      "other": "その他"
+    },
+    "residencePeriod": {
+      "lessThan6": "6ヶ月未満",
+      "6to12": "6ヶ月以上〜1年以下",
+      "12to24": "1年超〜2年以下",
+      "24to36": "2年超〜3年以下",
+      "36to60": "3年超〜5年以下",
+      "over60": "5年超"
+    },
+    "hasBlueCard": {
+      "yesDesc": "青色（裏面にICチップ搭載）のカードを持っています",
+      "noDesc": "通常のオレンジ色または緑のカードです"
+    },
+    "pensionType": {
+      "kokumin": "国民年金のみ",
+      "kyosai": "、共済年金のみ",
+      "both": "国民年金と共済年金の両方"
+    },
+    "employmentStatus": {
+      "employee": "会社員・従業員",
+      "self_employed": "自営業・フリーランス",
+      "unemployed": "無職"
+    },
+    "departureStatus": {
+      "already_left": "すでに帰国した",
+      "already_left_desc": "日本から出国済みです",
+      "will_leave": "帰国予定",
+      "will_leave_desc": "まだ日本に住んでいて、近日中に帰国予定",
+      "staying": "日本に滞在中（帰国予定なし）",
+      "staying_desc": "これからも日本に住む予定"
+    },
+    "receivedPension": {
+      "yesDesc": "障害年金や遺族年金を受けたことがある",
+      "noDesc": "受けたことがない"
+    },
+    "hasJapaneseBank": {
+      "yesDesc": "日本の銀行に振込可能な口座がある（自分の名義）",
+      "noDesc": "日本の口座がない（母国の口座に振込希望）"
+    },
+    "helpTip": {
+      "name": "ローマ字はパスポートと同じ表記でご記入ください",
+      "accountNumber": "講座番号は7桁です。旧通帳記号は入力不要です",
+      "accountHolder": "ローマ字で入力してください。外国送金の際に必要です",
+      "departure": "出国から2年を超えると申請できません。早めの手続きをお勧めします",
+      "personal": "パスポートと同じ表記で入力してください"
+    },
+    "warnings": {
+      "title": "ご確認ください"
+    },
+    "bank": {
+      "requirementsTitle": "銀行口座の要件",
+      "requirement1": "本人名義の口座が必要です",
+      "requirement2": "外国送金の可否については、事前に銀行にご確認ください",
+      "requirement3": "ゆうちょ銀行の口座は、国際送金に対応していない場合があります",
+      "foreignTransferWarning": "日本の銀行口座がない場合、外国送金の手続きが必要となり、手数料がかかることがあります"
+    },
+    "questions": {
+      "nationality": {
+        "question": "あなたは日本国籍を持っていますか？",
+        "description": "脱退一時金は、日本に在住したことがある外国人の方が対象です",
+        "yesDesc": "日本国籍を持っています",
+        "noDesc": "日本国籍は持っていません（外国籍です）",
+        "fail": "日本国籍の方は脱退一時金の対象外です"
+      },
+      "months": {
+        "question": "日本の年金に加入していましたか？",
+        "description": "加入していた期間を選択してください",
+        "options": {
+          "lessThan6": "6ヶ月未満",
+          "6to60": "6ヶ月以上〜5年以下",
+          "60to120": "5年超〜10年以下",
+          "over120": "10年超"
+        },
+        "failLess": "6ヶ月未満は対象外です",
+        "failMore": "10年以上加入の方は、老齢年金を受け取れます"
+      },
+      "disability": {
+        "question": "今までに、障害年金を受けたことはありますか？",
+        "description": "障害年金は、病気やけがで作った年金です",
+        "yesDesc": "受けたことがある",
+        "noDesc": "受けたことがない",
+        "fail": "障害年金を受けたことがある方は脱退一時金を受け取れません"
+      },
+      "residence": {
+        "question": "現在の状況を教えてください",
+        "description": "",
+        "options": {
+          "leaving": "日本に住んでいる（帰国予定あり）",
+          "leavingDesc": "まだ日本に住んでいて、これから帰国予定",
+          "staying": "日本に住んでいる（帰国予定なし）",
+          "stayingDesc": "これからも日本に住む予定",
+          "left": "すでに帰国した",
+          "leftDesc": "日本から出国済み"
+        },
+        "fail": "帰国予定がない間は申請できません"
+      },
+      "departureDate": {
+        "question": "日本を出国したのはいつですか？",
+        "description": "出国した日を選択してください"
+      },
+      "deadline": {
+        "question": "出国から2年以内ですか？",
+        "fail": "出国から2年を超えると権利が消失します"
+      }
+    },
+    "result": {
+      "eligible": {
+        "title": "もらえる可能性があります！",
+        "description": "以下の条件に当てはまれば、脱退一時金を受け取れます",
+        "estimatedAmount": "予想受取額",
+        "amountNote": "{months}ヶ月加入の場合の目安",
+        "cta": "登録して続ける",
+        "nextSteps": "次のステップ"
+      },
+      "notEligible": {
+        "title": "現在は対象外です",
+        "tip": "日本年金機構に問い合わせると、詳しい情報がわかります",
+        "consultLink": "年金事務所に相談する",
+        "retry": "最初から"
+      }
+    },
+    "pensionHistory": {
+      "warning": "過去に年金を受けたことがある場合、受け取れない、または金額が制限される可能性があります"
+    },
+    "disclaimer": "※この結果はあくまで目安です。正式な判定は年金機構が行います"
+  },
+  "register": {
+    "title": "登録",
+    "selectMethod": "ログイン方法を選んでください",
+    "selectMethodDesc": "アカウントを作成して，申請を続けましょう",
+    "google": "Googleで続ける",
+    "or": "または",
+    "emailRegister": "メールアドレスで登録",
+    "emailFormTitle": "メールアドレスで登録",
+    "name": "お名前（ローマ字）",
+    "namePlaceholder": "例：TARO YAMADA",
+    "email": "メールアドレス",
+    "confirmEmail": "メールアドレス（確認用）",
+    "emailPlaceholder": "例：example@email.com",
+    "privacyNote": "プライバシーポリシーに同意いただいたものとして取り扱います",
+    "submit": "登録して続ける",
+    "later1": "今は登録せずに",
+    "later2": "書類を準備する",
+    "laterNote": "登録すると申請の進捗を追跡できます",
+    "successTitle": "登録完了！",
+    "successSubtitle": "いつでも申請を進められます",
+    "yourAmount": "あなたの予想受取額",
+    "amountNote": "{months}ヶ月加入の場合の目安",
+    "nextSteps": "次のステップ",
+    "step1Title": "書類を準備する",
+    "step1Desc": "必要な書類をアップロードまたは郵送",
+    "step2Title": "申請書を郵送する",
+    "step2Desc": "書類が揃ったら，年金機構に郵送",
+    "step3Title": "入金待ち",
+    "step3Desc": "約4ヶ月後，口座に振り込まれます",
+    "goToDocuments": "書類を準備する"
+  },
+  "documents": {
+    "title": "書類を準備",
+    "estimatedAmount": "予想受取額",
+    "deadline": "申請期限まで",
+    "deadlineWarning": "出国から2年以内に申請が必要です",
+    "progress": "準備状況",
+    "items": "点完了",
+    "allComplete": "すべての必須書類が完了しました！",
+    "required": "必須",
+    "optional": "任意",
+    "upload": "アップロード",
+    "uploaded": "アップロード済み",
+    "mailing": {
+      "title": "郵送代行サービス",
+      "description": "印刷・郵送を代行します",
+      "price": "¥3,000",
+      "cta": "依頼"
+    },
+    "submitApplication": "申請を完了する",
+    "helpLink": "よくある質問",
+    "documentItems": {
+      "pensionCertificate": {
+        "title": "年金加入期間証明書",
+        "description": "日本で年金に加入していた期間の証明書"
+      },
+      "passport": {
+        "title": "パスポートコピー",
+        "description": "パスポートの個人情報ページ",
+        "example": "写真のページ"
+      },
+      "residentRecord": {
+        "title": "住民票除票",
+        "description": "日本出国前の最後の居住地の証明書",
+        "example": "市区町村役場で発行"
+      },
+      "bankAccount": {
+        "title": "銀行口座情報",
+        "description": "返金を受け取る口座"
+      },
+      "withholdingSlip": {
+        "title": "源泉徴収票",
+        "description": "離職時に会社から発行",
+        "example": "白い紙"
+      }
+    }
+  },
+  "mypage": {
+    "title": "マイページ",
+    "status": "ステータス",
+    "statusComplete": "書類準備完了",
+    "statusMailed": "郵送完了・審査中",
+    "statusReviewing": "審査中",
+    "statusApproved": "承認済み",
+    "statusPaid": "入金完了",
+    "estimatedAmount": "予想受取額",
+    "expectedPayment": "入金予定",
+    "daysLater": "約{days}日後",
+    "nextAction": "次のアクション",
+    "actionMail": "書類を郵送してください",
+    "actionWait": "審査結果をお待ちください（約4ヶ月）",
+    "reportMailed": "郵送完了を報告",
+    "todoList": "Todoリスト",
+    "documents": "ダウンロード書類",
+    "countdownTitle": "入金予定まで",
+    "countdownDays": "日",
+    "pensionOffice": "年金事務所",
+    "share": "シェアする",
+    "mailingService": "郵送代行サービス",
+    "mailingPrice": "¥3,000",
+    "mailedModal": {
+      "title": "郵送完了報告",
+      "description": "日本年金機構に書類を郵送した場合は、完了報告给我们，让我们知道进度。",
+      "mailedDate": "郵送した日",
+      "warning": "※ 郵送した書類が年金機構に到着するまで、審査は開始されません。",
+      "submit": "郵送完了を報告する"
+    },
+    "generateModal": {
+      "title": "申請書をダウンロード",
+      "description": "申請書をダウンロードして、必要事項を記入してください。",
+      "hint": "💡 ヒント",
+      "hintText": "記入例を見ながら填写すると、間違いを防げます。",
+      "download": "ダウンロード"
+    },
+    "statusLabels": {
+      "ready": "準備完了",
+      "pending": "準備中"
+    }
+  },
+  "accessibility": {
+    "skipToMain": "メインコンテンツにスキップ",
+    "loading": "読み込み中",
+    "loaded": "読み込み完了",
+    "error": "エラー",
+    "success": "成功",
+    "warning": "警告",
+    "required": "必須",
+    "optional": "任意",
+    "expanded": "展開済み",
+    "collapsed": "折りたたみ済み",
+    "menu": "メニュー",
+    "closeMenu": "メニューを閉じる",
+    "openMenu": "メニューを開く",
+    "previous": "前へ",
+    "next": "次へ",
+    "goToTop": "トップに戻る",
+    "formValidation": {
+      "required": "この項目は必須です",
+      "invalidEmail": "正しいメールアドレスを入力してください",
+      "invalidFormat": "正しい形式で入力してください",
+      "tooShort": "{min}文字以上で入力してください",
+      "tooLong": "{max}文字以内で入力してください",
+      "passwordMismatch": "パスワードが一致しません"
+    },
+    "upload": {
+      "dropzone": "ファイルをドラッグ＆ドロップ",
+      "browse": "またはタップして選択",
+      "uploading": "アップロード中...",
+      "uploaded": "アップロード完了",
+      "error": "アップロードに失敗しました",
+      "remove": "ファイルを削除"
+    }
+  },
+  "toast": {
+    "success": "成功",
+    "error": "エラー",
+    "warning": "警告",
+    "info": "情報",
+    "dismiss": "閉じる",
+    "loggedOut": "ログアウトしました"
+  },
+  "navigation": {
+    "home": "ホーム",
+    "eligibility": "資格確認",
+    "documents": "書類",
+    "mypage": "マイページ",
+    "settings": "設定",
+    "language": "言語",
+    "login": "ログイン",
+    "register": "新規登録",
+    "logout": "ログアウト",
+    "menu": "メニュー",
+    "closeMenu": "メニューを閉じる",
+    "faq": "よくある質問",
+    "requirements": "受給要件",
+    "terms": "利用規約",
+    "privacy": "プライバシーポリシー",
+    "contact": "お問い合わせ"
+  },
+  "terms": {
+    "title": "利用規約",
+    "section1": {
+      "title": "第1条（適用）",
+      "content": "本利用規約は、本サービスの提供条件及び利用に関する事項を定めるものです。"
+    },
+    "section2": {
+      "title": "第2条（サービスの内容）",
+      "content": "本サービスは、脱退一時金の申請を希望する外国人の方を支援する情報提供サービスです。"
+    },
+    "section3": {
+      "title": "第3条（免責事項）",
+      "content": "本サービスを通じて提供される情報は、日本年金機構の公式情報を基に作成されていますが、正式な判定は年金機構が行います。"
+    },
+    "section4": {
+      "title": "第4条（著作権）",
+      "content": "本サービスに掲載される情報の著作権は、本サービスに帰属します。"
+    }
+  },
+  "privacy": {
+    "title": "プライバシーポリシー",
+    "section1": {
+      "title": "1. 個人情報の収集",
+      "content": "本サービスでは、サービスの提供必要な範囲内で個人情報を収集場合があります。"
+    },
+    "section2": {
+      "title": "2. 個人情報の利用",
+      "content": "収集した個人情報は、サービス提供及びユーザーサポートの目的でのみ利用します。"
+    },
+    "section3": {
+      "title": "3. 第三者への提供",
+      "content": "法令に基づく場合を除き、個人情報を第三者に提供することはございません。"
+    },
+    "section4": {
+      "title": "4. 安全管理措置",
+      "content": "個人情報を適切に管理し、漏洩等の防止に努めます。"
+    },
+    "section5": {
+      "title": "5. お問い合わせ",
+      "content": "個人情報に関するご質問は問い合わせください。"
+    }
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "description": "脱退一時金に関するご質問やご相談は、以下の方法でお問い合わせください。",
+    "email": {
+      "label": "メールアドレス",
+      "value": "support@nenkinback.com"
+    },
+    "phone": {
+      "label": "電話番号",
+      "value": "03-1234-5678",
+      "hours": "営業時間: 平日 9:00-18:00"
+    },
+    "address": {
+      "label": "所在地",
+      "value": "東京都新宿区西新宿1-1-1 新宿ビル 10階"
+    },
+    "note": "※ 日本年金機構へのご質問は、最寄りの年金事務所または日本年金機構本部へ直接お問い合わせください。"
+  },
+  "loading": {
+    "loading": "読み込み中...",
+    "processing": "処理中...",
+    "pleaseWait": "しばらくお待ちください",
+    "error": "エラーが発生しました",
+    "retry": "再試行",
+    "retryLabel": "再試行"
+  },
+  "validation": {
+    "departureDateRequired": "出国日を入力してください",
+    "pensionTypeRequired": "受けたことのある年金の種類を入力してください",
+    "bankInfoRequired": "銀行名・支行名・口座番号・名義人を入力してください"
+},
