@@ -148,6 +148,13 @@ export default function EligibilityFormSimple() {
         } else if (field === 'departureStatus' && value === 'staying') {
             checkEligibility(updatedData);
             setCurrentStep(6);
+        } else if (field === 'departureStatus' && value === 'leaving') {
+            // 出国予定の場合、即座にpre_eligibleを表示
+            checkEligibility(updatedData);
+            setCurrentStep(6);
+        } else if (field === 'departureStatus' && value === 'left') {
+            // 出国済みの場合、ステップ5（出国日入力）へ
+            setCurrentStep(5);
         } else {
             // 次のステップへ
             if (currentStep < 5) {
