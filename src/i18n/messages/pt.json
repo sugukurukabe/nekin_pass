@@ -335,6 +335,7 @@
     "title": "Cadastrar",
     "selectMethod": "Escolha como fazer login",
     "selectMethodDesc": "Crie uma conta para continuar sua solicitação",
+    "estimatedAmount": "Valor Estimado",
     "google": "Continuar com Google",
     "or": "ou",
     "emailRegister": "Cadastrar com email",

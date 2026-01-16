@@ -381,6 +381,7 @@
     "title": "Magparehistro",
     "selectMethod": "Pumili kung paano mag-sign in",
     "selectMethodDesc": "Gumawa ng account para magpatuloy sa iyong application",
+    "estimatedAmount": "Estimated Amount",
     "google": "Magpatuloy sa Google",
     "or": "o",
     "emailRegister": "Mag-sign up gamit ang email",

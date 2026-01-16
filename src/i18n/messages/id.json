@@ -381,6 +381,7 @@
     "title": "Daftar",
     "selectMethod": "Pilih cara masuk",
     "selectMethodDesc": "Buat akun untuk melanjutkan aplikasi",
+    "estimatedAmount": "Perkiraan Jumlah",
     "google": "Lanjutkan dengan Google",
     "or": "atau",
     "emailRegister": "Daftar dengan email",

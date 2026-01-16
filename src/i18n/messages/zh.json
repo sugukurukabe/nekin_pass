@@ -381,6 +381,7 @@
     "title": "注册",
     "selectMethod": "选择登录方式",
     "selectMethodDesc": "创建账户以继续申请",
+    "estimatedAmount": "预估领取金额",
     "google": "使用Google继续",
     "or": "或者",
     "emailRegister": "使用邮箱注册",

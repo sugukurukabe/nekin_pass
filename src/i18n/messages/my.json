@@ -381,6 +381,7 @@
     "title": "မှတ်ပုံတင်ခြင်း",
     "selectMethod": "ဘယ်လိုဝင်မလဲရွေးပါ",
     "selectMethodDesc": "လျှောက်ထုံးဆက်သွားဖို့ အကောင့်တစ်ခုလုပ်ပါ",
+    "estimatedAmount": "ခန့်မှန်းပမာဏ",
     "google": "Google ဖြင့်ဆက်သွားပါ",
     "or": "သို့မဟုတ်",
     "emailRegister": "email ဖြင့်မှတ်ပုံတင်ပါ",

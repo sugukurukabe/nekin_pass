@@ -381,6 +381,7 @@
     "title": "登録",
     "selectMethod": "ログイン方法を選んでください",
     "selectMethodDesc": "アカウントを作成して，申請を続けましょう",
+    "estimatedAmount": "推定受給額",
     "google": "Googleで続ける",
     "or": "または",
     "emailRegister": "メールアドレスで登録",

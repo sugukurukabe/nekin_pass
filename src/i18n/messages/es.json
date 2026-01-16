@@ -331,6 +331,7 @@
     "title": "Registrarse",
     "selectMethod": "Elige cómo iniciar sesión",
     "selectMethodDesc": "Crea una cuenta para continuar tu solicitud",
+    "estimatedAmount": "Monto Estimado",
     "google": "Continuar con Google",
     "or": "o",
     "emailRegister": "Registrarse con email",

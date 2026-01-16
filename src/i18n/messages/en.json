@@ -381,6 +381,7 @@
     "title": "Register",
     "selectMethod": "Choose how to sign in",
     "selectMethodDesc": "Create an account to continue your application",
+    "estimatedAmount": "Estimated Amount",
     "google": "Continue with Google",
     "or": "or",
     "emailRegister": "Sign up with email",

@@ -335,6 +335,7 @@
     "title": "등록",
     "selectMethod": "로그인 방법 선택",
     "selectMethodDesc": "계정을 만들어 신청을 계속하세요",
+    "estimatedAmount": "예상 수령액",
     "google": "Google으로 계속",
     "or": "또는",
     "emailRegister": "이메일로 가입",

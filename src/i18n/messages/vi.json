@@ -381,6 +381,7 @@
     "title": "Đăng ký",
     "selectMethod": "Chọn cách đăng nhập",
     "selectMethodDesc": "Tạo tài khoản để tiếp tục đơn",
+    "estimatedAmount": "Số tiền ước tính",
     "google": "Tiếp tục với Google",
     "or": "hoặc",
     "emailRegister": "Đăng ký bằng email",
