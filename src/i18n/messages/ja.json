@@ -408,18 +408,6 @@
     "step3Desc": "約4ヶ月後，口座に振り込まれます",
     "goToDocuments": "書類を準備する"
   },
-  "register": {
-    "title": "アカウント登録",
-    "subtitle": "受給資格確認後、申請書類のダウンロードや進捗管理ができます",
-    "estimatedAmount": "推定受給額",
-    "google": "Googleで登録",
-    "email": "メールアドレスで登録",
-    "alreadyHaveAccount": "すでにアカウントをお持ちですか？",
-    "login": "ログイン",
-    "terms": "利用規約",
-    "privacy": "プライバシーポリシー",
-    "agreeToTerms": "登録することで、{terms}と{privacy}に同意したものとみなされます"
-  },
   "documents": {
     "title": "書類を準備",
     "estimatedAmount": "予想受取額",
