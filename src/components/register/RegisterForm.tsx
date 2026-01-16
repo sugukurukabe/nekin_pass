@@ -195,20 +195,44 @@ export function RegisterForm() {
             sublabel={t('amountNote', { months })}
             icon="💰"
             className="mb-6"
-          />
-
-          {/* 登録方法的选择 */}
+          />          {/* 登録方法の選択 */}
           <Card className="mb-6">
             <h2 className="font-bold text-gray-800 mb-2">{t('selectMethod')}</h2>
             <p className="text-sm text-gray-600 mb-4">{t('selectMethodDesc')}</p>
 
-            {/* Googleログインボタン */}
+            {/* 書類作成を開始ボタン */}
+            <Button
+              variant="nenkin"
+              size="lg"
+              className="w-full mb-3"
+              onClick={() => {
+                setIsSuccess(true);
+              }}
+            >
+              {t('startDocuments')}
+              <ArrowRight className="w-4 h-4 ml-2" />
+            </Button>
+
+            {/* 説明テキスト */}
+            <Alert type="info" className="mt-4">
+              <p className="text-sm">{t('skipAuthDesc')}</p>
+            </Alert>
+
+            {/* 区切り線 */}
+            <div className="flex items-center gap-4 my-4">
+              <div className="flex-1 h-px bg-gray-200" />
+              <span className="text-sm text-gray-400">{t('or')}</span>
+              <div className="flex-1 h-px bg-gray-200" />
+            </div>
+
+            {/* Googleログインボタン（将来の実装用） */}
             <Button
               variant="outline"
               size="lg"
               className="w-full mb-3"
               onClick={handleGoogleLogin}
               isLoading={isLoading}
+              disabled
             >
               <svg className="w-5 h-5 mr-2" viewBox="0 0 24 24">
                 <path
@@ -228,26 +252,19 @@ export function RegisterForm() {
                   d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
                 />
               </svg>
-              {t('google')}
+              {t('google')} <span className="text-xs ml-2 text-gray-400">({t('comingSoon')})</span>
             </Button>
 
-            {/* 区切り線 */}
-            <div className="flex items-center gap-4 my-4">
-              <div className="flex-1 h-px bg-gray-200" />
-              <span className="text-sm text-gray-400">{t('or')}</span>
-              <div className="flex-1 h-px bg-gray-200" />
-            </div>
-
-            {/* メール登録按钮 */}
+            {/* メール登録ボタン（将来の実装用） */}
             <Button
-              variant="nenkin"
+              variant="outline"
               size="lg"
               className="w-full"
               onClick={() => setShowEmailForm(true)}
-              disabled={showEmailForm}
+              disabled
             >
               <Mail className="w-4 h-4 mr-2" />
-              {t('emailRegister')}
+              {t('emailRegister')} <span className="text-xs ml-2 text-gray-400">({t('comingSoon')})</span>
             </Button>
           </Card>
 

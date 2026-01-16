@@ -372,7 +372,10 @@
     "step2Desc": "Envie sua solicitação para a Agência de Pensões do Japão",
     "step3Title": "Receber Pagamento",
     "step3Desc": "Aproximadamente 4 meses depois, o dinheiro será depositado",
-    "goToDocuments": "Preparar Documentos"
+    "goToDocuments": "Preparar Documentos",
+    "startDocuments": "Iniciar criação de documentos",
+    "skipAuthDesc": "Você pode começar a criar documentos sem registro. Você pode criar uma conta mais tarde para salvar seu progresso.",
+    "comingSoon": "Em breve"
   },
   "documents": {
     "title": "Preparar Documentos",

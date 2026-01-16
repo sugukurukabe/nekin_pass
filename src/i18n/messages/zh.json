@@ -418,7 +418,10 @@
     "step2Desc": "将申请邮寄至日本年金机构",
     "step3Title": "收款",
     "step3Desc": "约4个月后，钱将汇入账户",
-    "goToDocuments": "准备文件"
+    "goToDocuments": "准备文件",
+    "startDocuments": "开始创建文件",
+    "skipAuthDesc": "您可以在不注册的情况下开始创建文件。您可以稍后创建帐户以保存进度。",
+    "comingSoon": "即将推出"
   },
   "documents": {
     "title": "准备文件",

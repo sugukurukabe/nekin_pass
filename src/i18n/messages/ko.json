@@ -372,7 +372,10 @@
     "step2Desc": "신청서를 일본 연금기구에 보내세요",
     "step3Title": "수령",
     "step3Desc": "약 4개월 후 입금됩니다",
-    "goToDocuments": "서류 준비하기"
+    "goToDocuments": "서류 준비하기",
+    "startDocuments": "서류 작성 시작",
+    "skipAuthDesc": "등록 없이 서류 작성을 시작할 수 있습니다. 나중에 계정을 만들어 진행 상황을 저장할 수 있습니다.",
+    "comingSoon": "곧 출시"
   },
   "documents": {
     "title": "서류 준비",

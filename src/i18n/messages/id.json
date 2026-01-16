@@ -418,7 +418,10 @@
     "step2Desc": "Kirim aplikasi Anda ke Lembaga Pensiun Jepang",
     "step3Title": "Terima Pembayaran",
     "step3Desc": "Sekitar 4 bulan kemudian, uang akan disetor",
-    "goToDocuments": "Siapkan Dokumen"
+    "goToDocuments": "Siapkan Dokumen",
+    "startDocuments": "Mulai Pembuatan Dokumen",
+    "skipAuthDesc": "Anda dapat mulai membuat dokumen tanpa registrasi. Anda dapat membuat akun nanti untuk menyimpan kemajuan Anda.",
+    "comingSoon": "Segera Hadir"
   },
   "documents": {
     "title": "Siapkan Dokumen",

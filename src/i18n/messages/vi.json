@@ -418,7 +418,10 @@
     "step2Desc": "Gửi đơn đến Cơ quan Lương hưu Nhật Bản",
     "step3Title": "Nhận tiền",
     "step3Desc": "Khoảng 4 tháng sau, tiền sẽ được chuyển",
-    "goToDocuments": "Chuẩn bị giấy tờ"
+    "goToDocuments": "Chuẩn bị giấy tờ",
+    "startDocuments": "Bắt đầu tạo tài liệu",
+    "skipAuthDesc": "Bạn có thể bắt đầu tạo tài liệu mà không cần đăng ký. Bạn có thể tạo tài khoản sau để lưu tiến trình của mình.",
+    "comingSoon": "Sắp ra mắt"
   },
   "documents": {
     "title": "Chuẩn bị giấy tờ",

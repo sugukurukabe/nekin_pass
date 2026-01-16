@@ -412,7 +412,10 @@
     "step2Desc": "書類が揃ったら，年金機構に郵送",
     "step3Title": "入金待ち",
     "step3Desc": "約4ヶ月後，口座に振り込まれます",
-    "goToDocuments": "書類を準備する"
+    "goToDocuments": "書類を準備する",
+    "startDocuments": "書類作成を開始",
+    "skipAuthDesc": "アカウント登録なしで書類作成を開始できます。後でアカウントを作成して進捗を保存することもできます。",
+    "comingSoon": "近日公開"
   },
   "documents": {
     "title": "書類を準備",

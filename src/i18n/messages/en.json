@@ -418,7 +418,10 @@
     "step2Desc": "Send your application to Japan Pension Service",
     "step3Title": "Receive Payment",
     "step3Desc": "About 4 months later, money is deposited",
-    "goToDocuments": "Prepare Documents"
+    "goToDocuments": "Prepare Documents",
+    "startDocuments": "Start Document Creation",
+    "skipAuthDesc": "You can start creating documents without registration. You can create an account later to save your progress.",
+    "comingSoon": "Coming Soon"
   },
   "documents": {
     "title": "Prepare Documents",

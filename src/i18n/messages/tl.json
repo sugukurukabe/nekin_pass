@@ -418,7 +418,10 @@
     "step2Desc": "I-send ang application mo sa Japan Pension Service",
     "step3Title": "Tumanggap ng Payment",
     "step3Desc": "Mga 4 months later, pera ay idedeposit",
-    "goToDocuments": "Maghanda ng Documents"
+    "goToDocuments": "Maghanda ng Documents",
+    "startDocuments": "Simulan ang Paglikha ng Dokumento",
+    "skipAuthDesc": "Maaari kang magsimulang lumikha ng mga dokumento nang walang rehistrasyon. Maaari kang lumikha ng account mamaya upang i-save ang iyong pag-unlad.",
+    "comingSoon": "Malapit Na"
   },
   "documents": {
     "title": "Maghanda ng Documents",
