@@ -461,6 +461,40 @@
         "description": "離職時に会社から発行",
         "example": "白い紙"
       }
+    },
+    "applicationForm": {
+      "description": "以下のフォームに必要事項を入力すると、申請書が自動生成されます。",
+      "personalInfo": "個人情報",
+      "nameRomaji": "氏名（ローマ字）",
+      "birthDate": "生年月日",
+      "gender": "性別",
+      "male": "男性",
+      "female": "女性",
+      "nationality": "国籍",
+      "passportNumber": "パスポート番号",
+      "contactInfo": "連絡先",
+      "addressJapan": "日本の住所（任意）",
+      "addressHome": "母国の住所",
+      "phone": "電話番号",
+      "email": "メールアドレス",
+      "pensionInfo": "年金情報",
+      "pensionNumber": "基礎年金番号",
+      "contributionPeriod": "年金加入期間",
+      "bankInfo": "銀行口座情報",
+      "bankName": "銀行名",
+      "branchName": "支店名",
+      "accountType": "口座種別",
+      "savings": "普通預金",
+      "current": "当座預金",
+      "ordinary": "一般口座",
+      "accountNumber": "口座番号",
+      "accountHolder": "口座名義",
+      "cancel": "キャンセル",
+      "generate": "申請書を生成"
+    },
+    "modeSelect": {
+      "upload": "書類をアップロード",
+      "fillForm": "フォームに入力"
     }
   },
   "mypage": {
