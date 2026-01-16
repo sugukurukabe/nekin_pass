@@ -125,9 +125,11 @@
       "approvalRate": "書類承認率",
       "satisfaction": "満足度"
     },
-    "journey": {
-      "title": "あなたの状況は？",
-      "subtitle": "該当するものをタップ",
+    "register": {
+      "title": "アカウント登録",
+      "subtitle": "受給資格確認後、申請書類のダウンロードや進捗管理ができます",
+      "estimatedAmount": "推定受給額",
+      "google": "Googleで登録",
       "intern": {
         "title": "技能実習を終えて帰国予定",
         "subtitle": "Technical Intern Training"
