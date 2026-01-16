@@ -392,7 +392,41 @@
       "cta": "Solicitar"
     },
     "submitApplication": "Completar Solicitud",
-    "helpLink": "Preguntas Frecuentes"
+    "helpLink": "Preguntas Frecuentes",
+    "modeSelect": {
+      "upload": "Subir Documento",
+      "fillForm": "Llenar Formulario"
+    },
+    "applicationForm": {
+      "description": "Complete el formulario a continuación para generar automáticamente su solicitud.",
+      "personalInfo": "Información Personal",
+      "nameRomaji": "Nombre (Romaji)",
+      "birthDate": "Fecha de Nacimiento",
+      "gender": "Género",
+      "male": "Masculino",
+      "female": "Femenino",
+      "nationality": "Nacionalidad",
+      "passportNumber": "Número de Pasaporte",
+      "contactInfo": "Información de Contacto",
+      "addressJapan": "Dirección en Japón (Opcional)",
+      "addressHome": "Dirección en País de Origen",
+      "phone": "Número de Teléfono",
+      "email": "Correo Electrónico",
+      "pensionInfo": "Información de Pensión",
+      "pensionNumber": "Número de Pensión Básica",
+      "contributionPeriod": "Período de Contribución",
+      "bankInfo": "Información de Cuenta Bancaria",
+      "bankName": "Nombre del Banco",
+      "branchName": "Nombre de la Sucursal",
+      "accountType": "Tipo de Cuenta",
+      "savings": "Cuenta de Ahorros",
+      "current": "Cuenta Corriente",
+      "ordinary": "Cuenta Ordinaria",
+      "accountNumber": "Número de Cuenta",
+      "accountHolder": "Titular de la Cuenta",
+      "cancel": "Cancelar",
+      "generate": "Generar Solicitud"
+    }
   },
   "mypage": {
     "title": "Mi Página",

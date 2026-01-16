@@ -442,7 +442,41 @@
       "cta": "申请"
     },
     "submitApplication": "完成申请",
-    "helpLink": "常见问题"
+    "helpLink": "常见问题",
+    "modeSelect": {
+      "upload": "上传文件",
+      "fillForm": "填写表格"
+    },
+    "applicationForm": {
+      "description": "填写以下表格以自动生成您的申请",
+      "personalInfo": "个人信息",
+      "nameRomaji": "姓名（罗马字）",
+      "birthDate": "出生日期",
+      "gender": "性别",
+      "male": "男",
+      "female": "女",
+      "nationality": "国籍",
+      "passportNumber": "护照号码",
+      "contactInfo": "联系信息",
+      "addressJapan": "日本地址（可选）",
+      "addressHome": "母国地址",
+      "phone": "电话号码",
+      "email": "电子邮箱",
+      "pensionInfo": "养老金信息",
+      "pensionNumber": "基础养老金号码",
+      "contributionPeriod": "缴费期限",
+      "bankInfo": "银行账户信息",
+      "bankName": "银行名称",
+      "branchName": "分行名称",
+      "accountType": "账户类型",
+      "savings": "储蓄账户",
+      "current": "活期账户",
+      "ordinary": "普通账户",
+      "accountNumber": "账号",
+      "accountHolder": "账户持有人姓名",
+      "cancel": "取消",
+      "generate": "生成申请"
+    }
   },
   "mypage": {
     "title": "我的页面",

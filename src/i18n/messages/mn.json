@@ -263,7 +263,41 @@
       "cta": "Авах"
     },
     "submitApplication": "Өргөдөл дуусгах",
-    "helpLink": "Түгээмэл асуултууд"
+    "helpLink": "Түгээмэл асуултууд",
+    "modeSelect": {
+      "upload": "Баримт бичиг байршуулах",
+      "fillForm": "Маягт бөглөх"
+    },
+    "applicationForm": {
+      "description": "Таны өргөдлийг автоматаар үүсгэхийн тулд доорх маягтыг бөглөнө үү",
+      "personalInfo": "Хувийн мэдээлэл",
+      "nameRomaji": "Нэр (Ромажи)",
+      "birthDate": "Төрсөн огноо",
+      "gender": "Хүйс",
+      "male": "Эрэгтэй",
+      "female": "Эмэгтэй",
+      "nationality": "Иргэншил",
+      "passportNumber": "Паспортын дугаар",
+      "contactInfo": "Холбоо барих мэдээлэл",
+      "addressJapan": "Японд байгаа хаяг (Сонголттой)",
+      "addressHome": "Эх орондоо байгаа хаяг",
+      "phone": "Утасны дугаар",
+      "email": "Имэйл хаяг",
+      "pensionInfo": "Тэтгэврийн мэдээлэл",
+      "pensionNumber": "Үндсэн тэтгэврийн дугаар",
+      "contributionPeriod": "Хувь нэмрийн хугацаа",
+      "bankInfo": "Банкны дансны мэдээлэл",
+      "bankName": "Банкны нэр",
+      "branchName": "Салбарын нэр",
+      "accountType": "Дансны төрөл",
+      "savings": "Хадгаламжийн данс",
+      "current": "Урсгал данс",
+      "ordinary": "Энгийн данс",
+      "accountNumber": "Дансны дугаар",
+      "accountHolder": "Дансны эзэмшигчийн нэр",
+      "cancel": "Цуцлах",
+      "generate": "Өргөдөл үүсгэх"
+    }
   },
   "mypage": {
     "title": "Миний хуудас",

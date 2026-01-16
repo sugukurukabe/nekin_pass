@@ -442,7 +442,41 @@
       "cta": "တောင်းဆိုပါ"
     },
     "submitApplication": "လျှောက်ထုံးပြီးပါ",
-    "helpLink": "မေးလေ့ရှိသောမေးခွန်းများ"
+    "helpLink": "မေးလေ့ရှိသောမေးခွန်းများ",
+    "modeSelect": {
+      "upload": "စာရွက်စာတမ်းတင်ပါ",
+      "fillForm": "ပုံစံဖြည့်ပါ"
+    },
+    "applicationForm": {
+      "description": "သင့်လျှောက်လွှာကို အလိုအလျောက်ဖန်တီးရန် အောက်ပါပုံစံကို ဖြည့်ပါ",
+      "personalInfo": "ကိုယ်ရေးကိုယ်တာအချက်အလက်",
+      "nameRomaji": "အမည် (Romaji)",
+      "birthDate": "မွေးသက္ကရာဇ်",
+      "gender": "ကျား/မ",
+      "male": "ကျား",
+      "female": "မ",
+      "nationality": "နိုင်ငံသား",
+      "passportNumber": "နိုင်ငံကူးလက်မှတ်နံပါတ်",
+      "contactInfo": "ဆက်သွယ်ရန်အချက်အလက်",
+      "addressJapan": "ဂျပန်တွင်လိပ်စာ (ရွေးချယ်ခွင့်)",
+      "addressHome": "မိခင်နိုင်ငံတွင်လိပ်စာ",
+      "phone": "ဖုန်းနံပါတ်",
+      "email": "အီးမေးလ်လိပ်စာ",
+      "pensionInfo": "ပင်စင်အချက်အလက်",
+      "pensionNumber": "အခြေခံပင်စင်နံပါတ်",
+      "contributionPeriod": "ပံ့ပိုးကာလ",
+      "bankInfo": "ဘဏ်အကောင့်အချက်အလက်",
+      "bankName": "ဘဏ်အမည်",
+      "branchName": "ဌာနခွဲအမည်",
+      "accountType": "အကောင့်အမျိုးအစား",
+      "savings": "စုငွေအကောင့်",
+      "current": "လက်ရှိအကောင့်",
+      "ordinary": "သာမန်အကောင့်",
+      "accountNumber": "အကောင့်နံပါတ်",
+      "accountHolder": "အကောင့်ပိုင်ရှင်အမည်",
+      "cancel": "ပယ်ဖျက်ပါ",
+      "generate": "လျှောက်လွှာဖန်တီးပါ"
+    }
   },
   "mypage": {
     "title": "ကျွန်တော့်စာမျက်နှာ",

@@ -442,7 +442,41 @@
       "cta": "Yêu cầu"
     },
     "submitApplication": "Hoàn tất đơn",
-    "helpLink": "Câu hỏi thường gặp"
+    "helpLink": "Câu hỏi thường gặp",
+    "modeSelect": {
+      "upload": "Tải Lên Tài Liệu",
+      "fillForm": "Điền Vào Mẫu"
+    },
+    "applicationForm": {
+      "description": "Điền vào mẫu dưới đây để tự động tạo đơn đăng ký của bạn.",
+      "personalInfo": "Thông Tin Cá Nhân",
+      "nameRomaji": "Tên (Romaji)",
+      "birthDate": "Ngày Sinh",
+      "gender": "Giới Tính",
+      "male": "Nam",
+      "female": "Nữ",
+      "nationality": "Quốc Tịch",
+      "passportNumber": "Số Hộ Chiếu",
+      "contactInfo": "Thông Tin Liên Lạc",
+      "addressJapan": "Địa Chỉ Tại Nhật Bản (Tùy Chọn)",
+      "addressHome": "Địa Chỉ Tại Quê Nhà",
+      "phone": "Số Điện Thoại",
+      "email": "Địa Chỉ Email",
+      "pensionInfo": "Thông Tin Lương Hưu",
+      "pensionNumber": "Số Lương Hưu Cơ Bản",
+      "contributionPeriod": "Thời Gian Đóng Góp",
+      "bankInfo": "Thông Tin Tài Khoản Ngân Hàng",
+      "bankName": "Tên Ngân Hàng",
+      "branchName": "Tên Chi Nhánh",
+      "accountType": "Loại Tài Khoản",
+      "savings": "Tài Khoản Tiết Kiệm",
+      "current": "Tài Khoản Vãng Lai",
+      "ordinary": "Tài Khoản Thường",
+      "accountNumber": "Số Tài Khoản",
+      "accountHolder": "Tên Chủ Tài Khoản",
+      "cancel": "Hủy",
+      "generate": "Tạo Đơn Đăng Ký"
+    }
   },
   "mypage": {
     "title": "Trang cá nhân",

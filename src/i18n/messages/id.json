@@ -442,7 +442,41 @@
       "cta": "Minta"
     },
     "submitApplication": "Lengkapi Aplikasi",
-    "helpLink": "FAQ"
+    "helpLink": "FAQ",
+    "modeSelect": {
+      "upload": "Unggah Dokumen",
+      "fillForm": "Isi Formulir"
+    },
+    "applicationForm": {
+      "description": "Isi formulir di bawah ini untuk menghasilkan aplikasi Anda secara otomatis.",
+      "personalInfo": "Informasi Pribadi",
+      "nameRomaji": "Nama (Romaji)",
+      "birthDate": "Tanggal Lahir",
+      "gender": "Jenis Kelamin",
+      "male": "Laki-laki",
+      "female": "Perempuan",
+      "nationality": "Kewarganegaraan",
+      "passportNumber": "Nomor Paspor",
+      "contactInfo": "Informasi Kontak",
+      "addressJapan": "Alamat di Jepang (Opsional)",
+      "addressHome": "Alamat di Negara Asal",
+      "phone": "Nomor Telepon",
+      "email": "Alamat Email",
+      "pensionInfo": "Informasi Pensiun",
+      "pensionNumber": "Nomor Pensiun Dasar",
+      "contributionPeriod": "Periode Kontribusi",
+      "bankInfo": "Informasi Rekening Bank",
+      "bankName": "Nama Bank",
+      "branchName": "Nama Cabang",
+      "accountType": "Jenis Rekening",
+      "savings": "Rekening Tabungan",
+      "current": "Rekening Giro",
+      "ordinary": "Rekening Biasa",
+      "accountNumber": "Nomor Rekening",
+      "accountHolder": "Nama Pemegang Rekening",
+      "cancel": "Batal",
+      "generate": "Buat Aplikasi"
+    }
   },
   "mypage": {
     "title": "Halaman Saya",

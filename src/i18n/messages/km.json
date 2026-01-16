@@ -394,7 +394,41 @@
       "cta": "Request"
     },
     "submitApplication": "Complete Application",
-    "helpLink": "FAQ"
+    "helpLink": "FAQ",
+    "modeSelect": {
+      "upload": "ផ្ទុកឯកសារឡើង",
+      "fillForm": "បំពេញទម្រង់"
+    },
+    "applicationForm": {
+      "description": "បំពេញទម្រង់ខាងក្រោមដើម្បីបង្កើតពាក្យសុំរបស់អ្នកដោយស្វ័យប្រវត្តិ",
+      "personalInfo": "ព័ត៌មានផ្ទាល់ខ្លួន",
+      "nameRomaji": "ឈ្មោះ (Romaji)",
+      "birthDate": "ថ្ងៃខែឆ្នាំកំណើត",
+      "gender": "ភេទ",
+      "male": "ប្រុស",
+      "female": "ស្រី",
+      "nationality": "សញ្ជាតិ",
+      "passportNumber": "លេខលិខិតឆ្លងដែន",
+      "contactInfo": "ព័ត៌មានទំនាក់ទំនង",
+      "addressJapan": "អាសយដ្ឋាននៅជប៉ុន (ស្រេចចិត្ត)",
+      "addressHome": "អាសយដ្ឋាននៅប្រទេសកំណើត",
+      "phone": "លេខទូរសព្ទ",
+      "email": "អាសយដ្ឋានអ៊ីមែល",
+      "pensionInfo": "ព័ត៌មានសោធន",
+      "pensionNumber": "លេខសោធនមូលដ្ឋាន",
+      "contributionPeriod": "រយៈពេលចូលរួមចំណែក",
+      "bankInfo": "ព័ត៌មានគណនីធនាគារ",
+      "bankName": "ឈ្មោះធនាគារ",
+      "branchName": "ឈ្មោះសាខា",
+      "accountType": "ប្រភេទគណនី",
+      "savings": "គណនីសន្សំ",
+      "current": "គណនីចរន្ត",
+      "ordinary": "គណនីធម្មតា",
+      "accountNumber": "លេខគណនី",
+      "accountHolder": "ឈ្មោះម្ចាស់គណនី",
+      "cancel": "បោះបង់",
+      "generate": "បង្កើតពាក្យសុំ"
+    }
   },
   "mypage": {
     "title": "My Page",

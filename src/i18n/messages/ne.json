@@ -442,7 +442,41 @@
       "cta": "माग गर्नुहोस्"
     },
     "submitApplication": "आवेदन पूर्ण गर्नुहोस्",
-    "helpLink": "प्रायः सोधिने प्रश्नहरु"
+    "helpLink": "प्रायः सोधिने प्रश्नहरु",
+    "modeSelect": {
+      "upload": "कागजात अपलोड गर्नुहोस्",
+      "fillForm": "फारम भर्नुहोस्"
+    },
+    "applicationForm": {
+      "description": "तपाईंको आवेदन स्वचालित रूपमा उत्पन्न गर्न तलको फारम भर्नुहोस्",
+      "personalInfo": "व्यक्तिगत जानकारी",
+      "nameRomaji": "नाम (रोमाजी)",
+      "birthDate": "जन्म मिति",
+      "gender": "लिङ्ग",
+      "male": "पुरुष",
+      "female": "महिला",
+      "nationality": "राष्ट्रियता",
+      "passportNumber": "राहदानी नम्बर",
+      "contactInfo": "सम्पर्क जानकारी",
+      "addressJapan": "जापानमा ठेगाना (वैकल्पिक)",
+      "addressHome": "मातृभूमिमा ठेगाना",
+      "phone": "फोन नम्बर",
+      "email": "इमेल ठेगाना",
+      "pensionInfo": "निवृत्तिभरण जानकारी",
+      "pensionNumber": "आधारभूत निवृत्तिभरण नम्बर",
+      "contributionPeriod": "योगदान अवधि",
+      "bankInfo": "बैंक खाता जानकारी",
+      "bankName": "बैंकको नाम",
+      "branchName": "शाखाको नाम",
+      "accountType": "खाता प्रकार",
+      "savings": "बचत खाता",
+      "current": "चालु खाता",
+      "ordinary": "साधारण खाता",
+      "accountNumber": "खाता नम्बर",
+      "accountHolder": "खाताधारकको नाम",
+      "cancel": "रद्द गर्नुहोस्",
+      "generate": "आवेदन उत्पन्न गर्नुहोस्"
+    }
   },
   "mypage": {
     "title": "मेरो पृष्ठ",

@@ -396,7 +396,41 @@
       "cta": "신청"
     },
     "submitApplication": "신청 완료",
-    "helpLink": "FAQ"
+    "helpLink": "FAQ",
+    "modeSelect": {
+      "upload": "문서 업로드",
+      "fillForm": "양식 작성"
+    },
+    "applicationForm": {
+      "description": "아래 양식을 작성하면 신청서가 자동으로 생성됩니다",
+      "personalInfo": "개인 정보",
+      "nameRomaji": "이름 (로마자)",
+      "birthDate": "생년월일",
+      "gender": "성별",
+      "male": "남성",
+      "female": "여성",
+      "nationality": "국적",
+      "passportNumber": "여권 번호",
+      "contactInfo": "연락처 정보",
+      "addressJapan": "일본 주소 (선택사항)",
+      "addressHome": "모국 주소",
+      "phone": "전화번호",
+      "email": "이메일 주소",
+      "pensionInfo": "연금 정보",
+      "pensionNumber": "기초연금번호",
+      "contributionPeriod": "가입 기간",
+      "bankInfo": "은행 계좌 정보",
+      "bankName": "은행명",
+      "branchName": "지점명",
+      "accountType": "계좌 유형",
+      "savings": "보통예금",
+      "current": "당좌예금",
+      "ordinary": "일반계좌",
+      "accountNumber": "계좌번호",
+      "accountHolder": "예금주명",
+      "cancel": "취소",
+      "generate": "신청서 생성"
+    }
   },
   "mypage": {
     "title": "마이페이지",

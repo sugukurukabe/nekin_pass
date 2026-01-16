@@ -396,7 +396,41 @@
       "cta": "ร้องขอ"
     },
     "submitApplication": "เสร็จสิ้นคำร้อง",
-    "helpLink": "คำถามที่พบบ่อย"
+    "helpLink": "คำถามที่พบบ่อย",
+    "modeSelect": {
+      "upload": "อัปโหลดเอกสาร",
+      "fillForm": "กรอกแบบฟอร์ม"
+    },
+    "applicationForm": {
+      "description": "กรอกแบบฟอร์มด้านล่างเพื่อสร้างใบสมัครของคุณโดยอัตโนมัติ",
+      "personalInfo": "ข้อมูลส่วนตัว",
+      "nameRomaji": "ชื่อ (โรมาจิ)",
+      "birthDate": "วันเกิด",
+      "gender": "เพศ",
+      "male": "ชาย",
+      "female": "หญิง",
+      "nationality": "สัญชาติ",
+      "passportNumber": "หมายเลขหนังสือเดินทาง",
+      "contactInfo": "ข้อมูลติดต่อ",
+      "addressJapan": "ที่อยู่ในญี่ปุ่น (ไม่บังคับ)",
+      "addressHome": "ที่อยู่ในประเทศบ้านเกิด",
+      "phone": "หมายเลขโทรศัพท์",
+      "email": "ที่อยู่อีเมล",
+      "pensionInfo": "ข้อมูลบำนาญ",
+      "pensionNumber": "หมายเลขบำนาญพื้นฐาน",
+      "contributionPeriod": "ระยะเวลาการจ่ายเงินสมทบ",
+      "bankInfo": "ข้อมูลบัญชีธนาคาร",
+      "bankName": "ชื่อธนาคาร",
+      "branchName": "ชื่อสาขา",
+      "accountType": "ประเภทบัญชี",
+      "savings": "บัญชีออมทรัพย์",
+      "current": "บัญชีกระแสรายวัน",
+      "ordinary": "บัญชีธรรมดา",
+      "accountNumber": "หมายเลขบัญชี",
+      "accountHolder": "ชื่อผู้ถือบัญชี",
+      "cancel": "ยกเลิก",
+      "generate": "สร้างใบสมัคร"
+    }
   },
   "mypage": {
     "title": "หน้าของฉัน",

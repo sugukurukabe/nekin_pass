@@ -442,7 +442,41 @@
       "cta": "Request"
     },
     "submitApplication": "Complete Application",
-    "helpLink": "FAQ"
+    "helpLink": "FAQ",
+    "modeSelect": {
+      "upload": "Mag-upload ng Dokumento",
+      "fillForm": "Punan ang Form"
+    },
+    "applicationForm": {
+      "description": "Punan ang form sa ibaba upang awtomatikong makagawa ng iyong aplikasyon",
+      "personalInfo": "Personal na Impormasyon",
+      "nameRomaji": "Pangalan (Romaji)",
+      "birthDate": "Petsa ng Kapanganakan",
+      "gender": "Kasarian",
+      "male": "Lalaki",
+      "female": "Babae",
+      "nationality": "Nasyonalidad",
+      "passportNumber": "Numero ng Pasaporte",
+      "contactInfo": "Impormasyon sa Pakikipag-ugnayan",
+      "addressJapan": "Address sa Japan (Opsyonal)",
+      "addressHome": "Address sa Bansang Pinagmulan",
+      "phone": "Numero ng Telepono",
+      "email": "Email Address",
+      "pensionInfo": "Impormasyon sa Pension",
+      "pensionNumber": "Basic Pension Number",
+      "contributionPeriod": "Panahon ng Kontribusyon",
+      "bankInfo": "Impormasyon sa Bank Account",
+      "bankName": "Pangalan ng Bangko",
+      "branchName": "Pangalan ng Sangay",
+      "accountType": "Uri ng Account",
+      "savings": "Savings Account",
+      "current": "Current Account",
+      "ordinary": "Ordinary Account",
+      "accountNumber": "Numero ng Account",
+      "accountHolder": "Pangalan ng May-ari ng Account",
+      "cancel": "Kanselahin",
+      "generate": "Gumawa ng Aplikasyon"
+    }
   },
   "mypage": {
     "title": "My Page",

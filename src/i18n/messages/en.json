@@ -442,7 +442,41 @@
       "cta": "Request"
     },
     "submitApplication": "Complete Application",
-    "helpLink": "FAQ"
+    "helpLink": "FAQ",
+    "modeSelect": {
+      "upload": "Upload Document",
+      "fillForm": "Fill in Form"
+    },
+    "applicationForm": {
+      "description": "Fill in the form below to automatically generate your application.",
+      "personalInfo": "Personal Information",
+      "nameRomaji": "Name (Romaji)",
+      "birthDate": "Date of Birth",
+      "gender": "Gender",
+      "male": "Male",
+      "female": "Female",
+      "nationality": "Nationality",
+      "passportNumber": "Passport Number",
+      "contactInfo": "Contact Information",
+      "addressJapan": "Address in Japan (Optional)",
+      "addressHome": "Address in Home Country",
+      "phone": "Phone Number",
+      "email": "Email Address",
+      "pensionInfo": "Pension Information",
+      "pensionNumber": "Basic Pension Number",
+      "contributionPeriod": "Contribution Period",
+      "bankInfo": "Bank Account Information",
+      "bankName": "Bank Name",
+      "branchName": "Branch Name",
+      "accountType": "Account Type",
+      "savings": "Savings Account",
+      "current": "Current Account",
+      "ordinary": "Ordinary Account",
+      "accountNumber": "Account Number",
+      "accountHolder": "Account Holder Name",
+      "cancel": "Cancel",
+      "generate": "Generate Application"
+    }
   },
   "mypage": {
     "title": "My Page",
