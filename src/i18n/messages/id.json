@@ -373,6 +373,17 @@
         "tip": "Hubungi Lembaga Pensiun Jepang untuk informasi lebih lanjut",
         "consultLink": "Konsultasi Kantor Pensiun",
         "retry": "Mulai Ulang"
+      },
+      "preEligible": {
+        "title": "Anda akan memenuhi syarat setelah meninggalkan Jepang",
+        "description": "Anda tidak dapat mendaftar selama memiliki alamat di Jepang, tetapi dapat mendaftar setelah keluar. Mari siapkan dokumen sekarang.",
+        "proceedToRegister": "Daftar gratis dan siapkan dokumen",
+        "benefits": {
+          "title": "Manfaat mempersiapkan sekarang",
+          "item1": "Mendaftar segera setelah meninggalkan Jepang",
+          "item2": "Memeriksa dokumen yang diperlukan sebelumnya",
+          "item3": "Mencegah informasi yang hilang"
+        }
       }
     },
     "disclaimer": "* Ini hanya perkiraan. Penentuan akhir dilakukan oleh Lembaga Pensiun Jepang"

@@ -373,6 +373,17 @@
         "tip": "Contact Japan Pension Service for more information",
         "consultLink": "Consult Pension Office",
         "retry": "Start Over"
+      },
+      "preEligible": {
+        "title": "You will be eligible after leaving Japan",
+        "description": "You cannot apply while you have an address in Japan, but you can apply after leaving. Let's prepare the documents now.",
+        "proceedToRegister": "Register for free and prepare documents",
+        "benefits": {
+          "title": "Benefits of preparing now",
+          "item1": "Apply immediately after leaving Japan",
+          "item2": "Check required documents in advance",
+          "item3": "Prevent missing information"
+        }
       }
     },
     "disclaimer": "* This is only an estimate. Final determination is made by Japan Pension Service"

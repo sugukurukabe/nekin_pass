@@ -373,6 +373,17 @@
         "tip": "Makipag-ugnay sa Japan Pension Service para sa karagdagang impormasyon",
         "consultLink": "Kumonsulta sa Pension Office",
         "retry": "Magsimula Mula Sa Simula"
+      },
+      "preEligible": {
+        "title": "Magiging karapat-dapat ka pagkatapos umalis sa Japan",
+        "description": "Hindi ka makakapag-apply habang may address ka sa Japan, ngunit maaari ka pagkatapos umalis. Ihanda natin ang mga dokumento ngayon.",
+        "proceedToRegister": "Magparehistro nang libre at maghanda ng mga dokumento",
+        "benefits": {
+          "title": "Mga benepisyo ng paghahanda ngayon",
+          "item1": "Mag-apply kaagad pagkatapos umalis sa Japan",
+          "item2": "Suriin ang mga kinakailangang dokumento nang maaga",
+          "item3": "Pigilan ang nawawalang impormasyon"
+        }
       }
     },
     "disclaimer": "* Ito ay estimate lang. Final determination ay ginagawa ng Japan Pension Service"

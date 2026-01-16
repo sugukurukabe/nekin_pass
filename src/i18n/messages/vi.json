@@ -373,6 +373,17 @@
         "tip": "Liên hệ Cơ quan Lương hưu Nhật Bản để biết thêm thông tin",
         "consultLink": "Tư vấn với văn phòng lương hưu",
         "retry": "Bắt đầu lại"
+      },
+      "preEligible": {
+        "title": "Bạn sẽ đủ điều kiện sau khi rời Nhật Bản",
+        "description": "Bạn không thể đăng ký khi còn địa chỉ ở Nhật Bản, nhưng có thể đăng ký sau khi rời đi. Hãy chuẩn bị tài liệu ngay bây giờ.",
+        "proceedToRegister": "Đăng ký miễn phí và chuẩn bị tài liệu",
+        "benefits": {
+          "title": "Lợi ích của việc chuẩn bị ngay",
+          "item1": "Đăng ký ngay sau khi rời Nhật Bản",
+          "item2": "Kiểm tra tài liệu cần thiết trước",
+          "item3": "Ngăn chặn thông tin bị thiếu"
+        }
       }
     },
     "disclaimer": "* Đây chỉ là ước tính. Quyết định cuối cùng do Cơ quan Lương hưu Nhật Bản đưa ra"

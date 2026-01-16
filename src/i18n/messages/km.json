@@ -325,6 +325,17 @@
         "tip": "Contact Japan Pension Service for more information",
         "consultLink": "Consult Pension Office",
         "retry": "Start Over"
+      },
+      "preEligible": {
+        "title": "អ្នកនឹងមានសិទ្ធិបន្ទាប់ពីចាកចេញពីជប៉ុន",
+        "description": "អ្នកមិនអាចដាក់ពាក្យបានទេ ខណៈពេលដែលអ្នកមានអាសយដ្ឋាននៅជប៉ុន ប៉ុន្តែអាចដាក់ពាក្យបានបន្ទាប់ពីចាកចេញ។ តោះរៀបចំឯកសារឥឡូវនេះ។",
+        "proceedToRegister": "ចុះឈ្មោះដោយឥតគិតថ្លៃ និងរៀបចំឯកសារ",
+        "benefits": {
+          "title": "អត្ថប្រយោជន៍នៃការរៀបចំឥឡូវនេះ",
+          "item1": "ដាក់ពាក្យភ្លាមៗបន្ទាប់ពីចាកចេញពីជប៉ុន",
+          "item2": "ពិនិត្យឯកសារដែលត្រូវការជាមុន",
+          "item3": "ការពារព័ត៌មានដែលបាត់"
+        }
       }
     },
     "disclaimer": "* This is only an estimate. Final determination is made by Japan Pension Service"

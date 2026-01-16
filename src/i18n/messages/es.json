@@ -323,6 +323,17 @@
         "tip": "Contacta a la Agencia de Pensiones de Japón para más información",
         "consultLink": "Consultar Oficina de Pensiones",
         "retry": "Empezar de Nuevo"
+      },
+      "preEligible": {
+        "title": "Será elegible después de salir de Japón",
+        "description": "No puede solicitar mientras tenga una dirección en Japón, pero puede hacerlo después de salir. Preparemos los documentos ahora.",
+        "proceedToRegister": "Regístrese gratis y prepare documentos",
+        "benefits": {
+          "title": "Beneficios de prepararse ahora",
+          "item1": "Solicitar inmediatamente después de salir de Japón",
+          "item2": "Verificar documentos requeridos con anticipación",
+          "item3": "Prevenir información faltante"
+        }
       }
     },
     "disclaimer": "* Esto es solo una estimación. La determinación final la hace la Agencia de Pensiones de Japón"

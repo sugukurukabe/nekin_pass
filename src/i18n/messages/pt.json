@@ -327,6 +327,17 @@
         "tip": "Contate a Agência de Pensões do Japão para mais informações",
         "consultLink": "Consultar Escritório de Pensões",
         "retry": "Recomeçar"
+      },
+      "preEligible": {
+        "title": "Você será elegível após sair do Japão",
+        "description": "Você não pode se inscrever enquanto tiver um endereço no Japão, mas pode fazê-lo após sair. Vamos preparar os documentos agora.",
+        "proceedToRegister": "Registre-se gratuitamente e prepare documentos",
+        "benefits": {
+          "title": "Benefícios de se preparar agora",
+          "item1": "Inscrever-se imediatamente após sair do Japão",
+          "item2": "Verificar documentos necessários com antecedência",
+          "item3": "Prevenir informações faltantes"
+        }
       }
     },
     "disclaimer": "* Isto é apenas uma estimativa. A determinação final é feita pela Agência de Pensões do Japão"
