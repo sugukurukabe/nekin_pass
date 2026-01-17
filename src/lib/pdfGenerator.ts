@@ -77,39 +77,39 @@ function fillPage1(page: any, data: ApplicationFormData, font: any, fontBold: an
     const month = (today.getMonth() + 1).toString().padStart(2, '0');
     const day = today.getDate().toString().padStart(2, '0');
 
-    // 記入日 - Year (4桁) - Y座標修正（上方向に移動）
-    drawDigits(page, year, 430, 750, fontSize, font);
+    // 記入日 - Year (4桁) - 測定値に基づく正確な座標
+    drawDigits(page, year, 430, 637, fontSize, font);
 
-    // 記入日 - Month (2桁) - Y座標修正
-    drawDigits(page, month, 500, 750, fontSize, font);
+    // 記入日 - Month (2桁)
+    drawDigits(page, month, 500, 637, fontSize, font);
 
-    // 記入日 - Day (2桁) - Y座標修正
-    drawDigits(page, day, 550, 750, fontSize, font);
+    // 記入日 - Day (2桁)
+    drawDigits(page, day, 550, 637, fontSize, font);
 
-    // 永住許可 - No にチェック (デフォルト) - Y座標修正
-    page.drawText('X', { x: 400, y: 687, size: 10, font: fontBold });
+    // 永住許可 - No にチェック (デフォルト) - 測定値に基づく座標
+    page.drawText('X', { x: 400, y: 362, size: 10, font: fontBold });
 
-    // 氏名 (Full Name) - Y座標修正
+    // 氏名 (Full Name) - 測定値に基づく座標
     page.drawText(data.nameRomaji.toUpperCase(), {
         x: 150,
-        y: 627,
+        y: 272,
         size: 11,
         font: fontBold,
     });
 
-    // 生年月日 (8桁の個別ボックス: YYYYMMDD) - Y座標修正
+    // 生年月日 (8桁の個別ボックス: YYYYMMDD) - 測定値に基づく座標
     const birthDate = data.birthDate.replace(/-/g, ''); // YYYYMMDD
     // Year (4桁)
-    drawDigits(page, birthDate.substring(0, 4), 150, 597, fontSize, font);
+    drawDigits(page, birthDate.substring(0, 4), 150, 232, fontSize, font);
     // Month (2桁)
-    drawDigits(page, birthDate.substring(4, 6), 220, 597, fontSize, font);
+    drawDigits(page, birthDate.substring(4, 6), 220, 232, fontSize, font);
     // Day (2桁)
-    drawDigits(page, birthDate.substring(6, 8), 270, 597, fontSize, font);
+    drawDigits(page, birthDate.substring(6, 8), 270, 232, fontSize, font);
 
-    // 国籍 (Nationality) - Y座標修正
+    // 国籍 (Nationality) - 測定値に基づく座標
     page.drawText(data.nationality.toUpperCase(), {
         x: 380,
-        y: 597,
+        y: 232,
         size: fontSize,
         font,
     });
@@ -117,42 +117,42 @@ function fillPage1(page: any, data: ApplicationFormData, font: any, fontBold: an
     // 離日後の住所 (Address after leaving Japan) - 調整後の座標
     const addressLines = splitAddress(data.addressHome);
 
-    // House number, street, apartment number - Y座標修正
+    // House number, street, apartment number - 測定値に基づく座標
     page.drawText(addressLines.street || '', {
         x: 150,
-        y: 537,
+        y: 149,
         size: smallFontSize,
         font,
     });
 
-    // City - Y座標修正
+    // City - 測定値に基づく座標
     page.drawText(addressLines.city || '', {
         x: 150,
-        y: 507,
+        y: 99,
         size: fontSize,
         font,
     });
 
-    // State/Province - Y座標修正
+    // State/Province - 測定値に基づく座標
     page.drawText(addressLines.state || '', {
         x: 150,
-        y: 477,
+        y: 58,
         size: fontSize,
         font,
     });
 
-    // Postcode - Y座標修正
+    // Postcode - 測定値に基づく座標
     page.drawText(addressLines.postcode || '', {
         x: 150,
-        y: 447,
+        y: 20,
         size: fontSize,
         font,
     });
 
-    // Country - Y座標修正
+    // Country - 測定値に基づく座標 (調整済み)
     page.drawText(addressLines.country || '', {
         x: 150,
-        y: 417,
+        y: 5,
         size: fontSize,
         font,
     });
@@ -165,22 +165,22 @@ function fillPage2(page: any, data: ApplicationFormData, font: any, fontBold: an
     const fontSize = 10;
     const smallFontSize = 8;
 
-    // SWIFT (BIC) code (11桁) - Y座標修正
+    // SWIFT (BIC) code (11桁) - 測定値に基づく正確な座標
     const swiftCode = data.bankName.replace(/\s/g, '').toUpperCase().substring(0, 11).padEnd(11, ' ');
-    drawDigits(page, swiftCode, 150, 727, fontSize, font);
+    drawDigits(page, swiftCode, 150, 750, fontSize, font);
 
-    // Bank Name - Y座標修正
+    // Bank Name - 測定値に基づく座標
     page.drawText(data.bankName.toUpperCase(), {
         x: 150,
-        y: 687,
+        y: 710,
         size: fontSize,
         font,
     });
 
-    // Branch Name - Y座標修正
+    // Branch Name - 測定値に基づく座標
     page.drawText(data.branchName.toUpperCase(), {
         x: 150,
-        y: 657,
+        y: 672,
         size: fontSize,
         font,
     });
@@ -201,18 +201,18 @@ function fillPage2(page: any, data: ApplicationFormData, font: any, fontBold: an
         font,
     });
 
-    // Account Number / IBAN - Y座標修正
+    // Account Number / IBAN - 測定値に基づく座標
     page.drawText(data.accountNumber, {
         x: 150,
-        y: 567,
+        y: 477,
         size: fontSize,
         font,
     });
 
-    // Account Holder Name (Roman letters) - Y座標修正
+    // Account Holder Name (Roman letters) - 測定値に基づく座標
     page.drawText(data.accountHolder.toUpperCase(), {
         x: 150,
-        y: 527,
+        y: 437,
         size: fontSize,
         font,
     });
@@ -225,14 +225,14 @@ function fillPage2(page: any, data: ApplicationFormData, font: any, fontBold: an
         font,
     });
 
-    // 基礎年金番号 (Basic Pension Number: 4桁 + 6桁) - Y座標修正
+    // 基礎年金番号 (Basic Pension Number: 4桁 + 6桁) - 測定値に基づく座標
     const pensionNum = data.pensionNumber.replace(/-/g, '').padEnd(10, ' ');
 
     // 最初の4桁
-    drawDigits(page, pensionNum.substring(0, 4), 150, 427, fontSize, font);
+    drawDigits(page, pensionNum.substring(0, 4), 150, 322, fontSize, font);
 
     // 次の6桁
-    drawDigits(page, pensionNum.substring(4, 10), 235, 427, fontSize, font);
+    drawDigits(page, pensionNum.substring(4, 10), 235, 322, fontSize, font);
 
     // Symbol Number (記号番号) - 仮で空欄
     // drawDigits(page, '    ', 150, height - 445, fontSize, font);
