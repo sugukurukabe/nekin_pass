@@ -77,31 +77,36 @@ function fillPage1(page: any, data: ApplicationFormData, font: any, fontBold: an
     const month = (today.getMonth() + 1).toString().padStart(2, '0');
     const day = today.getDate().toString().padStart(2, '0');
 
-    // 記入日 - Year (4桁)
-    drawDigits(page, year, 145, height - 92, fontSize, font);
+    // 記入日 - Year (4桁) - 調整後の座標
+    drawDigits(page, year, 430, height - 92, fontSize, font);
 
-    // 記入日 - Month (2桁)
-    drawDigits(page, month, 210, height - 92, fontSize, font);
+    // 記入日 - Month (2桁) - 調整後の座標
+    drawDigits(page, month, 500, height - 92, fontSize, font);
 
-    // 記入日 - Day (2桁)
-    drawDigits(page, day, 245, height - 92, fontSize, font);
+    // 記入日 - Day (2桁) - 調整後の座標
+    drawDigits(page, day, 550, height - 92, fontSize, font);
 
-    // 永住許可 - No にチェック (デフォルト)
-    page.drawText('X', { x: 115, y: height - 155, size: 12, font: fontBold });
+    // 永住許可 - No にチェック (デフォルト) - 調整後の座標
+    page.drawText('X', { x: 400, y: height - 155, size: 10, font: fontBold });
 
-    // 氏名 (Full Name)
+    // 氏名 (Full Name) - 調整後の座標
     page.drawText(data.nameRomaji.toUpperCase(), {
-        x: 145,
+        x: 150,
         y: height - 215,
         size: 11,
         font: fontBold,
     });
 
-    // 生年月日 (8桁の個別ボックス: YYYYMMDD)
+    // 生年月日 (8桁の個別ボックス: YYYYMMDD) - 調整後の座標
     const birthDate = data.birthDate.replace(/-/g, ''); // YYYYMMDD
-    drawDigits(page, birthDate, 145, height - 245, fontSize, font);
+    // Year (4桁)
+    drawDigits(page, birthDate.substring(0, 4), 150, height - 245, fontSize, font);
+    // Month (2桁)
+    drawDigits(page, birthDate.substring(4, 6), 220, height - 245, fontSize, font);
+    // Day (2桁)
+    drawDigits(page, birthDate.substring(6, 8), 270, height - 245, fontSize, font);
 
-    // 国籍 (Nationality)
+    // 国籍 (Nationality) - 調整後の座標
     page.drawText(data.nationality.toUpperCase(), {
         x: 380,
         y: height - 245,
@@ -109,12 +114,12 @@ function fillPage1(page: any, data: ApplicationFormData, font: any, fontBold: an
         font,
     });
 
-    // 離日後の住所 (Address after leaving Japan)
+    // 離日後の住所 (Address after leaving Japan) - 調整後の座標
     const addressLines = splitAddress(data.addressHome);
 
     // House number, street, apartment number
     page.drawText(addressLines.street || '', {
-        x: 145,
+        x: 150,
         y: height - 305,
         size: smallFontSize,
         font,
@@ -122,7 +127,7 @@ function fillPage1(page: any, data: ApplicationFormData, font: any, fontBold: an
 
     // City
     page.drawText(addressLines.city || '', {
-        x: 145,
+        x: 150,
         y: height - 335,
         size: fontSize,
         font,
@@ -130,7 +135,7 @@ function fillPage1(page: any, data: ApplicationFormData, font: any, fontBold: an
 
     // State/Province
     page.drawText(addressLines.state || '', {
-        x: 145,
+        x: 150,
         y: height - 365,
         size: fontSize,
         font,
@@ -138,7 +143,7 @@ function fillPage1(page: any, data: ApplicationFormData, font: any, fontBold: an
 
     // Postcode
     page.drawText(addressLines.postcode || '', {
-        x: 145,
+        x: 150,
         y: height - 395,
         size: fontSize,
         font,
@@ -146,7 +151,7 @@ function fillPage1(page: any, data: ApplicationFormData, font: any, fontBold: an
 
     // Country
     page.drawText(addressLines.country || '', {
-        x: 145,
+        x: 150,
         y: height - 425,
         size: fontSize,
         font,
@@ -160,35 +165,35 @@ function fillPage2(page: any, data: ApplicationFormData, font: any, fontBold: an
     const fontSize = 10;
     const smallFontSize = 8;
 
-    // SWIFT (BIC) code (11桁) - 仮でBankNameの最初の11文字
+    // SWIFT (BIC) code (11桁) - 調整後の座標
     const swiftCode = data.bankName.replace(/\s/g, '').toUpperCase().substring(0, 11).padEnd(11, ' ');
-    drawDigits(page, swiftCode, 145, height - 115, fontSize, font);
+    drawDigits(page, swiftCode, 150, height - 115, fontSize, font);
 
-    // Bank Name
+    // Bank Name - 調整後の座標
     page.drawText(data.bankName.toUpperCase(), {
-        x: 145,
+        x: 150,
         y: height - 155,
         size: fontSize,
         font,
     });
 
-    // Branch Name
+    // Branch Name - 調整後の座標
     page.drawText(data.branchName.toUpperCase(), {
-        x: 145,
+        x: 150,
         y: height - 185,
         size: fontSize,
         font,
     });
 
-    // Branch Address (仮で空欄)
+    // Branch Address (仮で空欄) - 調整後の座標
     page.drawText('', {
-        x: 145,
+        x: 150,
         y: height - 215,
         size: smallFontSize,
         font,
     });
 
-    // City & Country (仮)
+    // City & Country (仮) - 調整後の座標
     page.drawText('', {
         x: 380,
         y: height - 215,
@@ -196,41 +201,41 @@ function fillPage2(page: any, data: ApplicationFormData, font: any, fontBold: an
         font,
     });
 
-    // Account Number / IBAN
+    // Account Number / IBAN - 調整後の座標
     page.drawText(data.accountNumber, {
-        x: 145,
+        x: 150,
         y: height - 275,
         size: fontSize,
         font,
     });
 
-    // Account Holder Name (Roman letters)
+    // Account Holder Name (Roman letters) - 調整後の座標
     page.drawText(data.accountHolder.toUpperCase(), {
-        x: 145,
+        x: 150,
         y: height - 315,
         size: fontSize,
         font,
     });
 
-    // Account Holder Name (Katakana) - 仮で空欄
+    // Account Holder Name (Katakana) - 仮で空欄 - 調整後の座標
     page.drawText('', {
-        x: 145,
+        x: 150,
         y: height - 345,
         size: fontSize,
         font,
     });
 
-    // 基礎年金番号 (Basic Pension Number: 4桁 + 6桁)
+    // 基礎年金番号 (Basic Pension Number: 4桁 + 6桁) - 調整後の座標
     const pensionNum = data.pensionNumber.replace(/-/g, '').padEnd(10, ' ');
 
     // 最初の4桁
-    drawDigits(page, pensionNum.substring(0, 4), 145, height - 415, fontSize, font);
+    drawDigits(page, pensionNum.substring(0, 4), 150, height - 415, fontSize, font);
 
     // 次の6桁
     drawDigits(page, pensionNum.substring(4, 10), 235, height - 415, fontSize, font);
 
     // Symbol Number (記号番号) - 仮で空欄
-    // drawDigits(page, '    ', 145, height - 445, fontSize, font);
+    // drawDigits(page, '    ', 150, height - 445, fontSize, font);
     // drawDigits(page, '      ', 235, height - 445, fontSize, font);
 }
 
