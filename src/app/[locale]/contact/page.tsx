@@ -15,12 +15,12 @@ export default function ContactPage() {
       <main className="pb-24 md:pb-0">
         <div className="max-w-lg mx-auto px-4 py-8">
           <h1 className="text-2xl font-bold text-gray-800 mb-6">
-            お問い合わせ
+            {t('title')}
           </h1>
 
           <div className="bg-white rounded-xl p-6 shadow-sm space-y-6">
             <p className="text-sm text-gray-600">
-              脱退一時金に関するご質問やご相談は、以下の方法でお問い合わせください。
+              {t('description')}
             </p>
 
             <div className="space-y-4">
@@ -29,8 +29,8 @@ export default function ContactPage() {
                   <Mail className="w-5 h-5 text-nenkin" />
                 </div>
                 <div>
-                  <h3 className="font-medium text-gray-800 text-sm">メールアドレス</h3>
-                  <p className="text-sm text-gray-600 mt-1">support@nenkinback.com</p>
+                  <h3 className="font-medium text-gray-800 text-sm">{t('email.label')}</h3>
+                  <p className="text-sm text-gray-600 mt-1">{t('email.value')}</p>
                 </div>
               </div>
 
@@ -39,9 +39,9 @@ export default function ContactPage() {
                   <Phone className="w-5 h-5 text-green-600" />
                 </div>
                 <div>
-                  <h3 className="font-medium text-gray-800 text-sm">電話番号</h3>
-                  <p className="text-sm text-gray-600 mt-1">03-1234-5678</p>
-                  <p className="text-xs text-gray-400 mt-1">営業時間: 平日 9:00-18:00</p>
+                  <h3 className="font-medium text-gray-800 text-sm">{t('phone.label')}</h3>
+                  <p className="text-sm text-gray-600 mt-1">{t('phone.value')}</p>
+                  <p className="text-xs text-gray-400 mt-1">{t('phone.hours')}</p>
                 </div>
               </div>
 
@@ -50,10 +50,9 @@ export default function ContactPage() {
                   <MapPin className="w-5 h-5 text-orange-600" />
                 </div>
                 <div>
-                  <h3 className="font-medium text-gray-800 text-sm">所在地</h3>
+                  <h3 className="font-medium text-gray-800 text-sm">{t('address.label')}</h3>
                   <p className="text-sm text-gray-600 mt-1">
-                    東京都新宿区西新宿1-1-1<br />
-                    新宿ビル 10階
+                    {t('address.value')}
                   </p>
                 </div>
               </div>
@@ -61,8 +60,7 @@ export default function ContactPage() {
 
             <div className="bg-blue-50 rounded-lg p-4 mt-4">
               <p className="text-sm text-blue-700">
-                ※ 日本年金機構へのご質問は、最寄りの年金事務所または<br />
-                日本年金機構本部へ直接お問い合わせください。
+                {t('note')}
               </p>
             </div>
           </div>

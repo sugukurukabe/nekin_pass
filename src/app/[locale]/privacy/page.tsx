@@ -14,33 +14,33 @@ export default function PrivacyPage() {
       <main className="pb-24 md:pb-0">
         <div className="max-w-lg mx-auto px-4 py-8">
           <h1 className="text-2xl font-bold text-gray-800 mb-6">
-            プライバシーポリシー
+            {t('title')}
           </h1>
 
           <div className="bg-white rounded-xl p-6 shadow-sm space-y-4 text-sm text-gray-600">
             <section>
-              <h2 className="font-bold text-gray-800 mb-2">1. 個人情報の収集</h2>
-              <p>本サービスでは、サービスの提供に必要な範囲内で個人情報を収集場合があります。</p>
+              <h2 className="font-bold text-gray-800 mb-2">{t('section1.title')}</h2>
+              <p>{t('section1.content')}</p>
             </section>
 
             <section>
-              <h2 className="font-bold text-gray-800 mb-2">2. 個人情報の利用</h2>
-              <p>収集した個人情報は、サービス提供及びユーザーサポートの目的でのみ利用します。</p>
+              <h2 className="font-bold text-gray-800 mb-2">{t('section2.title')}</h2>
+              <p>{t('section2.content')}</p>
             </section>
 
             <section>
-              <h2 className="font-bold text-gray-800 mb-2">3. 第三者への提供</h2>
-              <p>法令に基づく場合を除き、個人情報を第三者に提供することはございません。</p>
+              <h2 className="font-bold text-gray-800 mb-2">{t('section3.title')}</h2>
+              <p>{t('section3.content')}</p>
             </section>
 
             <section>
-              <h2 className="font-bold text-gray-800 mb-2">4. 安全管理措置</h2>
-              <p>個人情報を適切に管理し、漏洩等の防止に努めます。</p>
+              <h2 className="font-bold text-gray-800 mb-2">{t('section4.title')}</h2>
+              <p>{t('section4.content')}</p>
             </section>
 
             <section>
-              <h2 className="font-bold text-gray-800 mb-2">5. お問い合わせ</h2>
-              <p>個人情報に関するご質問は、联系我们ページからお問い合わせください。</p>
+              <h2 className="font-bold text-gray-800 mb-2">{t('section5.title')}</h2>
+              <p>{t('section5.content')}</p>
             </section>
           </div>
         </div>

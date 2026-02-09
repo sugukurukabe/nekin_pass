@@ -5,6 +5,8 @@ import { locales, type Locale } from '@/i18n';
 import { ToastProvider } from '@/components/ui';
 import { DesktopHeader, MobileBottomNav } from '@/components/ui/Navigation';
 import { SkipLink } from '@/components/ui/Accessibility';
+import { GoogleAnalytics } from '@/components/analytics/GoogleAnalytics';
+import { ChatWidget } from '@/components/ai/ChatWidget';
 import { useTranslations } from 'next-intl';
 import '@/app/globals.css';
 
@@ -94,6 +96,7 @@ export default async function RootLayout({
         />
       </head>
       <body className="min-h-screen font-sans antialiased bg-gray-50">
+        <GoogleAnalytics />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-nenkin focus:text-white focus:rounded-lg focus:font-medium focus:shadow-lg"
@@ -122,6 +125,9 @@ export default async function RootLayout({
             <div className="md:hidden">
               <MobileBottomNav />
             </div>
+
+            {/* AI Chat Widget */}
+            <ChatWidget />
           </ToastProvider>
         </NextIntlClientProvider>
       </body>

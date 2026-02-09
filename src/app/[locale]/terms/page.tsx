@@ -14,28 +14,28 @@ export default function TermsPage() {
       <main className="pb-24 md:pb-0">
         <div className="max-w-lg mx-auto px-4 py-8">
           <h1 className="text-2xl font-bold text-gray-800 mb-6">
-            利用規約
+            {t('title')}
           </h1>
 
           <div className="bg-white rounded-xl p-6 shadow-sm space-y-4 text-sm text-gray-600">
             <section>
-              <h2 className="font-bold text-gray-800 mb-2">第1条（適用）</h2>
-              <p>本利用規約は、本サービスの提供条件及び利用に関する事項を定めるものです。</p>
+              <h2 className="font-bold text-gray-800 mb-2">{t('section1.title')}</h2>
+              <p>{t('section1.content')}</p>
             </section>
 
             <section>
-              <h2 className="font-bold text-gray-800 mb-2">第2条（サービスの内容）</h2>
-              <p>本サービスは、脱退一時金の申請を希望する外国人の方を支援する情報提供サービスです。</p>
+              <h2 className="font-bold text-gray-800 mb-2">{t('section2.title')}</h2>
+              <p>{t('section2.content')}</p>
             </section>
 
             <section>
-              <h2 className="font-bold text-gray-800 mb-2">第3条（免責事項）</h2>
-              <p>本サービスを通じて提供される情報は、日本年金機構の公式情報を基に作成されていますが、正式な判定は年金機構が行います。</p>
+              <h2 className="font-bold text-gray-800 mb-2">{t('section3.title')}</h2>
+              <p>{t('section3.content')}</p>
             </section>
 
             <section>
-              <h2 className="font-bold text-gray-800 mb-2">第4条（著作権）</h2>
-              <p>本サービスに掲載される情報の著作権は、本サービスに帰属します。</p>
+              <h2 className="font-bold text-gray-800 mb-2">{t('section4.title')}</h2>
+              <p>{t('section4.content')}</p>
             </section>
           </div>
         </div>
